@@ -213,6 +213,7 @@ def test_compact_projection_uses_wide_frame_positions(rows, frame):
         (2, 512, None),
         (8, 256, None),
         (12, 256, None),
+        (13, 256, None),
         (14, 256, None),
         (16, 512, None),
         (8, 256, "hidden"),
@@ -243,7 +244,7 @@ def test_compact_batch_checks_the_entire_kstep(monkeypatch, rows, wide_capacity,
         "positions": torch.arange(tokens),
     }
 
-    if 8 < rows < 16:
+    if 8 < rows < 16 and rows not in (13, 14):
         assert talker_batched_decode.prepare(runner, None, inputs, batch, 16) is None
         return
     if rows == 16 and wide_capacity == 256:

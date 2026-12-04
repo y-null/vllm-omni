@@ -1113,10 +1113,10 @@ class StagePool:
         secondary = sum(replica == 1 for replica in bindings.values())
         # The secondary shares its device with Thinker and Talker. Include
         # prewarm reservations and keep headroom for their shared allocations.
-        if secondary >= 16:
+        if secondary >= 22:
             return False
         if primary + secondary >= 8:
-            primary_wait = (primary + 1) / 2.5
+            primary_wait = (primary + 1) / 1.8
             secondary_wait = secondary + 1
             if abs(primary_wait - secondary_wait) >= 1:
                 return secondary_wait < primary_wait

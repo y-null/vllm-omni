@@ -32,7 +32,7 @@ def _pool(mocker, replicas: int = 2) -> StagePool:
 
 @pytest.mark.parametrize(
     "primary, secondary, expected",
-    [(0, 0, 0), (22, 7, 1), (3, 8, 0), (64, 16, 0)],
+    [(0, 0, 0), (22, 7, 1), (3, 8, 0), (64, 16, 1), (64, 22, 0)],
 )
 def test_code2wav_adaptive_route_uses_live_and_reserved_turns(mocker, primary, secondary, expected):
     config = mocker.Mock(
