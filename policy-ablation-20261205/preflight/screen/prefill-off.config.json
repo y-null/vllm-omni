@@ -1,0 +1,21 @@
+{
+  "base_config": "${REPO}/vllm_omni/deploy/minicpmo_4_5.yaml",
+  "duplex_session": {
+    "max_sessions": 16,
+    "collect_stats": true
+  },
+  "platforms": {
+    "cuda": {
+      "stages": [
+        {
+          "stage_id": 1,
+          "additional_config": {
+            "minicpmo_talker_refill_coalesce": true,
+            "ar_prefill_admission_min_batch": 0,
+            "ar_prefill_admission_max_wait_ms": 100
+          }
+        }
+      ]
+    }
+  }
+}

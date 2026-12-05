@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, the girl talking now is wearing a black leather jacket.",
+      "start": 11.0,
+      "end": 14.0
+    },
+    {
+      "sentence": ". It looks super cool.",
+      "start": 14.0,
+      "end": 15.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, the",
+      "current_time": 11.0
+    },
+    {
+      "text": " girl talking now",
+      "current_time": 12.0
+    },
+    {
+      "text": " is wearing a black leather",
+      "current_time": 13.0
+    },
+    {
+      "text": " jacket. It",
+      "current_time": 14.0
+    },
+    {
+      "text": " looks super cool.",
+      "current_time": 15.0
+    }
+  ]
+}

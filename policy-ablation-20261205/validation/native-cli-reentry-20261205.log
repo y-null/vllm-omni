@@ -1,0 +1,68 @@
+W1205 16:50:55.666000 626270 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1205 16:50:55.667000 626270 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1205 16:50:55.667000 626270 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+W1205 16:51:26.581000 626270 torch/utils/cpp_extension.py:183] No CUDA runtime is found, using CUDA_HOME='/usr/local/cuda'
+${REPO}/vllm_omni/version.py:55: RuntimeWarning: vLLM and vLLM-Omni appear to have mismatched major/minor versions:
+ --> vLLM-Omni version 0.1.dev2892+g3204a0b2a
+ --> vLLM version 0.34.0
+This will likely cause compatibility issues.
+  warn_if_misaligned_vllm_version()
+usage: vllm bench serve [options]
+
+Benchmark the online serving throughput.
+
+Config Groups:
+  options
+  custom dataset options
+  spec bench dataset options
+  sharegpt dataset options
+  timed-trace dataset options
+  blazedit dataset options
+  asr dataset options
+  random dataset options
+  random multimodal dataset options extended from random dataset
+  hf dataset options
+  BFCL dataset options                                           Berkeley Function
+                                                                 Calling Leaderboard
+                                                                 dataset.
+  prefix repetition dataset options
+  speed bench dataset options                                    SPEED-Bench dataset:
+                                                                 https://huggingface.
+                                                                 co/datasets/nvidia/S
+                                                                 PEED-Bench.
+  sampling parameters
+
+For full list:            vllm bench serve --help=all
+For a section:            vllm bench serve --help=ModelConfig    (case-insensitive)
+For a flag:               vllm bench serve --help=max-model-len  (_ or - accepted)
+Documentation:            https://docs.vllm.ai
+usage: vllm bench serve [options]
+
+Benchmark the online serving throughput.
+
+Config Groups:
+  options
+  custom dataset options
+  spec bench dataset options
+  sharegpt dataset options
+  timed-trace dataset options
+  blazedit dataset options
+  asr dataset options
+  random dataset options
+  random multimodal dataset options extended from random dataset
+  hf dataset options
+  BFCL dataset options                                           Berkeley Function
+                                                                 Calling Leaderboard
+                                                                 dataset.
+  prefix repetition dataset options
+  speed bench dataset options                                    SPEED-Bench dataset:
+                                                                 https://huggingface.
+                                                                 co/datasets/nvidia/S
+                                                                 PEED-Bench.
+  sampling parameters
+
+For full list:            vllm bench serve --help=all
+For a section:            vllm bench serve --help=ModelConfig    (case-insensitive)
+For a flag:               vllm bench serve --help=max-model-len  (_ or - accepted)
+Documentation:            https://docs.vllm.ai
+TWO_NATIVE_CLI_ENTRIES_PASSED

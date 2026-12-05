@@ -1,0 +1,32 @@
+[
+  {
+    "path": ".stages.1.engine_extras.additional_config.ar_prefill_admission_max_wait_ms",
+    "control": 100,
+    "selected": null
+  },
+  {
+    "path": ".stages.1.engine_extras.additional_config.ar_prefill_admission_min_batch",
+    "control": 4,
+    "selected": null
+  },
+  {
+    "path": ".stages.1.engine_extras.additional_config.minicpmo_talker_refill_coalesce",
+    "control": true,
+    "selected": null
+  },
+  {
+    "path": ".stages.2.engine_extras.additional_config.generation_max_regular_batch",
+    "control": 16,
+    "selected": null
+  },
+  {
+    "path": ".stages.2.engine_extras.additional_config.generation_max_wait_ms",
+    "control": 25,
+    "selected": null
+  },
+  {
+    "path": ".stages.2.engine_extras.additional_config.generation_min_batch_size",
+    "control": 4,
+    "selected": null
+  }
+]

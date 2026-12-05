@@ -1,0 +1,4 @@
+{
+  "time": "2026-12-05T17:06:23.287705",
+  "observation": "Stage0/1 and Stage2 replica0 received SIGTERM during startup; MPS RPC errors followed during shutdown. No benchmark request ran; stopping remaining health polling. Signal sender not yet established."
+}

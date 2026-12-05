@@ -1,0 +1,24 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, she is a man.",
+      "start": 11.0,
+      "end": 12.0
+    },
+    {
+      "sentence": ".",
+      "start": 12.0,
+      "end": 12.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, she",
+      "current_time": 11.0
+    },
+    {
+      "text": " is a man.",
+      "current_time": 12.0
+    }
+  ]
+}

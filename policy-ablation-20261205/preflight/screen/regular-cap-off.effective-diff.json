@@ -1,0 +1,7 @@
+[
+  {
+    "path": ".stages.2.engine_extras.additional_config.generation_max_regular_batch",
+    "control": 16,
+    "arm": 0
+  }
+]

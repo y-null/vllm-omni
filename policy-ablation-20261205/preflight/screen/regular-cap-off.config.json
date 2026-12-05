@@ -1,0 +1,21 @@
+{
+  "base_config": "${REPO}/vllm_omni/deploy/minicpmo_4_5.yaml",
+  "duplex_session": {
+    "max_sessions": 16,
+    "collect_stats": true
+  },
+  "platforms": {
+    "cuda": {
+      "stages": [
+        {
+          "stage_id": 2,
+          "additional_config": {
+            "generation_min_batch_size": 4,
+            "generation_max_wait_ms": 25,
+            "generation_max_regular_batch": 0
+          }
+        }
+      ]
+    }
+  }
+}

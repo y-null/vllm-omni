@@ -1,0 +1,12 @@
+base_config: ${REPO}/vllm_omni/deploy/minicpmo_4_5.yaml
+duplex_session:
+  collect_stats: true
+  max_sessions: 16
+platforms:
+  cuda:
+    stages:
+    - additional_config:
+        generation_max_regular_batch: 0
+        generation_max_wait_ms: 25
+        generation_min_batch_size: 4
+      stage_id: 2

@@ -1,0 +1,57 @@
+{
+  "scope": "Sampled whole-device peak from service launch through all timed HTTP/native phases; no quality scoring. Approximate 2s samples, not instantaneous or model-only memory.",
+  "csv_columns": [
+    "timestamp",
+    "power.draw",
+    "clocks.sm",
+    "clocks.mem",
+    "utilization.gpu",
+    "utilization.memory",
+    "memory.used",
+    "temperature.gpu"
+  ],
+  "arms": {
+    "control": {
+      "samples": 410,
+      "sampled_peak_MiB": 83050.0,
+      "sampled_peak_GiB": 81.103515625,
+      "startup_s": 564.0676133558154,
+      "telemetry": "policy-ablation-r2-gpu1-20261205.csv"
+    },
+    "refill-off": {
+      "samples": 438,
+      "sampled_peak_MiB": 83844.0,
+      "sampled_peak_GiB": 81.87890625,
+      "startup_s": 612.5579501129687,
+      "telemetry": "policy-ablation-resume-gpu1-20261205.csv"
+    },
+    "prefill-off": {
+      "samples": 493,
+      "sampled_peak_MiB": 84366.0,
+      "sampled_peak_GiB": 82.388671875,
+      "startup_s": 736.0775858107954,
+      "telemetry": "policy-ablation-resume-gpu1-20261205.csv"
+    },
+    "generation-wait-off": {
+      "samples": 419,
+      "sampled_peak_MiB": 83930.0,
+      "sampled_peak_GiB": 81.962890625,
+      "startup_s": 584.0637080539018,
+      "telemetry": "policy-ablation-resume-gpu1-20261205.csv"
+    },
+    "regular-cap-off": {
+      "samples": 413,
+      "sampled_peak_MiB": 85222.0,
+      "sampled_peak_GiB": 83.224609375,
+      "startup_s": 572.0610498581082,
+      "telemetry": "policy-ablation-resume-gpu1-20261205.csv"
+    },
+    "selected-default": {
+      "samples": 495,
+      "sampled_peak_MiB": 84048.0,
+      "sampled_peak_GiB": 82.078125,
+      "startup_s": 732.0766275078058,
+      "telemetry": "policy-selected-gpu1-20261205.csv"
+    }
+  }
+}

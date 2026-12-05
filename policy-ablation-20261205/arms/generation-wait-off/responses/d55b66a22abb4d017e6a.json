@@ -1,0 +1,49 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, she's not a girl.",
+      "start": 11.0,
+      "end": 12.0
+    },
+    {
+      "sentence": ". It's a guy.",
+      "start": 12.0,
+      "end": 13.0
+    },
+    {
+      "sentence": "He's wearing a short sleeve shirt with blue sleeves and grey body.",
+      "start": 13.0,
+      "end": 17.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, she's",
+      "current_time": 11.0
+    },
+    {
+      "text": " not a girl.",
+      "current_time": 12.0
+    },
+    {
+      "text": " It's a guy. He's",
+      "current_time": 13.0
+    },
+    {
+      "text": " wearing a short sleeve",
+      "current_time": 14.0
+    },
+    {
+      "text": " shirt with blue",
+      "current_time": 15.0
+    },
+    {
+      "text": " sleeves and",
+      "current_time": 16.0
+    },
+    {
+      "text": " grey body.",
+      "current_time": 17.0
+    }
+  ]
+}

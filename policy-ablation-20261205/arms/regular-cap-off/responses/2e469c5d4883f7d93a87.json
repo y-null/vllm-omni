@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, he was wearing glasses before.",
+      "start": 26.0,
+      "end": 27.0
+    },
+    {
+      "sentence": ". He's probably taken them off for some reason.",
+      "start": 27.0,
+      "end": 30.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, he was wearing",
+      "current_time": 26.0
+    },
+    {
+      "text": " glasses before.",
+      "current_time": 27.0
+    },
+    {
+      "text": " He's probably",
+      "current_time": 28.0
+    },
+    {
+      "text": " taken them off for",
+      "current_time": 29.0
+    },
+    {
+      "text": " some reason.",
+      "current_time": 30.0
+    }
+  ]
+}

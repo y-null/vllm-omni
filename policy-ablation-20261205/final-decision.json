@@ -1,0 +1,10 @@
+{
+  "final_head": "3c1ae5e2540db9f832016f757f662e7806071a8a",
+  "selected_measured_arm": "refill-off",
+  "selected_original_directory": "refill-off-startup-retry",
+  "model_tested_python_source": "f9b799608a550894813f3b8c6063f72ed0ee83ef",
+  "final_equivalence_proof": "validation/policy-final-equivalence-20261205.json",
+  "all_off_experiment_note": "The historical selected-default campaign label denotes the evaluated ALL-OFF candidate cbb8ebaad, not the finally retained defaults. Original records are preserved.",
+  "decision": "Retain AR admission4/100ms and generation4/25ms/cap16 conservatively for throughput; remove refill activation, workers0, equivalent min-running1 and graph-sizing boolean. Automatic buckets and explicit-list priority remain. All-off first audio improves, but C64 mean and raw native stall are higher; per-knob causality and native stability are unproven.",
+  "quality": "No new WER/SIM/UTMOS scoring; prior full1088 evidence is retained separately. Chunk25/left3/CFM5/micro4 unchanged."
+}

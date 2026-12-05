@@ -1,0 +1,8 @@
+{
+  "head": "3c1ae5e2540db9f832016f757f662e7806071a8a",
+  "tests": "80 passed,640 deselected,1 warning,23.97s",
+  "test_exit": 0,
+  "hooks_exit": 0,
+  "clean_worktree": true,
+  "gpu_used_for_final_equivalence_checks": false
+}

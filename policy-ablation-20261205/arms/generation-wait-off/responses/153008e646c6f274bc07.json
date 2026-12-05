@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, he is not wearing sunglasses.",
+      "start": 32.0,
+      "end": 32.0
+    },
+    {
+      "sentence": ". He seems to be singing with a guitar in his hands.",
+      "start": 32.0,
+      "end": 36.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, he is not wearing sunglasses. He",
+      "current_time": 32.0
+    },
+    {
+      "text": " seems to be",
+      "current_time": 33.0
+    },
+    {
+      "text": " singing with a",
+      "current_time": 34.0
+    },
+    {
+      "text": " guitar in his",
+      "current_time": 35.0
+    },
+    {
+      "text": " hands.",
+      "current_time": 36.0
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, the cruise ship is white with a black stripe design.",
+      "start": 6.0,
+      "end": 9.0
+    },
+    {
+      "sentence": ".",
+      "start": 9.0,
+      "end": 9.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, the cruise",
+      "current_time": 6.0
+    },
+    {
+      "text": " ship is white",
+      "current_time": 7.0
+    },
+    {
+      "text": " with a black stripe",
+      "current_time": 8.0
+    },
+    {
+      "text": " design.",
+      "current_time": 9.0
+    }
+  ]
+}

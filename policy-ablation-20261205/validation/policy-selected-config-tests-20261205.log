@@ -1,0 +1,13 @@
+........................................................................ [ 90%]
+........                                                                 [100%]
+=============================== warnings summary ===============================
+vllm_omni/version.py:55
+  ${SELECTED_REPO}/vllm_omni/version.py:55: RuntimeWarning: vLLM and vLLM-Omni appear to have mismatched major/minor versions:
+   --> vLLM-Omni version 0.1.dev2892+g3204a0b2a
+   --> vLLM version 0.34.0
+  This will likely cause compatibility issues.
+    warn_if_misaligned_vllm_version()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+--- Running Summary
+80 passed, 640 deselected, 1 warning in 31.10s

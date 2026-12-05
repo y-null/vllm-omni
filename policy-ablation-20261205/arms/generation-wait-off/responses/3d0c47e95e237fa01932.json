@@ -1,0 +1,32 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, the exterior of this yacht sailing in the sea is white.",
+      "start": 6.0,
+      "end": 9.0
+    },
+    {
+      "sentence": ".",
+      "start": 9.0,
+      "end": 9.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, the exterior",
+      "current_time": 6.0
+    },
+    {
+      "text": " of this yacht",
+      "current_time": 7.0
+    },
+    {
+      "text": " sailing in the sea",
+      "current_time": 8.0
+    },
+    {
+      "text": " is white.",
+      "current_time": 9.0
+    }
+  ]
+}
