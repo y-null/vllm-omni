@@ -1,0 +1,1712 @@
+{
+  "diagnostic_only": true,
+  "playback": "Start at first PCM with no added buffer; consume at its sample rate.",
+  "requests": [
+    {
+      "id": "chatcmpl-bench-ce0ab29a-7",
+      "text": "A rich farm is rare in this sandy waste.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.40462876856327057,
+        0.5403992850333452,
+        0.7250261772423983
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        28800
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 3.44,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-1",
+      "text": "The stained glass offered a hypnotic atmosphere.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.326979735866189,
+        0.47876938432455063,
+        0.6395502481609583
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        46080
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 3.8,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-5",
+      "text": "Songs are made to make you feel.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.34453791193664074,
+        0.5232541058212519
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        28800
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 2.44,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-19",
+      "text": "And they're really good.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.42311929538846016,
+        0.5682569164782763
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        17280
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 2.2,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-6",
+      "text": "Then why should they be surprised when they see one?",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.40412022918462753,
+        0.5399802960455418,
+        0.7247693948447704
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        49920
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 3.88,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-2",
+      "text": "The boy knew the desert sensed his fear.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.32819872722029686,
+        0.47483420744538307
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        44160
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 2.76,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-9",
+      "text": "Any tutting that's required, I'll attend to myself.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.3427594881504774,
+        0.5147150866687298,
+        0.6857393924146891
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        24960
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 3.36,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-26",
+      "text": "The top four finishers in the men's race were Kenyan.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.423114450648427,
+        0.557305509224534,
+        0.7778401263058186
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        40320
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 3.68,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-38",
+      "text": "The Canton consists of a mayor and five council members.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.4052029103040695,
+        0.5411250703036785,
+        0.7263601757586002,
+        0.8982897028326988
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        19200
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 4.24,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-37",
+      "text": "For the full history, see List of Southern Conference men's basketball champions.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.328116936609149,
+        0.47899929992854595,
+        0.6371721066534519,
+        0.7370688561350107,
+        1.0016963724046946,
+        1.0558452736586332,
+        1.0648418795317411
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        48000,
+        48000,
+        48000,
+        23040
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 7.32,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-15",
+      "text": "It then became part of Poland.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.3442513309419155,
+        0.5222414024174213
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        21120
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 2.28,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-3",
+      "text": "Lifeguards were standing on a tower, staring at the water.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.426410311833024,
+        0.5606081839650869,
+        0.7653144355863333
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        57600
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 4.04,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-31",
+      "text": "The Hollywood Stock Exchange is considered a good example of a prediction market.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.4050365425646305,
+        0.5409434475004673,
+        0.73739361949265,
+        0.8960222136229277,
+        1.0586328469216824
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        48000,
+        21120
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 5.28,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-18",
+      "text": "The Reagan administration also asked Congress to ease the rule.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.3315764795988798,
+        0.48116626776754856,
+        0.6416425667703152
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        53760
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 3.96,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-29",
+      "text": "Raspberry fruit may protect the liver.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.12894579581916332,
+        0.31360577419400215,
+        0.4839206710457802
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        13440
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 3.12,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-28",
+      "text": "Data according to Statistics Iceland, which collects the official statistics for Iceland.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.3462186846882105,
+        0.5176732558757067,
+        0.6861138883978128,
+        0.8069598525762558,
+        0.9687872342765331,
+        1.0086974762380123
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        48000,
+        48000,
+        13440
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 6.12,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-43",
+      "text": "On his return to England, he became a successful portrait painter.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.42571544647216797,
+        0.559924766421318,
+        0.7769501432776451,
+        0.9201631955802441
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        36480
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 4.6,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-8",
+      "text": "Appearances are deceptive.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.13247936591506004,
+        0.30446806736290455
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        28800
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 2.44,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-35",
+      "text": "One example still exists.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.15663634799420834,
+        0.3313161823898554
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        26880
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 2.4,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-23",
+      "text": "It has Technology and Media Arts College specialist school status, and is an academy.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.15773231349885464,
+        0.3192575704306364,
+        0.4456004146486521,
+        0.5346152130514383,
+        0.6525121815502644,
+        0.6969197578728199
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        48000,
+        48000,
+        24960
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 6.36,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-0",
+      "text": "Get the trust fund to the bank early.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.12620565854012966,
+        0.3308049514889717
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        51840
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 2.92,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-48",
+      "text": "The railroad not only agreed, but allowed him to name the stop.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.12475343607366085,
+        0.3096570186316967,
+        0.47044133208692074
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        46080
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 3.8,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-12",
+      "text": "This paper discusses the power of the Senate to try impeachment cases.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.13270212523639202,
+        0.29210203140974045,
+        0.3908379450440407,
+        0.5940450616180897,
+        0.659579997882247
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        48000,
+        24960
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 5.36,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-55",
+      "text": "She searched until she found him.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.1267386581748724,
+        0.34282540902495384
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        23040
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 2.32,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-46",
+      "text": "An example of this is Virginia's personal property tax.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.12525509856641293,
+        0.3302521500736475,
+        0.47636141814291477
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        57600
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 4.04,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-24",
+      "text": "Queen who were both fighting for control of the city.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.129093112424016,
+        0.3142462633550167,
+        0.484130073338747
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        30720
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 3.48,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-42",
+      "text": "Urban neglect has been followed by private housing on former industrial land.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.13551137782633305,
+        0.29501819610595703,
+        0.3937114179134369,
+        0.599642550572753
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        32640
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 4.52,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-30",
+      "text": "Roy is bilingual, and can speak English and French.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.1572852935642004,
+        0.31879465095698833,
+        0.44216772727668285
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        53760
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 3.96,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-21",
+      "text": "She trains and lives in Toronto.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.15930267237126827,
+        0.3208717256784439,
+        0.451292822137475
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        13440
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 3.12,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-44",
+      "text": "He relocated to Bentonville, Arkansas, where he worked for Wal-Mart as a fitness trainer.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.12688974663615227,
+        0.3122988995164633,
+        0.47321038879454136,
+        0.6305087320506573,
+        0.6620558518916368,
+        0.6814998649060726
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        48000,
+        48000,
+        28800
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 6.44,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-53",
+      "text": "The district includes portions of the South shore of Staten Island.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.1384986788034439,
+        0.29805936850607395,
+        0.3968066219240427,
+        0.5993462670594454
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        49920
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 4.88,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-39",
+      "text": "It had a lower rate of fire and was used as a siege engine.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.12362537533044815,
+        0.32913482561707497,
+        0.474537568166852,
+        0.536632863804698
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        24960
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 4.36,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-45",
+      "text": "Babele is one of the most popular tourist destinations in the country.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.12877220660448074,
+        0.31454926170408726,
+        0.47518824227154255,
+        0.6449023894965649
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        36480
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 4.6,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-47",
+      "text": "The crater has nearly the same low albedo as the nearby surface.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.15981238149106503,
+        0.3213388975709677,
+        0.44700009748339653,
+        0.536210510879755
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        48000
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 4.84,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-56",
+      "text": "The conservation of the wooden artifacts is an ongoing problem.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.13025138154625893,
+        0.3171745613217354,
+        0.47675432078540325,
+        0.6443699412047863
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        32640
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 4.52,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-57",
+      "text": "The Giants participated in the Cactus League during spring training.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.13437054865062237,
+        0.29471701197326183,
+        0.39460171200335026,
+        0.5982766076922417
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        36480
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 4.6,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-17",
+      "text": "When an infected file is executed, Alabama goes memory resident.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.15900737419724464,
+        0.320572217926383,
+        0.44626953825354576,
+        0.5359060503542423,
+        0.6137722339481115
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        48000,
+        15360
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 5.16,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-50",
+      "text": "Limited hunting is permitted on some of the sites.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.1269714180380106,
+        0.3325368333607912,
+        0.4825953245162964
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        13440
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 3.12,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-36",
+      "text": "Each point has a financial value that is based on each quarter's financial performance.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.12968585640192032,
+        0.3167821355164051,
+        0.4763524569571018,
+        0.634495448321104,
+        0.6640902142971754
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        48000,
+        21120
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 5.28,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-41",
+      "text": "Lake Whitney is also part of the Texas Lakes Trail Region of North Texas.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.15689330734312534,
+        0.31852995604276657,
+        0.4441931266337633,
+        0.533854465931654,
+        0.6125109754502773
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        48000,
+        30720
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 5.48,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-58",
+      "text": "It's easy, and yet I've never done it before, he thought.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.12987584806978703,
+        0.33571415953338146,
+        0.4839208647608757
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        38400
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 3.64,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-49",
+      "text": "This is done by dividing each variable by corresponding constant quantities.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.12915118597447872,
+        0.31624103151261806,
+        0.4758533276617527,
+        0.6344145014882088
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        49920
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 4.88,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-40",
+      "text": "The South wing is an outdoor pavilion overlooking the lower ovals.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.1402545552700758,
+        0.30127615481615067,
+        0.4455917328596115,
+        0.5994068514555693
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        19200
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 4.24,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-25",
+      "text": "It is home to Mineral Area College, formerly known as Flat River Junior College.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.12743264995515347,
+        0.3334877025336027,
+        0.4770033583045006,
+        0.5357072502374649,
+        0.5850866753607988,
+        0.6255552899092436
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        48000,
+        48000,
+        17280
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 6.2,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-61",
+      "text": "I had a memo from Art today.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.16275819577276707,
+        0.32968459464609623
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        13440
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 2.12,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-33",
+      "text": "It isn't the money.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.13404001854360104,
+        0.32362402230501175
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        17280
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 2.2,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-60",
+      "text": "There the flood mark is ten inches.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.12955424934625626,
+        0.33734752237796783
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 2.84,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-51",
+      "text": "He studied at the Collegium Capranica and the Pontifical Gregorian University.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.13931868225336075,
+        0.3002156298607588,
+        0.4450468700379133,
+        0.591279748827219,
+        0.6620250809937716
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        48000,
+        30720
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 5.48,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-13",
+      "text": "In the aftermath of this event, the National Aeronautics and Space Administration was formed.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.12577867321670055,
+        0.3313982840627432,
+        0.47681351378560066,
+        0.5353737641125917,
+        0.5844225827604532
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        48000,
+        48000
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 5.84,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-20",
+      "text": "He participated in the Carolinas Campaign, the final major campaign in the Eastern Theater.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.14107170142233372,
+        0.3020414300262928,
+        0.44663924910128117,
+        0.5931386817246675,
+        0.7163629233837128
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        48000,
+        57600
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 6.04,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-34",
+      "text": "The forehead and throat are black; the back of the head is grey.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.13064462505280972,
+        0.3177622649818659,
+        0.4773856494575739,
+        0.6447287444025278
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        28800
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 4.44,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-59",
+      "text": "They climbed a tall crane without securing themselves and filmed it for their YouTube channel.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.1622082907706499,
+        0.3273114114999771,
+        0.44679031148552895,
+        0.5364353321492672,
+        0.6130081284791231
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        48000,
+        36480
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 5.6,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-14",
+      "text": "A current list of directors is available from the Canadian Governor in Council here.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.1341952346265316,
+        0.32137203216552734,
+        0.48113435320556164,
+        0.6422925591468811
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        46080
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 4.8,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-22",
+      "text": "Carnegie High also has two won state titles in boys cross country.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.14537001587450504,
+        0.30652160570025444,
+        0.45034361258149147,
+        0.6008411757647991
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        38400
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 4.64,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-52",
+      "text": "An obsessive need to control others is also associated with antisocial personality disorder.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.13102112151682377,
+        0.33786482736468315,
+        0.4817872904241085,
+        0.5394036639481783,
+        0.5891796257346869,
+        0.6272260453552008
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        48000,
+        48000,
+        49920
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 6.88,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-10",
+      "text": "Increment the order quantity if you require more than one item.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.1420022901147604,
+        0.3030865713953972,
+        0.3908751308917999
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        44160
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 3.76,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-16",
+      "text": "With his promotion to colonel, he was named director of personnel.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.1632439438253641,
+        0.327015595510602,
+        0.4470075313001871
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        59520
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 4.08,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-54",
+      "text": "The Sylvester family has a sports tradition.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.13387012854218483,
+        0.3413844872266054,
+        0.48460762575268745
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        21120
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 3.28,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-27",
+      "text": "Residents near the river downstream from the slip were evacuated.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.13382761739194393,
+        0.3214493039995432,
+        0.48019175231456757,
+        0.6445840243250132
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        23040
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 4.32,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-63",
+      "text": "A man with glasses and a beard shaves his beard with a shaver.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.14565497264266014,
+        0.30685780942440033,
+        0.4497932903468609,
+        0.6007390059530735
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        40320
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 4.68,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-11",
+      "text": "There, and through it all, my dear physician was a hero.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.16861107014119625,
+        0.3320197071880102,
+        0.45265695452690125,
+        0.5406985562294722
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        23040
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 4.32,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-62",
+      "text": "Before guns were invented, armies had to throw bullets at each other and if a bullet touched you, you had to sit out until the next war.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.16213410533964634,
+        0.3231166172772646,
+        0.4468906205147505,
+        0.5365442205220461,
+        0.6517189107835293,
+        0.6949353963136673,
+        0.7135377284139395,
+        0.7339268289506435
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        48000,
+        48000,
+        48000,
+        48000,
+        28800
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 8.44,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-4",
+      "text": "Never advertise razors by shaving a monkey, it's cruel and results in lawsuits.",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.14297674596309662,
+        0.3040169384330511,
+        0.4481252394616604,
+        0.5944399386644363,
+        0.6643014680594206
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        48000,
+        34560
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 5.56,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    },
+    {
+      "id": "chatcmpl-bench-ce0ab29a-32",
+      "text": "This technique can be heard in his \"Music for Strings, Percussion and Celesta\".",
+      "done": true,
+      "arrivals_from_first_s": [
+        0.0,
+        0.12940930016338825,
+        0.3358002286404371,
+        0.4800714813172817,
+        0.537765508517623,
+        0.5888090841472149
+      ],
+      "chunk_bytes": [
+        40320,
+        48000,
+        48000,
+        48000,
+        48000,
+        24960
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 5.36,
+      "audio_underrun_s": 0.0,
+      "audio_continuity_ok": true,
+      "underrun_event_count": 0,
+      "media_published": false
+    }
+  ],
+  "errors": [],
+  "selection_note": "All packet timelines published. Actual media: both long replies and matching text for the largest main cold-service playback deficit. Full-set quality examples selected separately."
+}

@@ -1,0 +1,242 @@
+pipeline: minicpmo_4_5
+model_runner: v1
+async_chunk: true
+session_mode: turn
+duplex_session:
+  max_sessions: 16
+trust_remote_code: true
+enable_prefix_caching: false
+connectors:
+  connector_of_shared_memory:
+    name: SharedMemoryConnector
+    extra:
+      connector_get_sleep_s: 0.01
+      connector_get_max_wait_first_chunk: 3000
+      connector_get_max_wait: 300
+      codec_chunk_frames: 25
+      codec_left_context_frames: 3
+      enable_hift_graph: true
+      cfm_cross_bucket_merge: true
+      hift_graph_continuation_frames:
+      - 3
+      - 34
+      hift_graph_exact_batch_sizes:
+      - 1
+      - 2
+      enable_cfm_graph: true
+      cfm_fused_body: true
+      cfm_npu_cross_reference_batching: true
+      enable_code2wav_encoder_graph: true
+      code2wav_encoder_graph_rows: 4
+      code2wav_encoder_max_graphs: 12
+      code2wav_encoder_capture_after: 8
+      max_graph_batch: 32
+      micro_batch_size: 4
+      cfm_precapture_empty_cache: true
+      cfm_max_graphs: 32
+      cfm_graph_precapture_at_init: true
+      token2wav_n_timesteps: 5
+stages:
+- stage_id: 0
+  max_num_seqs: 64
+  gpu_memory_utilization: 0.55
+  enforce_eager: false
+  enable_prefix_caching: false
+  tensor_parallel_size: 1
+  max_num_batched_tokens: 16384
+  devices: '0'
+  interleave_mm_strings: true
+  media_io_kwargs:
+    video:
+      fps: 1
+      num_frames: 128
+  limit_mm_per_prompt:
+    image: 64
+    audio: 64
+    video: 1
+  default_sampling_params:
+    temperature: 0.0
+    top_p: 1.0
+    top_k: -1
+    max_tokens: 2048
+    seed: 42
+    detokenize: true
+    repetition_penalty: 1.0
+  speculative_config:
+    method: ngram
+    num_speculative_tokens: 7
+    prompt_lookup_min: 1
+    prompt_lookup_max: 4
+- stage_id: 1
+  max_num_seqs: 64
+  gpu_memory_utilization: 0.15
+  enforce_eager: false
+  max_num_batched_tokens: 8192
+  max_model_len: 4096
+  devices: '0'
+  output_connectors:
+    to_stage_2: connector_of_shared_memory
+  default_sampling_params:
+    temperature: 0.8
+    top_p: 0.85
+    top_k: 25
+    repetition_penalty: 1.05
+    min_tokens: 50
+    max_tokens: 4096
+    seed: 42
+    detokenize: false
+- stage_id: 2
+  max_num_seqs: 64
+  gpu_memory_utilization: 0.18
+  enforce_eager: true
+  enable_chunked_prefill: false
+  max_num_batched_tokens: 65536
+  max_model_len: 65536
+  devices: '0'
+  input_connectors:
+    from_stage_1: connector_of_shared_memory
+  default_sampling_params:
+    temperature: 0.0
+    top_p: 1.0
+    top_k: -1
+    max_tokens: 65536
+    detokenize: true
+platforms:
+  cuda:
+    model_runner: v2
+    connectors:
+      connector_of_shared_memory:
+        extra:
+          hift_graph_continuation_frames:
+          - 3
+          - 43
+          hift_graph_capture_batch_sizes:
+          - 1
+          - 2
+          - 4
+          - 8
+          - 16
+          token2wav_spk_cpu_reference: false
+          token2wav_spk_cuda_graph: true
+          token2wav_s3_cuda_graph: true
+          ref_setup_batch_size: 4
+          token2wav_float16: true
+          cfm_drop_upstream_att_buffer: true
+          codec_chunk_frames: 25
+          token2wav_runtime_prompt_cache_size: 16
+          token2wav_ref_cpu_prefetch_workers: 0
+          micro_batch_size: 4
+    cuda_mps: true
+    stages:
+    - stage_id: 0
+      kv_cache_memory_bytes: 8589934592
+      enable_prefix_caching: false
+      kernel_config: {}
+      compilation_config: {}
+      attention_backend: TRITON_ATTN
+      speculative_config:
+        method: ngram
+        num_speculative_tokens: 7
+        prompt_lookup_min: 1
+        prompt_lookup_max: 4
+    - stage_id: 1
+      attention_backend: FLASH_ATTN
+      max_logprobs: 0
+      kv_cache_memory_bytes: 4294967296
+      speculative_config:
+        method: ngram
+        num_speculative_tokens: 15
+        prompt_lookup_min: 1
+        prompt_lookup_max: 1
+      async_scheduling: false
+      default_sampling_params:
+        stop_token_ids:
+        - 1
+      additional_config:
+        minicpmo_talker_refill_coalesce: true
+        ar_prefill_admission_min_batch: 4
+        ar_prefill_admission_max_wait_ms: 100
+        ar_prefill_admission_min_running: 1
+    - stage_id: 2
+      num_replicas: 4
+      devices: 0,0,0,0
+      gpu_memory_utilization: 0.15
+      max_num_seqs: 64
+      additional_config:
+        generation_min_batch_size: 4
+        generation_max_wait_ms: 25
+        generation_max_regular_batch: 16
+  npu:
+    model_runner: v2
+    stages:
+    - stage_id: 0
+      max_num_seqs: 8
+      gpu_memory_utilization: 0.55
+      additional_config:
+        encoder_enable_npu_graph: true
+        encoder_max_npu_graphs: 4
+      max_num_batched_tokens: 8192
+      enable_prefix_caching: false
+      compilation_config:
+        cudagraph_mode: FULL_DECODE_ONLY
+      async_scheduling: false
+      speculative_config:
+        method: ngram
+        num_speculative_tokens: 7
+        prompt_lookup_min: 1
+        prompt_lookup_max: 1
+    - stage_id: 1
+      max_num_seqs: 8
+      kv_cache_memory_bytes: 4294967296
+      gpu_memory_utilization: 0.1
+      max_num_batched_tokens: 8192
+      speculative_config:
+        method: ngram
+        num_speculative_tokens: 15
+        prompt_lookup_min: 1
+        prompt_lookup_max: 1
+      async_scheduling: false
+      default_sampling_params:
+        stop_token_ids:
+        - 1
+      compilation_config:
+        cudagraph_mode: FULL_DECODE_ONLY
+    - stage_id: 2
+      max_num_seqs: 8
+      gpu_memory_utilization: 0.22
+      additional_config:
+        code2wav_enable_npu_graph: true
+        cfm_graph_batch_buckets:
+        - 1
+        - 2
+        - 4
+        - 8
+        code2wav_max_npu_graphs: 32
+    connectors:
+      connector_of_shared_memory:
+        extra:
+          codec_chunk_frames: 32
+          token2wav_spk_cpu_reference: true
+          token2wav_runtime_prompt_cache_size: 64
+          token2wav_setup_cache_size: 4
+          token2wav_setup_host_cache_size: 64
+          cfm_drop_upstream_att_buffer: true
+          code2wav_encoder_tail_precapture: true
+          cfm_graph_capture_frames:
+          - 64
+          - 80
+          token2wav_ref_prefetch_setup: true
+  xpu:
+    model_runner: v2
+    stages:
+    - stage_id: 0
+      enable_prefix_caching: false
+  musa:
+    stages:
+    - stage_id: 0
+      enable_prefix_caching: false
+  rocm:
+    model_runner: v2
+    stages:
+    - stage_id: 0
+      enable_prefix_caching: false

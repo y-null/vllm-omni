@@ -1,0 +1,41 @@
+{
+  "comparison": {
+    "wer": {
+      "main_mean": 0.023039047254951688,
+      "pr_mean": 0.023513144236401613,
+      "delta": 0.0004740969814499226,
+      "paired_utterance_bootstrap95pct": [
+        -0.0008639378136161225,
+        0.0017716495106200986
+      ]
+    },
+    "sim": {
+      "main_mean": 0.8646135837770998,
+      "pr_mean": 0.8642879078876885,
+      "delta": -0.0003256758894113933,
+      "paired_utterance_bootstrap95pct": [
+        -0.0006412642008131918,
+        -8.89451544293624e-06
+      ]
+    },
+    "utmos": {
+      "main_mean": 3.3621283385026106,
+      "pr_mean": 3.3620388900094174,
+      "delta": -8.944849319317761e-05,
+      "paired_utterance_bootstrap95pct": [
+        -0.0003713823663180365,
+        0.00018641123109880604
+      ]
+    },
+    "rtf": {
+      "main_mean": 0.8122448175084207,
+      "pr_mean": 0.4561661445793073
+    },
+    "generated_texts_identical": true
+  },
+  "detected_adverse_WER_SIM": [
+    "sim"
+  ],
+  "qualified": false,
+  "original_audit_sha256": "948c27f47d39bab9d2c170ddd3cd386f91f37c295430313bfbb7599590fc22c8"
+}

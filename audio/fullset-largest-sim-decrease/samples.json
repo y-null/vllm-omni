@@ -1,0 +1,80 @@
+[
+  {
+    "kind": "model-generated MiniCPM-o-4_5 evaluation audio",
+    "selection": "Largest mean SIM decrease across all three matched repeats, not a typical/best-case sample.",
+    "utterance_id": "common_voice_en_628642-common_voice_en_628644",
+    "service": "main-r1",
+    "target_text": "There's nothing in it.",
+    "asr": "There's nothing in it.",
+    "wer": 0.0,
+    "sim": 0.7500311136245728,
+    "utmos": 3.2588746547698975,
+    "audio": "audio/fullset-largest-sim-decrease/main-r1.wav",
+    "sha256": "f63e38c9a3d2232e40f6dec7c7a4027d6a07c6c22f5e9899ea41dad5d5c859d3"
+  },
+  {
+    "kind": "model-generated MiniCPM-o-4_5 evaluation audio",
+    "selection": "Largest mean SIM decrease across all three matched repeats, not a typical/best-case sample.",
+    "utterance_id": "common_voice_en_628642-common_voice_en_628644",
+    "service": "pr-r1",
+    "target_text": "There's nothing in it.",
+    "asr": "There's nothing in it.",
+    "wer": 0.0,
+    "sim": 0.7467131614685059,
+    "utmos": 3.2597928047180176,
+    "audio": "audio/fullset-largest-sim-decrease/pr-r1.wav",
+    "sha256": "6221d8ea00910355ea683e505a5ad61404e8fcc20d7954f6e9876400fc09375a"
+  },
+  {
+    "kind": "model-generated MiniCPM-o-4_5 evaluation audio",
+    "selection": "Largest mean SIM decrease across all three matched repeats, not a typical/best-case sample.",
+    "utterance_id": "common_voice_en_628642-common_voice_en_628644",
+    "service": "pr-r2",
+    "target_text": "There's nothing in it.",
+    "asr": "There's nothing in it.",
+    "wer": 0.0,
+    "sim": 0.6987094879150391,
+    "utmos": 3.26247501373291,
+    "audio": "audio/fullset-largest-sim-decrease/pr-r2.wav",
+    "sha256": "1c1da56abc1cd74e0752646e70f75fe3ceac569951ff86061bae244fd6a6fa05"
+  },
+  {
+    "kind": "model-generated MiniCPM-o-4_5 evaluation audio",
+    "selection": "Largest mean SIM decrease across all three matched repeats, not a typical/best-case sample.",
+    "utterance_id": "common_voice_en_628642-common_voice_en_628644",
+    "service": "main-r2",
+    "target_text": "There's nothing in it.",
+    "asr": "There's nothing in it.",
+    "wer": 0.0,
+    "sim": 0.7696860432624817,
+    "utmos": 3.2605583667755127,
+    "audio": "audio/fullset-largest-sim-decrease/main-r2.wav",
+    "sha256": "51c799161068aade1b9c441cc369d1b63ed07b10dd66705ee79fbbe5b1100f39"
+  },
+  {
+    "kind": "model-generated MiniCPM-o-4_5 evaluation audio",
+    "selection": "Largest mean SIM decrease across all three matched repeats, not a typical/best-case sample.",
+    "utterance_id": "common_voice_en_628642-common_voice_en_628644",
+    "service": "pr-r3",
+    "target_text": "There's nothing in it.",
+    "asr": "There's nothing in it.",
+    "wer": 0.0,
+    "sim": 0.7719730138778687,
+    "utmos": 3.261805295944214,
+    "audio": "audio/fullset-largest-sim-decrease/pr-r3.wav",
+    "sha256": "5635bb029c22cc80ccfdb6218147068a57db38588372a8cda65612c09747da37"
+  },
+  {
+    "kind": "model-generated MiniCPM-o-4_5 evaluation audio",
+    "selection": "Largest mean SIM decrease across all three matched repeats, not a typical/best-case sample.",
+    "utterance_id": "common_voice_en_628642-common_voice_en_628644",
+    "service": "main-r3",
+    "target_text": "There's nothing in it.",
+    "asr": "There's nothing in it.",
+    "wer": 0.0,
+    "sim": 0.7673178911209106,
+    "utmos": 3.2604050636291504,
+    "audio": "audio/fullset-largest-sim-decrease/main-r3.wav",
+    "sha256": "40a7591af061f3a525ca7d7c7bc25820e92c126630f42949135819b8f4429f08"
+  }
+]

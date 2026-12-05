@@ -1,0 +1,10 @@
+{
+  "target": "ec4b3cb5021a84a44b9f28757136262b78b43d4f",
+  "merge_base": "80a7d9286cf34b0973fe1fd525a0d1c0c63db23b",
+  "outgoing": "40d22ead224a950bd844cbc38c570f315c3d799e",
+  "dry_merge_clean": true,
+  "merge_tree": "754893572186fad97b1af56b457746dba4c8caf6",
+  "overlap_paths": [],
+  "merged_target_gpu_benchmarked": false,
+  "guard_caveat": "The shared runner now reads upstream BatchReqState.decode_graph_eligible. It may be true for a one-token prefill with existing context, including MiniCPM. Runtime behavior of that target merge was not qualified by these GPU runs."
+}

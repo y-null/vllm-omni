@@ -1,0 +1,1065 @@
+{
+  "diagnostic_only": true,
+  "no_new_generation": true,
+  "cohort64": true,
+  "comparisons": {
+    "cold64": {
+      "delta": 0.00029018335044384,
+      "conditional_bootstrap95": [
+        -0.0009220586623996496,
+        0.001517852209508419
+      ]
+    },
+    "warm64": {
+      "delta": -0.0006018942221999168,
+      "conditional_bootstrap95": [
+        -0.00224476910661906,
+        0.0011674969224259256
+      ]
+    },
+    "mean_cold_warm": {
+      "delta": -0.0001558554358780384,
+      "conditional_bootstrap95": [
+        -0.0011784359812736511,
+        0.0008880601380951694
+      ]
+    }
+  },
+  "exact_same_waveform_repeat_max_embedding_abs_diff": 0.0,
+  "repeat_checks": 32,
+  "rows": {
+    "main-cold64": {
+      "common_voice_en_17389984-common_voice_en_17389987": {
+        "sim": 0.8546802997589111,
+        "text": "Never advertise razors by shaving a monkey, it's cruel and results in lawsuits."
+      },
+      "common_voice_en_10119832-common_voice_en_10119847": {
+        "sim": 0.8844866752624512,
+        "text": "The stained glass offered a hypnotic atmosphere."
+      },
+      "common_voice_en_17851231-common_voice_en_17851256": {
+        "sim": 0.8462976217269897,
+        "text": "A rich farm is rare in this sandy waste."
+      },
+      "common_voice_en_17281385-common_voice_en_17281393": {
+        "sim": 0.8829401731491089,
+        "text": "Lifeguards were standing on a tower, staring at the water."
+      },
+      "common_voice_en_19083094-common_voice_en_19083093": {
+        "sim": 0.8738373517990112,
+        "text": "A current list of directors is available from the Canadian Governor in Council here."
+      },
+      "common_voice_en_103675-common_voice_en_103677": {
+        "sim": 0.8371483683586121,
+        "text": "The boy knew the desert sensed his fear."
+      },
+      "common_voice_en_19635046-common_voice_en_19635047": {
+        "sim": 0.9132449626922607,
+        "text": "With his promotion to colonel, he was named director of personnel."
+      },
+      "common_voice_en_17502-common_voice_en_17503": {
+        "sim": 0.7608649730682373,
+        "text": "Songs are made to make you feel."
+      },
+      "common_voice_en_17920116-common_voice_en_17920112": {
+        "sim": 0.7608922719955444,
+        "text": "Appearances are deceptive."
+      },
+      "common_voice_en_19665909-common_voice_en_19665910": {
+        "sim": 0.8790861368179321,
+        "text": "The Reagan administration also asked Congress to ease the rule."
+      },
+      "common_voice_en_2331-common_voice_en_2332": {
+        "sim": 0.7356396913528442,
+        "text": "It isn't the money."
+      },
+      "common_voice_en_10119832-common_voice_en_10119840": {
+        "sim": 0.845633327960968,
+        "text": "Get the trust fund to the bank early."
+      },
+      "common_voice_en_24988318-common_voice_en_24988314": {
+        "sim": 0.8382943868637085,
+        "text": "The Canton consists of a mayor and five council members."
+      },
+      "common_voice_en_24988318-common_voice_en_24988361": {
+        "sim": 0.8140863180160522,
+        "text": "It had a lower rate of fire and was used as a siege engine."
+      },
+      "common_voice_en_19670674-common_voice_en_19670675": {
+        "sim": 0.696795642375946,
+        "text": "And they're really good."
+      },
+      "common_voice_en_20872478-common_voice_en_20872479": {
+        "sim": 0.8081346154212952,
+        "text": "Data according to Statistics Iceland, which collects the official statistics for Iceland."
+      },
+      "common_voice_en_21877403-common_voice_en_21877404": {
+        "sim": 0.8930140733718872,
+        "text": "The Hollywood Stock Exchange is considered a good example of a prediction market."
+      },
+      "common_voice_en_19656513-common_voice_en_19656518": {
+        "sim": 0.8801612257957458,
+        "text": "When an infected file is executed, Alabama goes memory resident."
+      },
+      "common_voice_en_18533403-common_voice_en_18533404": {
+        "sim": 0.8217867612838745,
+        "text": "Increment the order quantity if you require more than one item."
+      },
+      "common_voice_en_25204047-common_voice_en_25204042": {
+        "sim": 0.8648471236228943,
+        "text": "Lake Whitney is also part of the Texas Lakes Trail Region of North Texas."
+      },
+      "common_voice_en_25693607-common_voice_en_25693609": {
+        "sim": 0.8714130520820618,
+        "text": "An example of this is Virginia's personal property tax."
+      },
+      "common_voice_en_19933238-common_voice_en_19933256": {
+        "sim": 0.8166170716285706,
+        "text": "Carnegie High also has two won state titles in boys cross country."
+      },
+      "common_voice_en_28316626-common_voice_en_28316627": {
+        "sim": 0.8469713926315308,
+        "text": "Limited hunting is permitted on some of the sites."
+      },
+      "common_voice_en_19632634-common_voice_en_19632644": {
+        "sim": 0.7832570672035217,
+        "text": "It then became part of Poland."
+      },
+      "common_voice_en_25319086-common_voice_en_25319087": {
+        "sim": 0.8813117742538452,
+        "text": "On his return to England, he became a successful portrait painter."
+      },
+      "common_voice_en_20872043-common_voice_en_20872046": {
+        "sim": 0.8814664483070374,
+        "text": "Residents near the river downstream from the slip were evacuated."
+      },
+      "common_voice_en_25626822-common_voice_en_25626825": {
+        "sim": 0.8902047872543335,
+        "text": "Babele is one of the most popular tourist destinations in the country."
+      },
+      "common_voice_en_18693241-common_voice_en_18693240": {
+        "sim": 0.8990654945373535,
+        "text": "This paper discusses the power of the Senate to try impeachment cases."
+      },
+      "common_voice_en_23763831-common_voice_en_23763838": {
+        "sim": 0.7945899367332458,
+        "text": "The forehead and throat are black; the back of the head is grey."
+      },
+      "common_voice_en_36068063-common_voice_en_36068064": {
+        "sim": 0.8612561225891113,
+        "text": "The Sylvester family has a sports tradition."
+      },
+      "common_voice_en_29345455-common_voice_en_29345456": {
+        "sim": 0.9099940061569214,
+        "text": "An obsessive need to control others is also associated with antisocial personality disorder."
+      },
+      "common_voice_en_37793802-common_voice_en_37793816": {
+        "sim": 0.873760461807251,
+        "text": "The Giants participated in the Cactus League during spring training."
+      },
+      "common_voice_en_18647546-common_voice_en_18647545": {
+        "sim": 0.8324201107025146,
+        "text": "There, and through it all, my dear physician was a hero."
+      },
+      "common_voice_en_541573-common_voice_en_541571": {
+        "sim": 0.8670442700386047,
+        "text": "There the flood mark is ten inches."
+      },
+      "common_voice_en_37232389-common_voice_en_37190784": {
+        "sim": 0.7916712760925293,
+        "text": "She searched until she found him."
+      },
+      "common_voice_en_21345624-common_voice_en_21345625": {
+        "sim": 0.8518072366714478,
+        "text": "Raspberry fruit may protect the liver."
+      },
+      "common_voice_en_593372-common_voice_en_593370": {
+        "sim": 0.7868150472640991,
+        "text": "I had a memo from Art today."
+      },
+      "common_voice_en_23998981-common_voice_en_23998983": {
+        "sim": 0.8592784404754639,
+        "text": "One example still exists."
+      },
+      "common_voice_en_19867710-common_voice_en_19867713": {
+        "sim": 0.8606414198875427,
+        "text": "She trains and lives in Toronto."
+      },
+      "common_voice_en_25347734-common_voice_en_25347736": {
+        "sim": 0.8739823698997498,
+        "text": "He relocated to Bentonville, Arkansas, where he worked for Wal-Mart as a fitness trainer."
+      },
+      "common_voice_en_18902273-common_voice_en_18902274": {
+        "sim": 0.9180010557174683,
+        "text": "In the aftermath of this event, the National Aeronautics and Space Administration was formed."
+      },
+      "common_voice_en_22722937-common_voice_en_22722936": {
+        "sim": 0.8748621344566345,
+        "text": "This technique can be heard in his \"Music for Strings, Percussion and Celesta\"."
+      },
+      "common_voice_en_19760248-common_voice_en_19760249": {
+        "sim": 0.8744719624519348,
+        "text": "He participated in the Carolinas Campaign, the final major campaign in the Eastern Theater."
+      },
+      "common_voice_en_38573-common_voice_en_38570": {
+        "sim": 0.8514866828918457,
+        "text": "It's easy, and yet I've never done it before, he thought."
+      },
+      "common_voice_en_24504889-common_voice_en_24504891": {
+        "sim": 0.9120893478393555,
+        "text": "For the full history, see List of Southern Conference men's basketball champions."
+      },
+      "common_voice_en_25319086-common_voice_en_25319084": {
+        "sim": 0.8916923999786377,
+        "text": "Urban neglect has been followed by private housing on former industrial land."
+      },
+      "common_voice_en_509177-common_voice_en_509186": {
+        "sim": 0.9131861329078674,
+        "text": "They climbed a tall crane without securing themselves and filmed it for their YouTube channel."
+      },
+      "common_voice_en_20026430-common_voice_en_20026432": {
+        "sim": 0.8690710067749023,
+        "text": "It has Technology and Media Arts College specialist school status, and is an academy."
+      },
+      "common_voice_en_20791751-common_voice_en_20791750": {
+        "sim": 0.8962441682815552,
+        "text": "The top four finishers in the men's race were Kenyan."
+      },
+      "common_voice_en_18522556-common_voice_en_18522557": {
+        "sim": 0.8280842304229736,
+        "text": "Any tutting that's required, I'll attend to myself."
+      },
+      "common_voice_en_28003405-common_voice_en_28003409": {
+        "sim": 0.8864219784736633,
+        "text": "This is done by dividing each variable by corresponding constant quantities."
+      },
+      "common_voice_en_27935469-common_voice_en_27935466": {
+        "sim": 0.8463345766067505,
+        "text": "The crater has nearly the same low albedo as the nearby surface."
+      },
+      "common_voice_en_24015114-common_voice_en_24015142": {
+        "sim": 0.8250822424888611,
+        "text": "Each point has a financial value that is based on each quarter's financial performance."
+      },
+      "common_voice_en_20048255-common_voice_en_20048259": {
+        "sim": 0.8218129873275757,
+        "text": "Queen who were both fighting for control of the city."
+      },
+      "common_voice_en_37360566-common_voice_en_37360560": {
+        "sim": 0.8761290311813354,
+        "text": "The conservation of the wooden artifacts is an ongoing problem."
+      },
+      "common_voice_en_691043-common_voice_en_691044": {
+        "sim": 0.8393374085426331,
+        "text": "A man with glasses and a beard shaves his beard with a shaver."
+      },
+      "common_voice_en_17784-common_voice_en_17785": {
+        "sim": 0.7926990985870361,
+        "text": "Then why should they be surprised when they see one?"
+      },
+      "common_voice_en_25200065-common_voice_en_25200064": {
+        "sim": 0.8188848495483398,
+        "text": "The South wing is an outdoor pavilion overlooking the lower ovals."
+      },
+      "common_voice_en_20190570-common_voice_en_20190572": {
+        "sim": 0.907067596912384,
+        "text": "It is home to Mineral Area College, formerly known as Flat River Junior College."
+      },
+      "common_voice_en_32279839-common_voice_en_32279841": {
+        "sim": 0.8853809237480164,
+        "text": "The district includes portions of the South shore of Staten Island."
+      },
+      "common_voice_en_27935469-common_voice_en_27935467": {
+        "sim": 0.8532010316848755,
+        "text": "The railroad not only agreed, but allowed him to name the stop."
+      },
+      "common_voice_en_21352017-common_voice_en_21352021": {
+        "sim": 0.8270702958106995,
+        "text": "Roy is bilingual, and can speak English and French."
+      },
+      "common_voice_en_28917649-common_voice_en_28917650": {
+        "sim": 0.828460693359375,
+        "text": "He studied at the Collegium Capranica and the Pontifical Gregorian University."
+      },
+      "common_voice_en_682528-common_voice_en_682530": {
+        "sim": 0.8607305288314819,
+        "text": "Before guns were invented, armies had to throw bullets at each other and if a bullet touched you, you had to sit out until the next war."
+      }
+    },
+    "main-warm64": {
+      "common_voice_en_18522556-common_voice_en_18522557": {
+        "sim": 0.8386737108230591,
+        "text": "Any tutting that's required, I'll attend to myself."
+      },
+      "common_voice_en_17920116-common_voice_en_17920112": {
+        "sim": 0.7540398836135864,
+        "text": "Appearances are deceptive."
+      },
+      "common_voice_en_10119832-common_voice_en_10119840": {
+        "sim": 0.8512610793113708,
+        "text": "Get the trust fund to the bank early."
+      },
+      "common_voice_en_10119832-common_voice_en_10119847": {
+        "sim": 0.8874419927597046,
+        "text": "The stained glass offered a hypnotic atmosphere."
+      },
+      "common_voice_en_17389984-common_voice_en_17389987": {
+        "sim": 0.8467531204223633,
+        "text": "Never advertise razors by shaving a monkey, it's cruel and results in lawsuits."
+      },
+      "common_voice_en_20872478-common_voice_en_20872479": {
+        "sim": 0.8073731660842896,
+        "text": "Data according to Statistics Iceland, which collects the official statistics for Iceland."
+      },
+      "common_voice_en_18693241-common_voice_en_18693240": {
+        "sim": 0.9066187143325806,
+        "text": "This paper discusses the power of the Senate to try impeachment cases."
+      },
+      "common_voice_en_17281385-common_voice_en_17281393": {
+        "sim": 0.8810476660728455,
+        "text": "Lifeguards were standing on a tower, staring at the water."
+      },
+      "common_voice_en_19083094-common_voice_en_19083093": {
+        "sim": 0.8778127431869507,
+        "text": "A current list of directors is available from the Canadian Governor in Council here."
+      },
+      "common_voice_en_20048255-common_voice_en_20048259": {
+        "sim": 0.8344731330871582,
+        "text": "Queen who were both fighting for control of the city."
+      },
+      "common_voice_en_17784-common_voice_en_17785": {
+        "sim": 0.7880275845527649,
+        "text": "Then why should they be surprised when they see one?"
+      },
+      "common_voice_en_21345624-common_voice_en_21345625": {
+        "sim": 0.8405755758285522,
+        "text": "Raspberry fruit may protect the liver."
+      },
+      "common_voice_en_23763831-common_voice_en_23763838": {
+        "sim": 0.7950555086135864,
+        "text": "The forehead and throat are black; the back of the head is grey."
+      },
+      "common_voice_en_19665909-common_voice_en_19665910": {
+        "sim": 0.877457320690155,
+        "text": "The Reagan administration also asked Congress to ease the rule."
+      },
+      "common_voice_en_19670674-common_voice_en_19670675": {
+        "sim": 0.6946709752082825,
+        "text": "And they're really good."
+      },
+      "common_voice_en_18902273-common_voice_en_18902274": {
+        "sim": 0.915132999420166,
+        "text": "In the aftermath of this event, the National Aeronautics and Space Administration was formed."
+      },
+      "common_voice_en_20872043-common_voice_en_20872046": {
+        "sim": 0.876565158367157,
+        "text": "Residents near the river downstream from the slip were evacuated."
+      },
+      "common_voice_en_19933238-common_voice_en_19933256": {
+        "sim": 0.8355698585510254,
+        "text": "Carnegie High also has two won state titles in boys cross country."
+      },
+      "common_voice_en_25319086-common_voice_en_25319087": {
+        "sim": 0.8816959261894226,
+        "text": "On his return to England, he became a successful portrait painter."
+      },
+      "common_voice_en_20026430-common_voice_en_20026432": {
+        "sim": 0.8684964179992676,
+        "text": "It has Technology and Media Arts College specialist school status, and is an academy."
+      },
+      "common_voice_en_103675-common_voice_en_103677": {
+        "sim": 0.8262430429458618,
+        "text": "The boy knew the desert sensed his fear."
+      },
+      "common_voice_en_18533403-common_voice_en_18533404": {
+        "sim": 0.8283980488777161,
+        "text": "Increment the order quantity if you require more than one item."
+      },
+      "common_voice_en_25200065-common_voice_en_25200064": {
+        "sim": 0.8274438381195068,
+        "text": "The South wing is an outdoor pavilion overlooking the lower ovals."
+      },
+      "common_voice_en_23998981-common_voice_en_23998983": {
+        "sim": 0.8447077870368958,
+        "text": "One example still exists."
+      },
+      "common_voice_en_19867710-common_voice_en_19867713": {
+        "sim": 0.863455593585968,
+        "text": "She trains and lives in Toronto."
+      },
+      "common_voice_en_19760248-common_voice_en_19760249": {
+        "sim": 0.874920129776001,
+        "text": "He participated in the Carolinas Campaign, the final major campaign in the Eastern Theater."
+      },
+      "common_voice_en_27935469-common_voice_en_27935466": {
+        "sim": 0.8465818166732788,
+        "text": "The crater has nearly the same low albedo as the nearby surface."
+      },
+      "common_voice_en_25693607-common_voice_en_25693609": {
+        "sim": 0.8716161847114563,
+        "text": "An example of this is Virginia's personal property tax."
+      },
+      "common_voice_en_37360566-common_voice_en_37360560": {
+        "sim": 0.8760026693344116,
+        "text": "The conservation of the wooden artifacts is an ongoing problem."
+      },
+      "common_voice_en_691043-common_voice_en_691044": {
+        "sim": 0.8403791785240173,
+        "text": "A man with glasses and a beard shaves his beard with a shaver."
+      },
+      "common_voice_en_27935469-common_voice_en_27935467": {
+        "sim": 0.8534944653511047,
+        "text": "The railroad not only agreed, but allowed him to name the stop."
+      },
+      "common_voice_en_19656513-common_voice_en_19656518": {
+        "sim": 0.8797761797904968,
+        "text": "When an infected file is executed, Alabama goes memory resident."
+      },
+      "common_voice_en_24504889-common_voice_en_24504891": {
+        "sim": 0.9119652509689331,
+        "text": "For the full history, see List of Southern Conference men's basketball champions."
+      },
+      "common_voice_en_509177-common_voice_en_509186": {
+        "sim": 0.9129582643508911,
+        "text": "They climbed a tall crane without securing themselves and filmed it for their YouTube channel."
+      },
+      "common_voice_en_18647546-common_voice_en_18647545": {
+        "sim": 0.832478404045105,
+        "text": "There, and through it all, my dear physician was a hero."
+      },
+      "common_voice_en_20190570-common_voice_en_20190572": {
+        "sim": 0.9073750376701355,
+        "text": "It is home to Mineral Area College, formerly known as Flat River Junior College."
+      },
+      "common_voice_en_28316626-common_voice_en_28316627": {
+        "sim": 0.8464939594268799,
+        "text": "Limited hunting is permitted on some of the sites."
+      },
+      "common_voice_en_25204047-common_voice_en_25204042": {
+        "sim": 0.8632752895355225,
+        "text": "Lake Whitney is also part of the Texas Lakes Trail Region of North Texas."
+      },
+      "common_voice_en_25319086-common_voice_en_25319084": {
+        "sim": 0.8915565609931946,
+        "text": "Urban neglect has been followed by private housing on former industrial land."
+      },
+      "common_voice_en_36068063-common_voice_en_36068064": {
+        "sim": 0.861648440361023,
+        "text": "The Sylvester family has a sports tradition."
+      },
+      "common_voice_en_17502-common_voice_en_17503": {
+        "sim": 0.7622666954994202,
+        "text": "Songs are made to make you feel."
+      },
+      "common_voice_en_19632634-common_voice_en_19632644": {
+        "sim": 0.7844841480255127,
+        "text": "It then became part of Poland."
+      },
+      "common_voice_en_37232389-common_voice_en_37190784": {
+        "sim": 0.7916219830513,
+        "text": "She searched until she found him."
+      },
+      "common_voice_en_2331-common_voice_en_2332": {
+        "sim": 0.7383178472518921,
+        "text": "It isn't the money."
+      },
+      "common_voice_en_593372-common_voice_en_593370": {
+        "sim": 0.7869309186935425,
+        "text": "I had a memo from Art today."
+      },
+      "common_voice_en_541573-common_voice_en_541571": {
+        "sim": 0.8677871823310852,
+        "text": "There the flood mark is ten inches."
+      },
+      "common_voice_en_22722937-common_voice_en_22722936": {
+        "sim": 0.8753986358642578,
+        "text": "This technique can be heard in his \"Music for Strings, Percussion and Celesta\"."
+      },
+      "common_voice_en_19635046-common_voice_en_19635047": {
+        "sim": 0.9095629453659058,
+        "text": "With his promotion to colonel, he was named director of personnel."
+      },
+      "common_voice_en_29345455-common_voice_en_29345456": {
+        "sim": 0.9096900224685669,
+        "text": "An obsessive need to control others is also associated with antisocial personality disorder."
+      },
+      "common_voice_en_32279839-common_voice_en_32279841": {
+        "sim": 0.8848876953125,
+        "text": "The district includes portions of the South shore of Staten Island."
+      },
+      "common_voice_en_24988318-common_voice_en_24988361": {
+        "sim": 0.8176562190055847,
+        "text": "It had a lower rate of fire and was used as a siege engine."
+      },
+      "common_voice_en_37793802-common_voice_en_37793816": {
+        "sim": 0.8724302649497986,
+        "text": "The Giants participated in the Cactus League during spring training."
+      },
+      "common_voice_en_28003405-common_voice_en_28003409": {
+        "sim": 0.8847410678863525,
+        "text": "This is done by dividing each variable by corresponding constant quantities."
+      },
+      "common_voice_en_25626822-common_voice_en_25626825": {
+        "sim": 0.8899264931678772,
+        "text": "Babele is one of the most popular tourist destinations in the country."
+      },
+      "common_voice_en_21352017-common_voice_en_21352021": {
+        "sim": 0.8274408578872681,
+        "text": "Roy is bilingual, and can speak English and French."
+      },
+      "common_voice_en_21877403-common_voice_en_21877404": {
+        "sim": 0.89275723695755,
+        "text": "The Hollywood Stock Exchange is considered a good example of a prediction market."
+      },
+      "common_voice_en_38573-common_voice_en_38570": {
+        "sim": 0.8507788181304932,
+        "text": "It's easy, and yet I've never done it before, he thought."
+      },
+      "common_voice_en_20791751-common_voice_en_20791750": {
+        "sim": 0.8972615003585815,
+        "text": "The top four finishers in the men's race were Kenyan."
+      },
+      "common_voice_en_24988318-common_voice_en_24988314": {
+        "sim": 0.8389297723770142,
+        "text": "The Canton consists of a mayor and five council members."
+      },
+      "common_voice_en_24015114-common_voice_en_24015142": {
+        "sim": 0.8259186744689941,
+        "text": "Each point has a financial value that is based on each quarter's financial performance."
+      },
+      "common_voice_en_17851231-common_voice_en_17851256": {
+        "sim": 0.855299711227417,
+        "text": "A rich farm is rare in this sandy waste."
+      },
+      "common_voice_en_28917649-common_voice_en_28917650": {
+        "sim": 0.8286612033843994,
+        "text": "He studied at the Collegium Capranica and the Pontifical Gregorian University."
+      },
+      "common_voice_en_25347734-common_voice_en_25347736": {
+        "sim": 0.8729214072227478,
+        "text": "He relocated to Bentonville, Arkansas, where he worked for Wal-Mart as a fitness trainer."
+      },
+      "common_voice_en_682528-common_voice_en_682530": {
+        "sim": 0.8609064817428589,
+        "text": "Before guns were invented, armies had to throw bullets at each other and if a bullet touched you, you had to sit out until the next war."
+      }
+    },
+    "pr-cold64": {
+      "common_voice_en_18522556-common_voice_en_18522557": {
+        "sim": 0.8503044843673706,
+        "text": "Any tutting that's required, I'll attend to myself."
+      },
+      "common_voice_en_18647546-common_voice_en_18647545": {
+        "sim": 0.8322972059249878,
+        "text": "There, and through it all, my dear physician was a hero."
+      },
+      "common_voice_en_17281385-common_voice_en_17281393": {
+        "sim": 0.875903844833374,
+        "text": "Lifeguards were standing on a tower, staring at the water."
+      },
+      "common_voice_en_19665909-common_voice_en_19665910": {
+        "sim": 0.8797419667243958,
+        "text": "The Reagan administration also asked Congress to ease the rule."
+      },
+      "common_voice_en_20872043-common_voice_en_20872046": {
+        "sim": 0.8778328895568848,
+        "text": "Residents near the river downstream from the slip were evacuated."
+      },
+      "common_voice_en_21877403-common_voice_en_21877404": {
+        "sim": 0.8858669400215149,
+        "text": "The Hollywood Stock Exchange is considered a good example of a prediction market."
+      },
+      "common_voice_en_24988318-common_voice_en_24988361": {
+        "sim": 0.8231444358825684,
+        "text": "It had a lower rate of fire and was used as a siege engine."
+      },
+      "common_voice_en_19656513-common_voice_en_19656518": {
+        "sim": 0.8742260932922363,
+        "text": "When an infected file is executed, Alabama goes memory resident."
+      },
+      "common_voice_en_22722937-common_voice_en_22722936": {
+        "sim": 0.8748310208320618,
+        "text": "This technique can be heard in his \"Music for Strings, Percussion and Celesta\"."
+      },
+      "common_voice_en_17389984-common_voice_en_17389987": {
+        "sim": 0.847167432308197,
+        "text": "Never advertise razors by shaving a monkey, it's cruel and results in lawsuits."
+      },
+      "common_voice_en_20026430-common_voice_en_20026432": {
+        "sim": 0.8692063689231873,
+        "text": "It has Technology and Media Arts College specialist school status, and is an academy."
+      },
+      "common_voice_en_24988318-common_voice_en_24988314": {
+        "sim": 0.839495837688446,
+        "text": "The Canton consists of a mayor and five council members."
+      },
+      "common_voice_en_103675-common_voice_en_103677": {
+        "sim": 0.8269993662834167,
+        "text": "The boy knew the desert sensed his fear."
+      },
+      "common_voice_en_18693241-common_voice_en_18693240": {
+        "sim": 0.8990551233291626,
+        "text": "This paper discusses the power of the Senate to try impeachment cases."
+      },
+      "common_voice_en_18533403-common_voice_en_18533404": {
+        "sim": 0.8213117122650146,
+        "text": "Increment the order quantity if you require more than one item."
+      },
+      "common_voice_en_23998981-common_voice_en_23998983": {
+        "sim": 0.8587874174118042,
+        "text": "One example still exists."
+      },
+      "common_voice_en_19867710-common_voice_en_19867713": {
+        "sim": 0.8613288402557373,
+        "text": "She trains and lives in Toronto."
+      },
+      "common_voice_en_2331-common_voice_en_2332": {
+        "sim": 0.7361304759979248,
+        "text": "It isn't the money."
+      },
+      "common_voice_en_17502-common_voice_en_17503": {
+        "sim": 0.7622047066688538,
+        "text": "Songs are made to make you feel."
+      },
+      "common_voice_en_18902273-common_voice_en_18902274": {
+        "sim": 0.9180784821510315,
+        "text": "In the aftermath of this event, the National Aeronautics and Space Administration was formed."
+      },
+      "common_voice_en_25200065-common_voice_en_25200064": {
+        "sim": 0.8189865350723267,
+        "text": "The South wing is an outdoor pavilion overlooking the lower ovals."
+      },
+      "common_voice_en_19933238-common_voice_en_19933256": {
+        "sim": 0.8157633543014526,
+        "text": "Carnegie High also has two won state titles in boys cross country."
+      },
+      "common_voice_en_28003405-common_voice_en_28003409": {
+        "sim": 0.8861274123191833,
+        "text": "This is done by dividing each variable by corresponding constant quantities."
+      },
+      "common_voice_en_20190570-common_voice_en_20190572": {
+        "sim": 0.9072617292404175,
+        "text": "It is home to Mineral Area College, formerly known as Flat River Junior College."
+      },
+      "common_voice_en_25319086-common_voice_en_25319087": {
+        "sim": 0.8813714385032654,
+        "text": "On his return to England, he became a successful portrait painter."
+      },
+      "common_voice_en_17920116-common_voice_en_17920112": {
+        "sim": 0.7661254405975342,
+        "text": "Appearances are deceptive."
+      },
+      "common_voice_en_19670674-common_voice_en_19670675": {
+        "sim": 0.6976703405380249,
+        "text": "And they're really good."
+      },
+      "common_voice_en_593372-common_voice_en_593370": {
+        "sim": 0.7865304946899414,
+        "text": "I had a memo from Art today."
+      },
+      "common_voice_en_21345624-common_voice_en_21345625": {
+        "sim": 0.8519494533538818,
+        "text": "Raspberry fruit may protect the liver."
+      },
+      "common_voice_en_19760248-common_voice_en_19760249": {
+        "sim": 0.8740167617797852,
+        "text": "He participated in the Carolinas Campaign, the final major campaign in the Eastern Theater."
+      },
+      "common_voice_en_25347734-common_voice_en_25347736": {
+        "sim": 0.8736873865127563,
+        "text": "He relocated to Bentonville, Arkansas, where he worked for Wal-Mart as a fitness trainer."
+      },
+      "common_voice_en_25693607-common_voice_en_25693609": {
+        "sim": 0.8717414140701294,
+        "text": "An example of this is Virginia's personal property tax."
+      },
+      "common_voice_en_29345455-common_voice_en_29345456": {
+        "sim": 0.9101015329360962,
+        "text": "An obsessive need to control others is also associated with antisocial personality disorder."
+      },
+      "common_voice_en_19635046-common_voice_en_19635047": {
+        "sim": 0.908302366733551,
+        "text": "With his promotion to colonel, he was named director of personnel."
+      },
+      "common_voice_en_19083094-common_voice_en_19083093": {
+        "sim": 0.8770133852958679,
+        "text": "A current list of directors is available from the Canadian Governor in Council here."
+      },
+      "common_voice_en_32279839-common_voice_en_32279841": {
+        "sim": 0.8848190307617188,
+        "text": "The district includes portions of the South shore of Staten Island."
+      },
+      "common_voice_en_25626822-common_voice_en_25626825": {
+        "sim": 0.8902562856674194,
+        "text": "Babele is one of the most popular tourist destinations in the country."
+      },
+      "common_voice_en_19632634-common_voice_en_19632644": {
+        "sim": 0.7810912132263184,
+        "text": "It then became part of Poland."
+      },
+      "common_voice_en_541573-common_voice_en_541571": {
+        "sim": 0.8679078817367554,
+        "text": "There the flood mark is ten inches."
+      },
+      "common_voice_en_37232389-common_voice_en_37190784": {
+        "sim": 0.7909794449806213,
+        "text": "She searched until she found him."
+      },
+      "common_voice_en_28917649-common_voice_en_28917650": {
+        "sim": 0.8280746936798096,
+        "text": "He studied at the Collegium Capranica and the Pontifical Gregorian University."
+      },
+      "common_voice_en_17851231-common_voice_en_17851256": {
+        "sim": 0.851509690284729,
+        "text": "A rich farm is rare in this sandy waste."
+      },
+      "common_voice_en_37360566-common_voice_en_37360560": {
+        "sim": 0.8803831338882446,
+        "text": "The conservation of the wooden artifacts is an ongoing problem."
+      },
+      "common_voice_en_38573-common_voice_en_38570": {
+        "sim": 0.8517500162124634,
+        "text": "It's easy, and yet I've never done it before, he thought."
+      },
+      "common_voice_en_24504889-common_voice_en_24504891": {
+        "sim": 0.9077901840209961,
+        "text": "For the full history, see List of Southern Conference men's basketball champions."
+      },
+      "common_voice_en_25319086-common_voice_en_25319084": {
+        "sim": 0.8936098217964172,
+        "text": "Urban neglect has been followed by private housing on former industrial land."
+      },
+      "common_voice_en_23763831-common_voice_en_23763838": {
+        "sim": 0.7937252521514893,
+        "text": "The forehead and throat are black; the back of the head is grey."
+      },
+      "common_voice_en_10119832-common_voice_en_10119847": {
+        "sim": 0.8875117301940918,
+        "text": "The stained glass offered a hypnotic atmosphere."
+      },
+      "common_voice_en_24015114-common_voice_en_24015142": {
+        "sim": 0.8247422575950623,
+        "text": "Each point has a financial value that is based on each quarter's financial performance."
+      },
+      "common_voice_en_20791751-common_voice_en_20791750": {
+        "sim": 0.8963726758956909,
+        "text": "The top four finishers in the men's race were Kenyan."
+      },
+      "common_voice_en_20872478-common_voice_en_20872479": {
+        "sim": 0.808260440826416,
+        "text": "Data according to Statistics Iceland, which collects the official statistics for Iceland."
+      },
+      "common_voice_en_27935469-common_voice_en_27935467": {
+        "sim": 0.8503711223602295,
+        "text": "The railroad not only agreed, but allowed him to name the stop."
+      },
+      "common_voice_en_691043-common_voice_en_691044": {
+        "sim": 0.8367226123809814,
+        "text": "A man with glasses and a beard shaves his beard with a shaver."
+      },
+      "common_voice_en_17784-common_voice_en_17785": {
+        "sim": 0.7916381359100342,
+        "text": "Then why should they be surprised when they see one?"
+      },
+      "common_voice_en_36068063-common_voice_en_36068064": {
+        "sim": 0.8711967468261719,
+        "text": "The Sylvester family has a sports tradition."
+      },
+      "common_voice_en_21352017-common_voice_en_21352021": {
+        "sim": 0.8274854421615601,
+        "text": "Roy is bilingual, and can speak English and French."
+      },
+      "common_voice_en_37793802-common_voice_en_37793816": {
+        "sim": 0.8746919631958008,
+        "text": "The Giants participated in the Cactus League during spring training."
+      },
+      "common_voice_en_509177-common_voice_en_509186": {
+        "sim": 0.9155533313751221,
+        "text": "They climbed a tall crane without securing themselves and filmed it for their YouTube channel."
+      },
+      "common_voice_en_10119832-common_voice_en_10119840": {
+        "sim": 0.8501505851745605,
+        "text": "Get the trust fund to the bank early."
+      },
+      "common_voice_en_27935469-common_voice_en_27935466": {
+        "sim": 0.84964919090271,
+        "text": "The crater has nearly the same low albedo as the nearby surface."
+      },
+      "common_voice_en_25204047-common_voice_en_25204042": {
+        "sim": 0.8656959533691406,
+        "text": "Lake Whitney is also part of the Texas Lakes Trail Region of North Texas."
+      },
+      "common_voice_en_20048255-common_voice_en_20048259": {
+        "sim": 0.8365514278411865,
+        "text": "Queen who were both fighting for control of the city."
+      },
+      "common_voice_en_28316626-common_voice_en_28316627": {
+        "sim": 0.8344361782073975,
+        "text": "Limited hunting is permitted on some of the sites."
+      },
+      "common_voice_en_682528-common_voice_en_682530": {
+        "sim": 0.8583237528800964,
+        "text": "Before guns were invented, armies had to throw bullets at each other and if a bullet touched you, you had to sit out until the next war."
+      }
+    },
+    "pr-warm64": {
+      "common_voice_en_17851231-common_voice_en_17851256": {
+        "sim": 0.846179723739624,
+        "text": "A rich farm is rare in this sandy waste."
+      },
+      "common_voice_en_10119832-common_voice_en_10119847": {
+        "sim": 0.883720874786377,
+        "text": "The stained glass offered a hypnotic atmosphere."
+      },
+      "common_voice_en_17502-common_voice_en_17503": {
+        "sim": 0.7667630910873413,
+        "text": "Songs are made to make you feel."
+      },
+      "common_voice_en_19670674-common_voice_en_19670675": {
+        "sim": 0.7243492603302002,
+        "text": "And they're really good."
+      },
+      "common_voice_en_17784-common_voice_en_17785": {
+        "sim": 0.7901353240013123,
+        "text": "Then why should they be surprised when they see one?"
+      },
+      "common_voice_en_103675-common_voice_en_103677": {
+        "sim": 0.8159182071685791,
+        "text": "The boy knew the desert sensed his fear."
+      },
+      "common_voice_en_18522556-common_voice_en_18522557": {
+        "sim": 0.8305729627609253,
+        "text": "Any tutting that's required, I'll attend to myself."
+      },
+      "common_voice_en_20791751-common_voice_en_20791750": {
+        "sim": 0.8961607217788696,
+        "text": "The top four finishers in the men's race were Kenyan."
+      },
+      "common_voice_en_24988318-common_voice_en_24988314": {
+        "sim": 0.8362809419631958,
+        "text": "The Canton consists of a mayor and five council members."
+      },
+      "common_voice_en_24504889-common_voice_en_24504891": {
+        "sim": 0.9004004597663879,
+        "text": "For the full history, see List of Southern Conference men's basketball champions."
+      },
+      "common_voice_en_19632634-common_voice_en_19632644": {
+        "sim": 0.789002537727356,
+        "text": "It then became part of Poland."
+      },
+      "common_voice_en_17281385-common_voice_en_17281393": {
+        "sim": 0.8832098841667175,
+        "text": "Lifeguards were standing on a tower, staring at the water."
+      },
+      "common_voice_en_21877403-common_voice_en_21877404": {
+        "sim": 0.8850133419036865,
+        "text": "The Hollywood Stock Exchange is considered a good example of a prediction market."
+      },
+      "common_voice_en_19665909-common_voice_en_19665910": {
+        "sim": 0.8799600601196289,
+        "text": "The Reagan administration also asked Congress to ease the rule."
+      },
+      "common_voice_en_21345624-common_voice_en_21345625": {
+        "sim": 0.8511230945587158,
+        "text": "Raspberry fruit may protect the liver."
+      },
+      "common_voice_en_20872478-common_voice_en_20872479": {
+        "sim": 0.8100814819335938,
+        "text": "Data according to Statistics Iceland, which collects the official statistics for Iceland."
+      },
+      "common_voice_en_25319086-common_voice_en_25319087": {
+        "sim": 0.8867270946502686,
+        "text": "On his return to England, he became a successful portrait painter."
+      },
+      "common_voice_en_17920116-common_voice_en_17920112": {
+        "sim": 0.7650798559188843,
+        "text": "Appearances are deceptive."
+      },
+      "common_voice_en_23998981-common_voice_en_23998983": {
+        "sim": 0.8422969579696655,
+        "text": "One example still exists."
+      },
+      "common_voice_en_20026430-common_voice_en_20026432": {
+        "sim": 0.8677325248718262,
+        "text": "It has Technology and Media Arts College specialist school status, and is an academy."
+      },
+      "common_voice_en_10119832-common_voice_en_10119840": {
+        "sim": 0.84000164270401,
+        "text": "Get the trust fund to the bank early."
+      },
+      "common_voice_en_27935469-common_voice_en_27935467": {
+        "sim": 0.8435447216033936,
+        "text": "The railroad not only agreed, but allowed him to name the stop."
+      },
+      "common_voice_en_18693241-common_voice_en_18693240": {
+        "sim": 0.8986229300498962,
+        "text": "This paper discusses the power of the Senate to try impeachment cases."
+      },
+      "common_voice_en_37232389-common_voice_en_37190784": {
+        "sim": 0.7922090291976929,
+        "text": "She searched until she found him."
+      },
+      "common_voice_en_25693607-common_voice_en_25693609": {
+        "sim": 0.8716357946395874,
+        "text": "An example of this is Virginia's personal property tax."
+      },
+      "common_voice_en_20048255-common_voice_en_20048259": {
+        "sim": 0.8219265937805176,
+        "text": "Queen who were both fighting for control of the city."
+      },
+      "common_voice_en_25319086-common_voice_en_25319084": {
+        "sim": 0.8917983174324036,
+        "text": "Urban neglect has been followed by private housing on former industrial land."
+      },
+      "common_voice_en_21352017-common_voice_en_21352021": {
+        "sim": 0.827057957649231,
+        "text": "Roy is bilingual, and can speak English and French."
+      },
+      "common_voice_en_19867710-common_voice_en_19867713": {
+        "sim": 0.8639644384384155,
+        "text": "She trains and lives in Toronto."
+      },
+      "common_voice_en_25347734-common_voice_en_25347736": {
+        "sim": 0.875460147857666,
+        "text": "He relocated to Bentonville, Arkansas, where he worked for Wal-Mart as a fitness trainer."
+      },
+      "common_voice_en_32279839-common_voice_en_32279841": {
+        "sim": 0.8842422366142273,
+        "text": "The district includes portions of the South shore of Staten Island."
+      },
+      "common_voice_en_24988318-common_voice_en_24988361": {
+        "sim": 0.8063501715660095,
+        "text": "It had a lower rate of fire and was used as a siege engine."
+      },
+      "common_voice_en_25626822-common_voice_en_25626825": {
+        "sim": 0.889320969581604,
+        "text": "Babele is one of the most popular tourist destinations in the country."
+      },
+      "common_voice_en_27935469-common_voice_en_27935466": {
+        "sim": 0.852281391620636,
+        "text": "The crater has nearly the same low albedo as the nearby surface."
+      },
+      "common_voice_en_37360566-common_voice_en_37360560": {
+        "sim": 0.8839389085769653,
+        "text": "The conservation of the wooden artifacts is an ongoing problem."
+      },
+      "common_voice_en_37793802-common_voice_en_37793816": {
+        "sim": 0.8741247057914734,
+        "text": "The Giants participated in the Cactus League during spring training."
+      },
+      "common_voice_en_19656513-common_voice_en_19656518": {
+        "sim": 0.8785461187362671,
+        "text": "When an infected file is executed, Alabama goes memory resident."
+      },
+      "common_voice_en_28316626-common_voice_en_28316627": {
+        "sim": 0.8473591804504395,
+        "text": "Limited hunting is permitted on some of the sites."
+      },
+      "common_voice_en_24015114-common_voice_en_24015142": {
+        "sim": 0.8244438171386719,
+        "text": "Each point has a financial value that is based on each quarter's financial performance."
+      },
+      "common_voice_en_25204047-common_voice_en_25204042": {
+        "sim": 0.8658701777458191,
+        "text": "Lake Whitney is also part of the Texas Lakes Trail Region of North Texas."
+      },
+      "common_voice_en_38573-common_voice_en_38570": {
+        "sim": 0.8595061302185059,
+        "text": "It's easy, and yet I've never done it before, he thought."
+      },
+      "common_voice_en_28003405-common_voice_en_28003409": {
+        "sim": 0.8846907615661621,
+        "text": "This is done by dividing each variable by corresponding constant quantities."
+      },
+      "common_voice_en_25200065-common_voice_en_25200064": {
+        "sim": 0.8167904615402222,
+        "text": "The South wing is an outdoor pavilion overlooking the lower ovals."
+      },
+      "common_voice_en_20190570-common_voice_en_20190572": {
+        "sim": 0.9073245525360107,
+        "text": "It is home to Mineral Area College, formerly known as Flat River Junior College."
+      },
+      "common_voice_en_593372-common_voice_en_593370": {
+        "sim": 0.7870405912399292,
+        "text": "I had a memo from Art today."
+      },
+      "common_voice_en_2331-common_voice_en_2332": {
+        "sim": 0.729716420173645,
+        "text": "It isn't the money."
+      },
+      "common_voice_en_541573-common_voice_en_541571": {
+        "sim": 0.8679810762405396,
+        "text": "There the flood mark is ten inches."
+      },
+      "common_voice_en_28917649-common_voice_en_28917650": {
+        "sim": 0.8286539912223816,
+        "text": "He studied at the Collegium Capranica and the Pontifical Gregorian University."
+      },
+      "common_voice_en_18902273-common_voice_en_18902274": {
+        "sim": 0.9157583713531494,
+        "text": "In the aftermath of this event, the National Aeronautics and Space Administration was formed."
+      },
+      "common_voice_en_19760248-common_voice_en_19760249": {
+        "sim": 0.8761472105979919,
+        "text": "He participated in the Carolinas Campaign, the final major campaign in the Eastern Theater."
+      },
+      "common_voice_en_23763831-common_voice_en_23763838": {
+        "sim": 0.7932438254356384,
+        "text": "The forehead and throat are black; the back of the head is grey."
+      },
+      "common_voice_en_509177-common_voice_en_509186": {
+        "sim": 0.9165911078453064,
+        "text": "They climbed a tall crane without securing themselves and filmed it for their YouTube channel."
+      },
+      "common_voice_en_19083094-common_voice_en_19083093": {
+        "sim": 0.8734240531921387,
+        "text": "A current list of directors is available from the Canadian Governor in Council here."
+      },
+      "common_voice_en_19933238-common_voice_en_19933256": {
+        "sim": 0.841060996055603,
+        "text": "Carnegie High also has two won state titles in boys cross country."
+      },
+      "common_voice_en_29345455-common_voice_en_29345456": {
+        "sim": 0.8990660905838013,
+        "text": "An obsessive need to control others is also associated with antisocial personality disorder."
+      },
+      "common_voice_en_18533403-common_voice_en_18533404": {
+        "sim": 0.8204423189163208,
+        "text": "Increment the order quantity if you require more than one item."
+      },
+      "common_voice_en_19635046-common_voice_en_19635047": {
+        "sim": 0.90455162525177,
+        "text": "With his promotion to colonel, he was named director of personnel."
+      },
+      "common_voice_en_36068063-common_voice_en_36068064": {
+        "sim": 0.8708417415618896,
+        "text": "The Sylvester family has a sports tradition."
+      },
+      "common_voice_en_20872043-common_voice_en_20872046": {
+        "sim": 0.8848510980606079,
+        "text": "Residents near the river downstream from the slip were evacuated."
+      },
+      "common_voice_en_691043-common_voice_en_691044": {
+        "sim": 0.8368174433708191,
+        "text": "A man with glasses and a beard shaves his beard with a shaver."
+      },
+      "common_voice_en_18647546-common_voice_en_18647545": {
+        "sim": 0.8328920006752014,
+        "text": "There, and through it all, my dear physician was a hero."
+      },
+      "common_voice_en_682528-common_voice_en_682530": {
+        "sim": 0.8606639504432678,
+        "text": "Before guns were invented, armies had to throw bullets at each other and if a bullet touched you, you had to sit out until the next war."
+      },
+      "common_voice_en_17389984-common_voice_en_17389987": {
+        "sim": 0.8377619385719299,
+        "text": "Never advertise razors by shaving a monkey, it's cruel and results in lawsuits."
+      },
+      "common_voice_en_22722937-common_voice_en_22722936": {
+        "sim": 0.8783438205718994,
+        "text": "This technique can be heard in his \"Music for Strings, Percussion and Celesta\"."
+      }
+    }
+  },
+  "limits": "Small saved stream cohort, cold/warm are two passes in each same service, not independent full1088 services. Does not replace original adverse full-set result or change its gate."
+}

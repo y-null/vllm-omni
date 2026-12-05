@@ -1,0 +1,10 @@
+{
+  "exit_code": 1,
+  "tests": 11,
+  "failures": 4,
+  "errors": 0,
+  "skipped": 0,
+  "before": true,
+  "revision": "80a7d9286cf34b0973fe1fd525a0d1c0c63db23b",
+  "source_json_sha256": "807fee0c52d85bf2a66112bbf6e07a8e088aa0f62d2601a6b6fa5920ad41bbf5"
+}

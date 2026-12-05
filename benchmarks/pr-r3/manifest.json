@@ -1,0 +1,37 @@
+{
+  "revision": "20289603d7f30ca533bf0a4c97ba3854ab22abbf",
+  "model": "openbmb/MiniCPM-o-4_5",
+  "model_snapshot": "503e754207c94da6bb26850b4469f367c9ea3582",
+  "workload_plan": [
+    [
+      "c1-n32",
+      1,
+      32,
+      2
+    ],
+    [
+      "c16-n256",
+      16,
+      256,
+      16
+    ],
+    [
+      "c32-n512",
+      32,
+      512,
+      32
+    ],
+    [
+      "c64-n1088",
+      64,
+      1088,
+      0
+    ]
+  ],
+  "benchmark_seed": 0,
+  "full_quality": true,
+  "single_physical_gpu": true,
+  "original_manifest_sha256": "62b3e8cd1d2d23f612f821028f6af3bc61e6988baec8e78b0b8bb815aa7a5124",
+  "startup_metadata_accelerator_sha256": "843cae8cbd54f5b06023744729c21465a3e3f6902163b16b9ec6c957063a6844",
+  "harness_sha256": "6d5a4dd98a8130bc0a34b8a9c25b3511f00ad939ca49568ba8cb5be70571aa15"
+}

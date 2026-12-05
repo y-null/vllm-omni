@@ -1,0 +1,26 @@
+"""Task-only launcher: infer live top-level modules with one existing file per name."""
+import csv
+import importlib.metadata as metadata
+import inspect
+import sys
+native_top_level=metadata._top_level_inferred
+def fast_top_level(dist):
+ readers=('_read_files_distinfo','_read_files_egginfo_installed','_read_files_egginfo_sources')
+ if not all(hasattr(dist,key) for key in readers):
+  return native_top_level(dist)
+ lines=None
+ for key in readers:
+  lines=getattr(dist,key)()
+  if lines:break
+ if lines is None:return set()
+ names=set()
+ for record in csv.reader(lines):
+  path=metadata.PackagePath(record[0])
+  name=path.parts[0] if len(path.parts)>1 else inspect.getmodulename(path)
+  if name is None or '.' in name or name in names:continue
+  if dist.locate_file(path).exists():names.add(name)
+ return names
+metadata._top_level_inferred=fast_top_level
+if __name__=='__main__':
+ from vllm.entrypoints.cli.main import main
+ sys.exit(main())

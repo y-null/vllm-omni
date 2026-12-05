@@ -1,0 +1,17 @@
+{
+  "logs/baseline-regressions.log": {
+    "original_sha256": "87e37b9d70db6d7c832f7f33cf0ea54c6149ea58ddbeb2c21c18e5e1dde87f3d",
+    "public_sha256": "ed0a9b2e0a75e1cd984e3735507329a8d701761fc9516bc790e8aa7a754e50d5",
+    "redaction": "Private filesystem prefixes/account/device UUIDs replaced; test/hook output retained."
+  },
+  "logs/candidate-regressions.log": {
+    "original_sha256": "96856e66d6ffe77b01484b56951eeea1711800d47c972732ed053033e0ce7f34",
+    "public_sha256": "9068c4a33ce1d31994c43169a61301f60b635f6c19f20a25ff93890441046739",
+    "redaction": "Private filesystem prefixes/account/device UUIDs replaced; test/hook output retained."
+  },
+  "logs/precommit-outgoing.log": {
+    "original_sha256": "2bde30993724d3446a64e2653be46fa6989ed90c2d8a6d1e58e825c1f95630de",
+    "public_sha256": "2bde30993724d3446a64e2653be46fa6989ed90c2d8a6d1e58e825c1f95630de",
+    "redaction": "Private filesystem prefixes/account/device UUIDs replaced; test/hook output retained."
+  }
+}

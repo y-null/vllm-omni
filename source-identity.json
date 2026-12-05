@@ -1,0 +1,28 @@
+{
+  "measured_head": "20289603d7f30ca533bf0a4c97ba3854ab22abbf",
+  "final_head": "40d22ead224a950bd844cbc38c570f315c3d799e",
+  "changed_since_measured": [
+    "recipes/OpenBMB/MiniCPM-o-4_5.md"
+  ],
+  "unchanged_files": {
+    "docs/design/minicpm_o45_mrv2_performance.md": true,
+    "tests/core/sched/test_talker_prefill_admission_drafts.py": true,
+    "tests/model_executor/models/minicpmo_4_5/test_cfm_attention_tiles.py": true,
+    "tests/model_executor/models/minicpmo_4_5/test_cfm_step_cache_return.py": true,
+    "tests/model_executor/models/minicpmo_4_5/test_fused_cnn_cache.py": true,
+    "tests/model_executor/models/minicpmo_4_5/test_talker_frame_io.py": true,
+    "tests/model_executor/models/minicpmo_4_5/test_talker_kstep_feedback.py": true,
+    "tests/worker/test_talker_cuda_graph.py": true,
+    "tests/worker/test_talker_framewise_cuda.py": true,
+    "vllm_omni/core/sched/omni_ar_scheduler.py": true,
+    "vllm_omni/model_executor/models/minicpmo_4_5/code2wav/cfm_attention.py": true,
+    "vllm_omni/model_executor/models/minicpmo_4_5/code2wav/dit_fused.py": true,
+    "vllm_omni/model_executor/models/minicpmo_4_5/code2wav/token2wav.py": true,
+    "vllm_omni/model_executor/models/minicpmo_4_5/minicpmo_4_5_omni_tts.py": true,
+    "vllm_omni/model_executor/models/minicpmo_4_5/ops/fused_cnn_cache.py": true,
+    "vllm_omni/model_executor/models/minicpmo_4_5/ops/talker_frame_io.py": true,
+    "vllm_omni/worker/talker_cuda_graph.py": true
+  },
+  "measured_worktree_still_frozen": true,
+  "cli_flags_match_actual_manifest": true
+}

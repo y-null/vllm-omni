@@ -1,0 +1,20 @@
+{
+  "created": "2026-12-05T11:16:20.472598",
+  "target": "80a7d9286cf34b0973fe1fd525a0d1c0c63db23b",
+  "head": "20289603d7f30ca533bf0a4c97ba3854ab22abbf",
+  "initial_audit_sha256": "948c27f47d39bab9d2c170ddd3cd386f91f37c295430313bfbb7599590fc22c8",
+  "initial_adverse": [
+    "sim"
+  ],
+  "purpose": "One fixed additional independent paired service replication to investigate reproducibility of the tiny adverse SIM result; no source/config change, no omitted prior runs, no threshold relaxation.",
+  "order": [
+    "pr-r3",
+    "main-r3"
+  ],
+  "maximum_additional_full_services": 2,
+  "analysis": "Report original four-service adverse result, independent third-pair deltas, and all-six utterance paired bootstrap (5000 resamples seed42, average three services within each arm). The extra pair is not permission to erase the original conditional adverse result. If still adverse, do not declare no detected degradation. Streaming probes are diagnostic, not replacement RTF timing.",
+  "additional_diagnostic": {
+    "planned": "2026-12-05T11:24:22.367892",
+    "scope": "Before native third pair, rescore all saved cold64/warm64 WAVs with unchanged repository WavLM scorer and repeat first8 embeddings in each group. No new generation. Diagnostic outcome never selects/retries/skips the fixed third pair."
+  }
+}
