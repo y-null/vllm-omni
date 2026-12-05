@@ -1,0 +1,25 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, it's a black dog.",
+      "start": 29.0,
+      "end": 30.0
+    },
+    {
+      "sentence": ".",
+      "start": 30.0,
+      "end": 30.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, it's a",
+      "current_time": 29.0
+    },
+    {
+      "text": " black dog.",
+      "current_time": 30.0
+    }
+  ],
+  "_source_original_sha256": "e99f4a61b1ff5eb303ef29aaba050ef67fef5d609a5d6e6e7f165f308c83a213"
+}

@@ -1,0 +1,25 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, it's purple.",
+      "start": 36.0,
+      "end": 37.0
+    },
+    {
+      "sentence": ".",
+      "start": 37.0,
+      "end": 37.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, it's",
+      "current_time": 36.0
+    },
+    {
+      "text": " purple.",
+      "current_time": 37.0
+    }
+  ],
+  "_source_original_sha256": "2f5a8ce9a852e139beb522fae4b5b1083be8d0c3553e226dd0fda8f5a002d9cf"
+}

@@ -1,0 +1,37 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yeah, he's holding a gray cap in his left hand and a yellow cap in his right hand.",
+      "start": 8.0,
+      "end": 12.0
+    },
+    {
+      "sentence": ".",
+      "start": 12.0,
+      "end": 12.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yeah, he's",
+      "current_time": 8.0
+    },
+    {
+      "text": " holding a gray",
+      "current_time": 9.0
+    },
+    {
+      "text": " cap in his left hand",
+      "current_time": 10.0
+    },
+    {
+      "text": " and a yellow cap",
+      "current_time": 11.0
+    },
+    {
+      "text": " in his right hand.",
+      "current_time": 12.0
+    }
+  ],
+  "_source_original_sha256": "3d54d66adb3ac863c27b430f066f4004d4770d092fcf7bf0718dab8343bfb6ca"
+}

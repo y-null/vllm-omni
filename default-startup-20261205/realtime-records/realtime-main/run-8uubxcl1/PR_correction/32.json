@@ -1,0 +1,33 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, it's not.",
+      "start": 10.0,
+      "end": 10.0
+    },
+    {
+      "sentence": ". The bear is wearing a black top hat.",
+      "start": 10.0,
+      "end": 13.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, it's not.",
+      "current_time": 10.0
+    },
+    {
+      "text": " The bear is",
+      "current_time": 11.0
+    },
+    {
+      "text": " wearing a black top",
+      "current_time": 12.0
+    },
+    {
+      "text": " hat.",
+      "current_time": 13.0
+    }
+  ],
+  "_source_original_sha256": "0a2bbac2da9d4cc043acc06b4f8c3f71c6effa8d0d614548818e61531deafdff"
+}

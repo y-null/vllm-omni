@@ -1,0 +1,33 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, he is wearing a ring on his right hand.",
+      "start": 9.0,
+      "end": 12.0
+    },
+    {
+      "sentence": ".",
+      "start": 12.0,
+      "end": 12.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, he",
+      "current_time": 9.0
+    },
+    {
+      "text": " is wearing a",
+      "current_time": 10.0
+    },
+    {
+      "text": " ring on his",
+      "current_time": 11.0
+    },
+    {
+      "text": " right hand.",
+      "current_time": 12.0
+    }
+  ],
+  "_source_original_sha256": "457b64b3cb54a72aee2b563887b2f6b0bd1b26e3a5d7321ff08acd0564a6d5c0"
+}

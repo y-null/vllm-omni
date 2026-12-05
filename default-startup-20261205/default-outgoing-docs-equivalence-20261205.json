@@ -1,0 +1,11 @@
+{
+  "measured_model_source": "db6f229a5ec471de4b43f3e0be2228ef637229b4",
+  "outgoing_source": "909b0c936af2ed924b0e1c7d453c117c70da861b",
+  "changed_paths": [
+    "docs/design/minicpm_o45_mrv2_performance.md",
+    "recipes/OpenBMB/MiniCPM-o-4_5.md"
+  ],
+  "production_test_config_blobs_identical": true,
+  "change": "Document the measured whole-device peak and lack of 80GB deployment qualification.",
+  "_source_original_sha256": "1470ebc9b3aa946991f027756cc7798ef935ab69151403961d9d04b1c4b5d570"
+}

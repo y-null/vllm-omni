@@ -1,0 +1,41 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, it's yellow.",
+      "start": 4.0,
+      "end": 4.0
+    },
+    {
+      "sentence": ". She is wearing a yellow short-sleeved top with her blue hair looking very vibrant and energetic.",
+      "start": 4.0,
+      "end": 9.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, it's yellow.",
+      "current_time": 4.0
+    },
+    {
+      "text": " She is wearing",
+      "current_time": 5.0
+    },
+    {
+      "text": " a yellow short-sleeved",
+      "current_time": 6.0
+    },
+    {
+      "text": " top with her",
+      "current_time": 7.0
+    },
+    {
+      "text": " blue hair looking very",
+      "current_time": 8.0
+    },
+    {
+      "text": " vibrant and energetic.",
+      "current_time": 9.0
+    }
+  ],
+  "_source_original_sha256": "3b8913f48e8781287da50bb6d0c5edf73a5880bdc5f031481473195710280d7b"
+}

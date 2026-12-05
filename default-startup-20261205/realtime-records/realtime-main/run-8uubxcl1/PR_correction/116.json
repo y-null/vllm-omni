@@ -1,0 +1,37 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, the woman on the right is playing a guitar.",
+      "start": 34.0,
+      "end": 38.0
+    },
+    {
+      "sentence": ".",
+      "start": 38.0,
+      "end": 38.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No,",
+      "current_time": 34.0
+    },
+    {
+      "text": " the",
+      "current_time": 35.0
+    },
+    {
+      "text": " woman on",
+      "current_time": 36.0
+    },
+    {
+      "text": " the right is playing",
+      "current_time": 37.0
+    },
+    {
+      "text": " a guitar.",
+      "current_time": 38.0
+    }
+  ],
+  "_source_original_sha256": "ac1b61a3ce018c7a43e58d731875dea384c27aa002ee128ced153e2131fdd2df"
+}

@@ -1,0 +1,33 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, they are not.",
+      "start": 35.0,
+      "end": 35.0
+    },
+    {
+      "sentence": ". They're playing music on a red rocky ground.",
+      "start": 35.0,
+      "end": 38.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, they are not.",
+      "current_time": 35.0
+    },
+    {
+      "text": " They're playing",
+      "current_time": 36.0
+    },
+    {
+      "text": " music on",
+      "current_time": 37.0
+    },
+    {
+      "text": " a red rocky ground.",
+      "current_time": 38.0
+    }
+  ],
+  "_source_original_sha256": "2736853adcef75a37a9f65bc94fc0a3810a5b182cc08c871f522bcfdb6b23bfc"
+}

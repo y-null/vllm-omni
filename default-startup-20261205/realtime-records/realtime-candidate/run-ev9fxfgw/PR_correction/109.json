@@ -1,0 +1,37 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yeah, he is really handsome and his expression is very charming.",
+      "start": 38.0,
+      "end": 42.0
+    },
+    {
+      "sentence": ".",
+      "start": 42.0,
+      "end": 42.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yeah, he",
+      "current_time": 38.0
+    },
+    {
+      "text": " is really handsome",
+      "current_time": 39.0
+    },
+    {
+      "text": " and his",
+      "current_time": 40.0
+    },
+    {
+      "text": " expression is very",
+      "current_time": 41.0
+    },
+    {
+      "text": " charming.",
+      "current_time": 42.0
+    }
+  ],
+  "_source_original_sha256": "40edef3ea814a69febbf26657cdceeee9a7558ac51c3d13623473a0f3c124f76"
+}

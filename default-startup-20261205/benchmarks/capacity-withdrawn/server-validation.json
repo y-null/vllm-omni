@@ -1,0 +1,9 @@
+{
+  "raw_server_log_sha256": "0ce2f6f09bd554f8b9584a4caed14811c874b0c98c4fcfb1b3263f86eafcb5b6",
+  "generation_http_status_counts": {},
+  "runtime_excerpts": [
+    "(StageEngineCoreProc_stage0_replica0 pid=40844) INFO 12-05 15:17:27 [minicpmo_4_5_omni_llm.py:4008] Captured MiniCPM-o streaming audio encoder CUDA graphs: unit_frames=104 batch_sizes=(1, 2, 4, 8, 16) cache_buckets=(250, 500, 750, 900) pinned_h2d=False, took 2.06 GiB"
+  ],
+  "capacity_rejections": 0,
+  "capacity_rejection_examples": []
+}

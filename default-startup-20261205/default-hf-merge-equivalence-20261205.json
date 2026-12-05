@@ -1,0 +1,17 @@
+{
+  "before": "3b5969be1c1a4d7ebd0f7b125f5c29071f3e1b34",
+  "after": "db6f229a5ec471de4b43f3e0be2228ef637229b4",
+  "checks": {
+    "minicpmo_4_5.yaml": {
+      "stage_runtime_and_engine_args_identical": true,
+      "connectors_identical": true,
+      "duplex_options_identical": true
+    },
+    "minicpmo_4_5_turn.yaml": {
+      "stage_runtime_and_engine_args_identical": true,
+      "connectors_identical": true,
+      "duplex_options_identical": true
+    }
+  },
+  "_source_original_sha256": "207978689b4e94a88f1b948ce06e3f92cde210ea92f56f97fadd57fa915366b8"
+}

@@ -1,0 +1,84 @@
+{
+  "checked": 1088,
+  "nonempty_nonconstant": true,
+  "selection": "first4, highestWER, lowestSIM, longestduration; deduplicated",
+  "selected": [
+    {
+      "index": 0,
+      "id": "common_voice_en_10119832-common_voice_en_10119840",
+      "file": "audio/turn-r1/00000_common_voice_en_10119832-common_voice_en_10119840_en.wav",
+      "wer": 0.0,
+      "sim": 0.8516852855682373,
+      "reference": "Get the trust fund to the bank early.",
+      "asr": "Get the trust fund to the bank early.",
+      "wav_sha256": "88a56f8f586223c576b429a8d9c0b73df647339f471906fb7f8b8e8eb9df4293",
+      "duration_s": 2.72
+    },
+    {
+      "index": 1,
+      "id": "common_voice_en_10119832-common_voice_en_10119847",
+      "file": "audio/turn-r1/00001_common_voice_en_10119832-common_voice_en_10119847_en.wav",
+      "wer": 0.0,
+      "sim": 0.8841099739074707,
+      "reference": "The stained glass offered a hypnotic atmosphere.",
+      "asr": "The stained glass offered a hypnotic atmosphere.",
+      "wav_sha256": "14358dc95077d5296182519e7e811a45da13016961e6dcda96aae8ed1c7f05c0",
+      "duration_s": 3.4
+    },
+    {
+      "index": 2,
+      "id": "common_voice_en_103675-common_voice_en_103676",
+      "file": "audio/turn-r1/00002_common_voice_en_103675-common_voice_en_103676_en.wav",
+      "wer": 0.0,
+      "sim": 0.856780469417572,
+      "reference": "One by one, the campfires were extinguished, and the oasis fell as quiet as the desert.",
+      "asr": "one by one the camp-fires were extinguished and the oasis fell as quiet as the desert",
+      "wav_sha256": "57a02e3d120a69b877c7b22b48a9243e5422f03000ef6dac9feec4ca770e6d0a",
+      "duration_s": 6.56
+    },
+    {
+      "index": 3,
+      "id": "common_voice_en_103675-common_voice_en_103677",
+      "file": "audio/turn-r1/00003_common_voice_en_103675-common_voice_en_103677_en.wav",
+      "wer": 0.0,
+      "sim": 0.8284794092178345,
+      "reference": "The boy knew the desert sensed his fear.",
+      "asr": "The boy knew the desert sensed his fear.",
+      "wav_sha256": "c04b68e0617c662e61b47900c331392f9383bafd2858bef637095468c0f14be1",
+      "duration_s": 2.92
+    },
+    {
+      "index": 139,
+      "id": "common_voice_en_18229682-common_voice_en_18229679",
+      "file": "audio/turn-r1/00139_common_voice_en_18229682-common_voice_en_18229679_en.wav",
+      "wer": 0.5,
+      "sim": 0.7696995139122009,
+      "reference": "Rated M for mature.",
+      "asr": "He Yanem for Mature",
+      "wav_sha256": "0162125bba238ba73004ac0a6b8746aaaa16e06cd59be207b222e0f9c63d86ec",
+      "duration_s": 2.28
+    },
+    {
+      "index": 150,
+      "id": "common_voice_en_18466098-common_voice_en_18466097",
+      "file": "audio/turn-r1/00150_common_voice_en_18466098-common_voice_en_18466097_en.wav",
+      "wer": 0.0,
+      "sim": 0.5549049377441406,
+      "reference": "Not a thing.",
+      "asr": "Not a thing.",
+      "wav_sha256": "5e6555593ece77f8fe0a21ca87b26bac061c2675db6430e49f0d0a6221c1594e",
+      "duration_s": 2.12
+    },
+    {
+      "index": 1062,
+      "id": "common_voice_en_682528-common_voice_en_682530",
+      "file": "audio/turn-r1/01062_common_voice_en_682528-common_voice_en_682530_en.wav",
+      "wer": 0.0,
+      "sim": 0.8566644787788391,
+      "reference": "Before guns were invented, armies had to throw bullets at each other and if a bullet touched you, you had to sit out until the next war.",
+      "asr": "Before guns were invented, armies had to throw bullets at each other, and if a bullet touched you, you had to sit out until the next war.",
+      "wav_sha256": "471bc1bd4c774f70d00fd4b4dda526f550bd9d18b5be0adf80a4e710dbbfd500",
+      "duration_s": 8.76
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, the plant is green.",
+      "start": 23.0,
+      "end": 23.0
+    },
+    {
+      "sentence": ".",
+      "start": 23.0,
+      "end": 23.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, the plant is green.",
+      "current_time": 23.0
+    }
+  ],
+  "_source_original_sha256": "8dd682e79a274c79cd621b228f3d043be1a7b875504577da54de4fb721fa74e0"
+}

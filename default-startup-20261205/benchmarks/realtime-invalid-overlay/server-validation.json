@@ -1,0 +1,15 @@
+{
+  "raw_server_log_sha256": "141c465e9bffc04fb37516d2e4ab44e15b6b899efac0301c7562a17b18596668",
+  "generation_http_status_counts": {},
+  "runtime_excerpts": [
+    "(StageEngineCoreProc_stage0_replica0 pid=4138634) INFO 12-05 15:05:43 [minicpmo_4_5_omni_llm.py:4008] Captured MiniCPM-o streaming audio encoder CUDA graphs: unit_frames=104 batch_sizes=(1, 2, 4, 8, 16, 32) cache_buckets=(250, 500, 750, 900) pinned_h2d=False, took 3.59 GiB",
+    "(APIServer pid=4135292) INFO 12-05 15:11:27 [omni_engine_base.py:421] [OmniEngine] Orchestrator ready with 3 stages",
+    "(APIServer pid=4135292) INFO 12-05 15:11:27 [omni_base.py:241] [DuplexOmni] DuplexOmniEngine initialized in 437.35 seconds"
+  ],
+  "capacity_rejections": 116,
+  "capacity_rejection_examples": [
+    "(APIServer pid=4135292) INFO 12-05 15:12:52 [manager.py:857] open_duplex_session rejected: duplex_session_capacity_exhausted: limit=1",
+    "(APIServer pid=4135292) INFO 12-05 15:12:53 [manager.py:857] open_duplex_session rejected: duplex_session_capacity_exhausted: limit=1",
+    "(APIServer pid=4135292) INFO 12-05 15:12:54 [manager.py:857] open_duplex_session rejected: duplex_session_capacity_exhausted: limit=1"
+  ]
+}

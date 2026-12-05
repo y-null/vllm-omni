@@ -1,0 +1,33 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, she's wearing yellow shoes and the color of her hair is red.",
+      "start": 6.0,
+      "end": 9.0
+    },
+    {
+      "sentence": ".",
+      "start": 9.0,
+      "end": 9.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, she's",
+      "current_time": 6.0
+    },
+    {
+      "text": " wearing yellow shoes",
+      "current_time": 7.0
+    },
+    {
+      "text": " and the color of",
+      "current_time": 8.0
+    },
+    {
+      "text": " her hair is red.",
+      "current_time": 9.0
+    }
+  ],
+  "_source_original_sha256": "13058090f5173ae21103d6a814dd63def1da2c709cf21024f311a6a2382bd0ee"
+}

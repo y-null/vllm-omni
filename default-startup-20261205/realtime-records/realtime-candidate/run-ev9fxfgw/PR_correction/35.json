@@ -1,0 +1,33 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, the lady playing the erhu is wearing a white top.",
+      "start": 8.0,
+      "end": 11.0
+    },
+    {
+      "sentence": ".",
+      "start": 11.0,
+      "end": 11.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, the lady",
+      "current_time": 8.0
+    },
+    {
+      "text": " playing the erhu",
+      "current_time": 9.0
+    },
+    {
+      "text": " is wearing",
+      "current_time": 10.0
+    },
+    {
+      "text": " a white top.",
+      "current_time": 11.0
+    }
+  ],
+  "_source_original_sha256": "90fe2eb7f61a9b5e4558fb42afb079e712a1a2652c0dca5d29202133b44afbef"
+}

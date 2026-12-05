@@ -1,0 +1,37 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, the man wearing a hat is holding the national flag with his left hand.",
+      "start": 9.0,
+      "end": 13.0
+    },
+    {
+      "sentence": ".",
+      "start": 13.0,
+      "end": 13.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, the",
+      "current_time": 9.0
+    },
+    {
+      "text": " man wearing a",
+      "current_time": 10.0
+    },
+    {
+      "text": " hat is holding",
+      "current_time": 11.0
+    },
+    {
+      "text": " the national flag with",
+      "current_time": 12.0
+    },
+    {
+      "text": " his left hand.",
+      "current_time": 13.0
+    }
+  ],
+  "_source_original_sha256": "09130bd8cee9d6331e2ae6b931b659b6b690f5b6be79a671dcf66e367dd2d7a7"
+}

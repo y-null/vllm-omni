@@ -1,0 +1,37 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, they are not dressed in white.",
+      "start": 24.0,
+      "end": 25.0
+    },
+    {
+      "sentence": ". They wear black clothes and play string instruments outdoors.",
+      "start": 25.0,
+      "end": 28.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, they are not",
+      "current_time": 24.0
+    },
+    {
+      "text": " dressed in white. They",
+      "current_time": 25.0
+    },
+    {
+      "text": " wear black clothes",
+      "current_time": 26.0
+    },
+    {
+      "text": " and play string instruments",
+      "current_time": 27.0
+    },
+    {
+      "text": " outdoors.",
+      "current_time": 28.0
+    }
+  ],
+  "_source_original_sha256": "e5636e58da5b6603467d3dc429b0d421d420fbdb568ee3112a4f48714944d82d"
+}

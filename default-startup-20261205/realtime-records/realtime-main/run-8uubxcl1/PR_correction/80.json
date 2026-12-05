@@ -1,0 +1,75 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, both of them are playing the violin with great skill.",
+      "start": 30.0,
+      "end": 34.227
+    },
+    {
+      "sentence": ". Their movements look so natural and fluid as they play in perfect harmony.",
+      "start": 34.227,
+      "end": 37.227
+    },
+    {
+      "sentence": "It's a truly beautiful scene to watch.",
+      "start": 38.227,
+      "end": 41.227
+    },
+    {
+      "sentence": ".",
+      "start": 41.227,
+      "end": 41.227
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, both of",
+      "current_time": 30.0
+    },
+    {
+      "text": " them are playing",
+      "current_time": 31.0
+    },
+    {
+      "text": " the violin",
+      "current_time": 32.0
+    },
+    {
+      "text": " with great",
+      "current_time": 33.0
+    },
+    {
+      "text": " skill. Their movements look",
+      "current_time": 34.227
+    },
+    {
+      "text": " so natural and",
+      "current_time": 35.227
+    },
+    {
+      "text": " fluid as they",
+      "current_time": 36.227
+    },
+    {
+      "text": " play in perfect harmony.",
+      "current_time": 37.227
+    },
+    {
+      "text": " It's",
+      "current_time": 38.227
+    },
+    {
+      "text": " a truly",
+      "current_time": 39.227
+    },
+    {
+      "text": " beautiful scene",
+      "current_time": 40.227
+    },
+    {
+      "text": " to watch.",
+      "current_time": 41.227
+    }
+  ],
+  "_source_original_sha256": "ddbe49d4e7b679dc08e37c2559be1e94445ffdd972ca91efd514f9c4a2496aa0"
+}

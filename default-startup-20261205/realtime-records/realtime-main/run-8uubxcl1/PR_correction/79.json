@@ -1,0 +1,51 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, the four people are sitting at their desks attentively listening to the man's lecture.",
+      "start": 12.0,
+      "end": 15.0
+    },
+    {
+      "sentence": ". And now the camera focuses on the man.",
+      "start": 15.0,
+      "end": 16.0
+    },
+    {
+      "sentence": "He is speaking while gesturing with his hands holding a pen.",
+      "start": 16.0,
+      "end": 17.0
+    },
+    {
+      "sentence": ".",
+      "start": 17.0,
+      "end": 17.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, the",
+      "current_time": 12.0
+    },
+    {
+      "text": " four people are",
+      "current_time": 13.0
+    },
+    {
+      "text": " sitting at their desks attentively listening to the",
+      "current_time": 14.0
+    },
+    {
+      "text": " man's lecture. And now the camera focuses",
+      "current_time": 15.0
+    },
+    {
+      "text": " on the man. He is speaking while gesturing with his",
+      "current_time": 16.0
+    },
+    {
+      "text": " hands holding a pen.",
+      "current_time": 17.0
+    }
+  ],
+  "_source_original_sha256": "60124af76ad8c0cfc2b162a11b8b9a7c34e1f70aab0c42bc344f6b62b5bdf9eb"
+}

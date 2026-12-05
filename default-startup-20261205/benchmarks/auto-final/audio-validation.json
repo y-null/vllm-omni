@@ -1,0 +1,84 @@
+{
+  "checked": 1088,
+  "nonempty_nonconstant": true,
+  "selection": "first4, highestWER, lowestSIM, longestduration; deduplicated",
+  "selected": [
+    {
+      "index": 0,
+      "id": "common_voice_en_10119832-common_voice_en_10119840",
+      "file": "audio/auto-final/00000_common_voice_en_10119832-common_voice_en_10119840_en.wav",
+      "wer": 0.0,
+      "sim": 0.8473098278045654,
+      "reference": "Get the trust fund to the bank early.",
+      "asr": "Get the trust fund to the bank early.",
+      "wav_sha256": "650ff3bb1a445b94c639a788fbba90af8a7ef225049570c0907b2339d838f0a2",
+      "duration_s": 2.72
+    },
+    {
+      "index": 1,
+      "id": "common_voice_en_10119832-common_voice_en_10119847",
+      "file": "audio/auto-final/00001_common_voice_en_10119832-common_voice_en_10119847_en.wav",
+      "wer": 0.0,
+      "sim": 0.8875981569290161,
+      "reference": "The stained glass offered a hypnotic atmosphere.",
+      "asr": "The stained glass offered a hypnotic atmosphere.",
+      "wav_sha256": "70d9c83e0325284894ae315a7cdf221a79172d2098ba6d6aae1f70c7c2877cec",
+      "duration_s": 3.4
+    },
+    {
+      "index": 2,
+      "id": "common_voice_en_103675-common_voice_en_103676",
+      "file": "audio/auto-final/00002_common_voice_en_103675-common_voice_en_103676_en.wav",
+      "wer": 0.0,
+      "sim": 0.8569809794425964,
+      "reference": "One by one, the campfires were extinguished, and the oasis fell as quiet as the desert.",
+      "asr": "one by one the camp-fires were extinguished and the oasis fell as quiet as the desert",
+      "wav_sha256": "1ff97dc684295ec832812ee125a21dc931b6bf955c1b4965b60d8be47ec0a7fb",
+      "duration_s": 6.68
+    },
+    {
+      "index": 3,
+      "id": "common_voice_en_103675-common_voice_en_103677",
+      "file": "audio/auto-final/00003_common_voice_en_103675-common_voice_en_103677_en.wav",
+      "wer": 0.0,
+      "sim": 0.8271206617355347,
+      "reference": "The boy knew the desert sensed his fear.",
+      "asr": "The boy knew the desert sensed his fear.",
+      "wav_sha256": "1441d916823be2492be9589e369f2d034d137d555f3dcb16eb41c3cd483c08e0",
+      "duration_s": 2.92
+    },
+    {
+      "index": 150,
+      "id": "common_voice_en_18466098-common_voice_en_18466097",
+      "file": "audio/auto-final/00150_common_voice_en_18466098-common_voice_en_18466097_en.wav",
+      "wer": 0.0,
+      "sim": 0.5543131828308105,
+      "reference": "Not a thing.",
+      "asr": "Not a thing.",
+      "wav_sha256": "f5f6cbeb3df7ccfef43c2e1ab674090c2d4b57155fac2b95cdcffa89c0eba624",
+      "duration_s": 2.12
+    },
+    {
+      "index": 226,
+      "id": "common_voice_en_19277026-common_voice_en_19277029",
+      "file": "audio/auto-final/00226_common_voice_en_19277026-common_voice_en_19277029_en.wav",
+      "wer": 1.0,
+      "sim": 0.6869176626205444,
+      "reference": "Species in this family may be heavily scaled and can be very colourful.",
+      "asr": "Moscon Poe, EP ECO",
+      "wav_sha256": "a098dcb8cb31e68adafab90af6e1c2cdf939e10057d34a7c27233bc3871e4f03",
+      "duration_s": 3.12
+    },
+    {
+      "index": 1062,
+      "id": "common_voice_en_682528-common_voice_en_682530",
+      "file": "audio/auto-final/01062_common_voice_en_682528-common_voice_en_682530_en.wav",
+      "wer": 0.0,
+      "sim": 0.8682241439819336,
+      "reference": "Before guns were invented, armies had to throw bullets at each other and if a bullet touched you, you had to sit out until the next war.",
+      "asr": "Before guns were invented, armies had to throw bullets at each other, and if a bullet touched you, you had to sit out until the next war.",
+      "wav_sha256": "a89d1f3bdb490295ef3c0a474f0f73015ecd548284e2188788064daee1da5bb6",
+      "duration_s": 8.64
+    }
+  ]
+}

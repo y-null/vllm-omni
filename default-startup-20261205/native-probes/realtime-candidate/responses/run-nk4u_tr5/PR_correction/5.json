@@ -1,0 +1,29 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, he's wearing a white hat.",
+      "start": 6.0,
+      "end": 8.0
+    },
+    {
+      "sentence": ".",
+      "start": 8.0,
+      "end": 8.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, he's",
+      "current_time": 6.0
+    },
+    {
+      "text": " wearing a white",
+      "current_time": 7.0
+    },
+    {
+      "text": " hat.",
+      "current_time": 8.0
+    }
+  ],
+  "_source_original_sha256": "24453fdbbca0087d07784a823996d81a1c9cd129820042641159608397e2da43"
+}

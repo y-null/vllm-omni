@@ -1,0 +1,3 @@
+base_config: $SOURCE/vllm_omni/deploy/minicpmo_4_5.yaml
+duplex_session:
+  collect_stats: true

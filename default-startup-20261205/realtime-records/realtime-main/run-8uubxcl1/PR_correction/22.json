@@ -1,0 +1,30 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, no cars behind him.",
+      "start": 49.0,
+      "end": 50.0
+    },
+    {
+      "sentence": "There are some bicycles.",
+      "start": 49.0,
+      "end": 50.0
+    },
+    {
+      "sentence": ".",
+      "start": 50.0,
+      "end": 50.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, no cars behind",
+      "current_time": 49.0
+    },
+    {
+      "text": " him. There are some bicycles.",
+      "current_time": 50.0
+    }
+  ],
+  "_source_original_sha256": "f151d95de5b8e18b10bf7e09a33da4315d1ff9940b533283305b54d4d3224f1d"
+}

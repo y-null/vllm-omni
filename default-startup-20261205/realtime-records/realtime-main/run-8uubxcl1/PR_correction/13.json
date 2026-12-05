@@ -1,0 +1,33 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, he's not wearing a blue shirt.",
+      "start": 29.0,
+      "end": 40.0
+    },
+    {
+      "sentence": ". He's actually wearing a white one under his suit.",
+      "start": 40.0,
+      "end": 42.045
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, he's not",
+      "current_time": 29.0
+    },
+    {
+      "text": " wearing a blue shirt.",
+      "current_time": 40.0
+    },
+    {
+      "text": " He's actually wearing",
+      "current_time": 41.045
+    },
+    {
+      "text": " a white one under his suit.",
+      "current_time": 42.045
+    }
+  ],
+  "_source_original_sha256": "dfa2eac82f98a3536b994d54d2292e4ed3baae632690038e0014b3d08557f04f"
+}

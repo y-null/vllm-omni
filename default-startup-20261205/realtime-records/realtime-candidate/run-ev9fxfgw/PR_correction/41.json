@@ -1,0 +1,25 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, he's wearing a black hat.",
+      "start": 5.0,
+      "end": 6.0
+    },
+    {
+      "sentence": ".",
+      "start": 6.0,
+      "end": 6.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, he's wearing",
+      "current_time": 5.0
+    },
+    {
+      "text": " a black hat.",
+      "current_time": 6.0
+    }
+  ],
+  "_source_original_sha256": "602a804211f726b3c1dc77414882467ad6cac6a16c95edb0d6b5058c67289234"
+}

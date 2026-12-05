@@ -1,0 +1,25 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, she's sitting in the passenger seat.",
+      "start": 23.0,
+      "end": 24.0
+    },
+    {
+      "sentence": ".",
+      "start": 24.0,
+      "end": 24.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, she's sitting",
+      "current_time": 23.0
+    },
+    {
+      "text": " in the passenger seat.",
+      "current_time": 24.0
+    }
+  ],
+  "_source_original_sha256": "5f957e36318a2114c4211b13ef6236d694591a772790ca99b3d853f0ab8b6e56"
+}

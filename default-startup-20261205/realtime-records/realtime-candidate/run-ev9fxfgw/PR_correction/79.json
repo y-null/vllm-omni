@@ -1,0 +1,49 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, the four people are sitting at their desks attentively listening to the man's lecture.",
+      "start": 7.0,
+      "end": 12.0
+    },
+    {
+      "sentence": ". They seem focused on what he is saying.",
+      "start": 12.0,
+      "end": 14.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, the",
+      "current_time": 7.0
+    },
+    {
+      "text": " four people are",
+      "current_time": 8.0
+    },
+    {
+      "text": " sitting at their desks",
+      "current_time": 9.0
+    },
+    {
+      "text": " attentively",
+      "current_time": 10.0
+    },
+    {
+      "text": " listening to the",
+      "current_time": 11.0
+    },
+    {
+      "text": " man's lecture. They",
+      "current_time": 12.0
+    },
+    {
+      "text": " seem focused on",
+      "current_time": 13.0
+    },
+    {
+      "text": " what he is saying.",
+      "current_time": 14.0
+    }
+  ],
+  "_source_original_sha256": "f9b56eb943b03d246c39a1ebe33be397fbd8c863075e66e7fd0bf883c0c362c1"
+}

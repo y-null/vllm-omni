@@ -1,0 +1,37 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, she's playing a small stringed instrument.",
+      "start": 48.0,
+      "end": 49.0
+    },
+    {
+      "sentence": ". It looks like a ukulele or something similar.",
+      "start": 49.0,
+      "end": 52.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, she's",
+      "current_time": 48.0
+    },
+    {
+      "text": " playing a small stringed instrument. It looks",
+      "current_time": 49.0
+    },
+    {
+      "text": " like a ukulele or",
+      "current_time": 50.0
+    },
+    {
+      "text": " something",
+      "current_time": 51.0
+    },
+    {
+      "text": " similar.",
+      "current_time": 52.0
+    }
+  ],
+  "_source_original_sha256": "2bc98c5215cc5839a3ffb3fdc6a7c053eb001d04fb44f6823b750c51862aeb96"
+}

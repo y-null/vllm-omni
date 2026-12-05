@@ -1,0 +1,33 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, the color of the background behind the girl who is speaking in the video is blue.",
+      "start": 35.0,
+      "end": 38.0
+    },
+    {
+      "sentence": ".",
+      "start": 38.0,
+      "end": 38.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, the color of",
+      "current_time": 35.0
+    },
+    {
+      "text": " the background behind the",
+      "current_time": 36.0
+    },
+    {
+      "text": " girl who is speaking",
+      "current_time": 37.0
+    },
+    {
+      "text": " in the video is blue.",
+      "current_time": 38.0
+    }
+  ],
+  "_source_original_sha256": "c4a53a012c85ddb4302ed3dfc33f6fba49a764636cdbce2a48615ce259fa07ec"
+}

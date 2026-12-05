@@ -1,0 +1,25 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, the upward one is blue.",
+      "start": 8.0,
+      "end": 9.0
+    },
+    {
+      "sentence": ".",
+      "start": 9.0,
+      "end": 9.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, the upward one",
+      "current_time": 8.0
+    },
+    {
+      "text": " is blue.",
+      "current_time": 9.0
+    }
+  ],
+  "_source_original_sha256": "958316993b210c9207aa1f26e5fc3ba3fa7016fbd500dbdf67a335da85a21c5e"
+}

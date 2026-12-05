@@ -1,0 +1,25 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, the wall behind her is white.",
+      "start": 48.0,
+      "end": 49.0
+    },
+    {
+      "sentence": ".",
+      "start": 49.0,
+      "end": 49.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, the wall behind",
+      "current_time": 48.0
+    },
+    {
+      "text": " her is white.",
+      "current_time": 49.0
+    }
+  ],
+  "_source_original_sha256": "9efd122735b778ebf3a080e058d5102c55cf970adb96450ef3d4491efef57117"
+}

@@ -1,0 +1,25 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, it's not.",
+      "start": 21.0,
+      "end": 21.0
+    },
+    {
+      "sentence": ". The item is circular.",
+      "start": 21.0,
+      "end": 22.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, it's not. The",
+      "current_time": 21.0
+    },
+    {
+      "text": " item is circular.",
+      "current_time": 22.0
+    }
+  ],
+  "_source_original_sha256": "2cd84977460bd1c938ca1a7c31fb5bd49f8008ad18c7cf9c719de3305f8b9c41"
+}

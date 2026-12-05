@@ -1,0 +1,41 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, only the person playing cello is sitting on a stool.",
+      "start": 24.0,
+      "end": 26.0
+    },
+    {
+      "sentence": ". The violinist stands while playing.",
+      "start": 26.0,
+      "end": 29.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, only the person",
+      "current_time": 24.0
+    },
+    {
+      "text": " playing cello is",
+      "current_time": 25.0
+    },
+    {
+      "text": " sitting on a stool.",
+      "current_time": 26.0
+    },
+    {
+      "text": " The violinist",
+      "current_time": 27.0
+    },
+    {
+      "text": " stands while",
+      "current_time": 28.0
+    },
+    {
+      "text": " playing.",
+      "current_time": 29.0
+    }
+  ],
+  "_source_original_sha256": "defcc16c94baed9926881b6aed89ed3f1a98cf65bf5acc4d984faa60169d6e45"
+}

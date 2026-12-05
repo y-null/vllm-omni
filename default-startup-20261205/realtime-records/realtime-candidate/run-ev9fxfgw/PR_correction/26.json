@@ -1,0 +1,57 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, she draws a green frog with a red spot on its back.",
+      "start": 39.0,
+      "end": 43.0
+    },
+    {
+      "sentence": ". The frog is holding an LSD card in its mouth and there are two people standing behind it.",
+      "start": 43.0,
+      "end": 48.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, she",
+      "current_time": 39.0
+    },
+    {
+      "text": " draws a",
+      "current_time": 40.0
+    },
+    {
+      "text": " green frog with",
+      "current_time": 41.0
+    },
+    {
+      "text": " a red spot on its",
+      "current_time": 42.0
+    },
+    {
+      "text": " back. The frog",
+      "current_time": 43.0
+    },
+    {
+      "text": " is holding",
+      "current_time": 44.0
+    },
+    {
+      "text": " an LSD card in",
+      "current_time": 45.0
+    },
+    {
+      "text": " its mouth and there",
+      "current_time": 46.0
+    },
+    {
+      "text": " are two people standing",
+      "current_time": 47.0
+    },
+    {
+      "text": " behind it.",
+      "current_time": 48.0
+    }
+  ],
+  "_source_original_sha256": "a61d24d51d9a9d9be4724d8ecd693df73fcab49e2547d22e2ea048039138c25d"
+}

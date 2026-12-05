@@ -1,0 +1,84 @@
+{
+  "checked": 1088,
+  "nonempty_nonconstant": true,
+  "selection": "first4, highestWER, lowestSIM, longestduration; deduplicated",
+  "selected": [
+    {
+      "index": 0,
+      "id": "common_voice_en_10119832-common_voice_en_10119840",
+      "file": "audio/auto-before-cap/00000_common_voice_en_10119832-common_voice_en_10119840_en.wav",
+      "wer": 0.0,
+      "sim": 0.8516305685043335,
+      "reference": "Get the trust fund to the bank early.",
+      "asr": "Get the trust fund to the bank early.",
+      "wav_sha256": "b7f2df09ceefeb544fb283d3803264fb17d3f2693e1b6f70506bccb4bda1e16d",
+      "duration_s": 2.72
+    },
+    {
+      "index": 1,
+      "id": "common_voice_en_10119832-common_voice_en_10119847",
+      "file": "audio/auto-before-cap/00001_common_voice_en_10119832-common_voice_en_10119847_en.wav",
+      "wer": 0.0,
+      "sim": 0.8905782699584961,
+      "reference": "The stained glass offered a hypnotic atmosphere.",
+      "asr": "The stained glass offered a hypnotic atmosphere.",
+      "wav_sha256": "411bb17444a490910e50976540f752faadccb576a1dd61b2b352ec3fce202649",
+      "duration_s": 3.44
+    },
+    {
+      "index": 2,
+      "id": "common_voice_en_103675-common_voice_en_103676",
+      "file": "audio/auto-before-cap/00002_common_voice_en_103675-common_voice_en_103676_en.wav",
+      "wer": 0.0,
+      "sim": 0.860163152217865,
+      "reference": "One by one, the campfires were extinguished, and the oasis fell as quiet as the desert.",
+      "asr": "one by one the campfires were extinguished and the oasis fell as quiet as the desert",
+      "wav_sha256": "2aae6ddd4f8b692a001de446f80c8aa7e3e95c38830cf570a28c8c8066b1a66f",
+      "duration_s": 6.68
+    },
+    {
+      "index": 3,
+      "id": "common_voice_en_103675-common_voice_en_103677",
+      "file": "audio/auto-before-cap/00003_common_voice_en_103675-common_voice_en_103677_en.wav",
+      "wer": 0.0,
+      "sim": 0.8474380970001221,
+      "reference": "The boy knew the desert sensed his fear.",
+      "asr": "The boy knew the desert sensed his fear.",
+      "wav_sha256": "d9b613179b8544bc086656fb6f99afc5371cd73ccd9e925f5aa341966d24a41f",
+      "duration_s": 3.0
+    },
+    {
+      "index": 139,
+      "id": "common_voice_en_18229682-common_voice_en_18229679",
+      "file": "audio/auto-before-cap/00139_common_voice_en_18229682-common_voice_en_18229679_en.wav",
+      "wer": 0.5,
+      "sim": 0.7683486938476562,
+      "reference": "Rated M for mature.",
+      "asr": "He Yanem for Mature",
+      "wav_sha256": "527c151585ec63a2b857f320d7902fb2ded147233dceedfc947f50e6eb88095a",
+      "duration_s": 2.28
+    },
+    {
+      "index": 150,
+      "id": "common_voice_en_18466098-common_voice_en_18466097",
+      "file": "audio/auto-before-cap/00150_common_voice_en_18466098-common_voice_en_18466097_en.wav",
+      "wer": 0.0,
+      "sim": 0.554963231086731,
+      "reference": "Not a thing.",
+      "asr": "Not a thing.",
+      "wav_sha256": "af2760b85433868b7dd5dc1d73fd7b69ce911aca41fbed4b427d2ef963ef0fa7",
+      "duration_s": 2.12
+    },
+    {
+      "index": 321,
+      "id": "common_voice_en_19726989-common_voice_en_19726988",
+      "file": "audio/auto-before-cap/00321_common_voice_en_19726989-common_voice_en_19726988_en.wav",
+      "wer": 0.0,
+      "sim": 0.8598001003265381,
+      "reference": "He is a cranky, hostile, suspicious old man who appears to be a fugitive.",
+      "asr": "He is a cranky, hostile, suspicious old man who appears to be a fugitive.",
+      "wav_sha256": "e17ea2d7ef59b91d813c473d5cf1c7744eacdcfb67cf4e6416df3a0b2e61c37b",
+      "duration_s": 8.72
+    }
+  ]
+}

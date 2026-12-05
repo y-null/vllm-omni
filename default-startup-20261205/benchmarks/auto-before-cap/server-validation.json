@@ -1,0 +1,19 @@
+{
+  "raw_server_log_sha256": "8ac234d7ff25332e194f84bf4813028eb2193e79be467e8bfe8110d317839432",
+  "generation_http_status_counts": {
+    "200": 1938
+  },
+  "runtime_excerpts": [
+    "(StageEngineCoreProc_stage0_replica0 pid=3916892) INFO 12-05 13:42:53 [minicpmo_4_5_omni_llm.py:4008] Captured MiniCPM-o streaming audio encoder CUDA graphs: unit_frames=104 batch_sizes=(1, 2, 4, 8, 16, 32) cache_buckets=(250, 500, 750, 900) pinned_h2d=False, took 3.59 GiB",
+    "(StageEngineCoreProc_stage1_replica0 pid=3920367) INFO 12-05 13:44:44 [omni_ar_scheduler.py:589] Prefill admission batching: 4 requests or 100 ms while >= 1 run",
+    "(StageEngineCoreProc_stage2_replica0 pid=3922981) INFO 12-05 13:45:53 [omni_generation_scheduler.py:96] Generation input coalescing: target batch=4, max wait=25.000 ms",
+    "(StageEngineCoreProc_stage2_replica1 pid=3925770) INFO 12-05 13:46:58 [omni_generation_scheduler.py:96] Generation input coalescing: target batch=4, max wait=25.000 ms",
+    "(StageEngineCoreProc_stage2_replica2 pid=3928336) INFO 12-05 13:48:02 [omni_generation_scheduler.py:96] Generation input coalescing: target batch=4, max wait=25.000 ms",
+    "(StageEngineCoreProc_stage2_replica3 pid=3931116) INFO 12-05 13:49:09 [omni_generation_scheduler.py:96] Generation input coalescing: target batch=4, max wait=25.000 ms",
+    "(APIServer pid=3915008) INFO 12-05 13:49:23 [omni_engine_base.py:421] [OmniEngine] Orchestrator ready with 3 stages",
+    "(APIServer pid=3915008) INFO 12-05 13:49:23 [omni_base.py:241] [DuplexOmni] DuplexOmniEngine initialized in 445.75 seconds",
+    "(StageEngineCoreProc_stage1_replica0 pid=3920367) INFO 12-05 13:50:30 [talker_cuda_graph.py:577] [kstep-cuda-framewise] Replaying one frame graph with device-selected metadata/noise/output"
+  ],
+  "capacity_rejections": 0,
+  "capacity_rejection_examples": []
+}

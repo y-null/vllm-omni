@@ -1,0 +1,37 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, this is a motorcycle parked on the ground.",
+      "start": 25.0,
+      "end": 27.0
+    },
+    {
+      "sentence": ". It's not moving right now.",
+      "start": 27.0,
+      "end": 29.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, this is a",
+      "current_time": 25.0
+    },
+    {
+      "text": " motorcycle parked on",
+      "current_time": 26.0
+    },
+    {
+      "text": " the ground. It's",
+      "current_time": 27.0
+    },
+    {
+      "text": " not moving right",
+      "current_time": 28.0
+    },
+    {
+      "text": " now.",
+      "current_time": 29.0
+    }
+  ],
+  "_source_original_sha256": "0c9cfbb7582a07acae0635871d259ab40206d866888d400215430258c64b94f2"
+}

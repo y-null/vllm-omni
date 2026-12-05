@@ -1,0 +1,181 @@
+{
+  "response_id": "resp-duplex-ae49f2a1733a444bba94531fd8b92801-0-2c010bfd",
+  "folder": "session-03/response-00",
+  "sample_rate_hz": 24000,
+  "duration_s": 2.4,
+  "pcm_sha256": "6fd99f705f9c465b1a5800702379aeb8d2785fc8212533501ca3af9db019e21c",
+  "text": " No, she is wearing glasses.",
+  "response_done": {
+    "id": "resp-duplex-ae49f2a1733a444bba94531fd8b92801-0-2c010bfd",
+    "object": "realtime.response",
+    "status": "completed",
+    "status_details": {
+      "type": "completed",
+      "reason": "stop"
+    },
+    "output": [
+      {
+        "id": "item_resp-duplex-ae49f2a1733a444bba94531fd8b92801-0-2c010bfd",
+        "object": "realtime.item",
+        "type": "message",
+        "role": "assistant",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_audio",
+            "transcript": " No, she is wearing glasses.",
+            "audio_duration_ms": 2400,
+            "audio_text_marks": [
+              {
+                "text_chars": 28,
+                "audio_end_ms": 840
+              },
+              {
+                "text_chars": 28,
+                "audio_end_ms": 2400
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "type": "response.output_audio.delta",
+      "session_id": "duplex-ae49f2a1733a444bba94531fd8b92801",
+      "response_id": "resp-duplex-ae49f2a1733a444bba94531fd8b92801-0-2c010bfd",
+      "epoch": 0,
+      "text": "",
+      "format": "pcm",
+      "end_of_turn": true,
+      "model_speak": true,
+      "audio_duration_ms": 2400,
+      "audio_text_marks": [
+        {
+          "text_chars": 28,
+          "audio_end_ms": 2400
+        }
+      ],
+      "playback": {
+        "generated_ms": 2400,
+        "sent_ms": 2400,
+        "played_ms": 840,
+        "committed_ms": 840
+      },
+      "sample_rate_hz": 24000,
+      "vllm_omni": {
+        "runtime_impl": "scheduler_data_plane",
+        "owned_runtime": false,
+        "model_turn_id": 0,
+        "uses_model_runner_scheduler": true,
+        "runner_kv_backed": true,
+        "stage_metrics": {
+          "0": {
+            "num_tokens_in": 3375,
+            "num_tokens_out": 12,
+            "stage_gen_time_ms": 350.31783208251,
+            "postprocess_time_ms": 0.0,
+            "audio_duration_s": 0.0,
+            "image_pixels": 0,
+            "output_unit_count": 12,
+            "serving_time_to_first_output_ms": 132.19809532165527,
+            "vllm_ttft_ms": 115.92888832092285,
+            "inter_output_latencies_ms": [
+              15.607118606567383,
+              12.908697128295898,
+              13.994455337524414,
+              13.777017593383789,
+              14.249801635742188,
+              13.689041137695312,
+              13.961076736450195,
+              11.864185333251953,
+              13.274431228637695,
+              11.584758758544922
+            ],
+            "inter_output_latency_ms": 13.491058349609375,
+            "vllm_itls_ms": [
+              15.229662880301476,
+              14.41684365272522,
+              14.114981517195702,
+              13.828756287693977,
+              14.284078031778336,
+              13.877393677830696,
+              13.986710458993912,
+              11.9431521743536,
+              14.22237791121006,
+              12.023136019706726
+            ],
+            "vllm_itl_ms": 13.79270926117897,
+            "vllm_tpot_ms": 13.79270926117897,
+            "stage_id": 0,
+            "final_output_type": null,
+            "finish_reason": "stop",
+            "rx_transfer_bytes": 0,
+            "rx_decode_time_ms": 0.0,
+            "rx_in_flight_time_ms": 0.0,
+            "audio_frames": 0,
+            "audio_sample_rate": 0,
+            "denoise_step_latency_ms": 0.0,
+            "output_unit_type": "text",
+            "image_time_to_first_output_ms": 0.0,
+            "time_per_output_unit_ms": 12.50159740447998,
+            "orchestrator_dispatch_wait_ms": 0.11781789362430573,
+            "orchestrator_dispatch_wait_max_ms": 0.04904530942440033,
+            "orchestrator_dispatch_batches": 3
+          },
+          "1": {
+            "num_tokens_in": 0,
+            "num_tokens_out": 59,
+            "stage_gen_time_ms": 524.0763276815414,
+            "postprocess_time_ms": 0.0,
+            "audio_duration_s": 0.0,
+            "image_pixels": 0,
+            "output_unit_count": 59,
+            "serving_time_to_first_output_ms": 492.5692081451416,
+            "vllm_ttft_ms": 260.18452644348145,
+            "inter_output_latencies_ms": [],
+            "inter_output_latency_ms": 0.0,
+            "vllm_itls_ms": [],
+            "vllm_itl_ms": 0.0,
+            "stage_id": 1,
+            "final_output_type": null,
+            "finish_reason": "stop",
+            "rx_transfer_bytes": 0,
+            "rx_decode_time_ms": 0.0,
+            "rx_in_flight_time_ms": 0.0,
+            "audio_frames": 0,
+            "audio_sample_rate": 0,
+            "denoise_step_latency_ms": 0.0,
+            "output_unit_type": "stream",
+            "image_time_to_first_output_ms": 0.0,
+            "time_per_output_unit_ms": 0.0042244791984558105,
+            "orchestrator_dispatch_wait_ms": 0.030083581805229187,
+            "orchestrator_dispatch_wait_max_ms": 0.030083581805229187,
+            "orchestrator_dispatch_batches": 1
+          }
+        }
+      }
+    }
+  },
+  "continuity": {
+    "max_underrun_s": 0.06406959317624569,
+    "underrun_event_count": 1,
+    "is_continuous": true
+  },
+  "chunks": [
+    {
+      "file": "chunk-000.wav",
+      "received_at_s": 19.54966884665191,
+      "pcm_bytes": 40320,
+      "pcm_sha256": "ec1243ee4ef33aadb4e111f94206499761a79cf3b8c5e6589ec4e22bec14c10c",
+      "duration_s": 0.84
+    },
+    {
+      "file": "chunk-001.wav",
+      "received_at_s": 20.453738439828157,
+      "pcm_bytes": 74880,
+      "pcm_sha256": "65b587061c940385c7db1805371d06581bf96dee736bae849fe8a4094b6c66ac",
+      "duration_s": 1.56
+    }
+  ],
+  "_source_original_sha256": "907575c9d674eab039cc4827daca1567deb388ae9832ff69a70077e8018d1ef1"
+}

@@ -1,0 +1,29 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, he's wearing a blue short-sleeved shirt.",
+      "start": 15.0,
+      "end": 17.0
+    },
+    {
+      "sentence": ".",
+      "start": 17.0,
+      "end": 17.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, he's wearing",
+      "current_time": 15.0
+    },
+    {
+      "text": " a blue",
+      "current_time": 16.0
+    },
+    {
+      "text": " short-sleeved shirt.",
+      "current_time": 17.0
+    }
+  ],
+  "_source_original_sha256": "d6ac2dc6de28a99f804c29e2f1911a8f8cb1e787f1235322f997ee37d20c3d09"
+}

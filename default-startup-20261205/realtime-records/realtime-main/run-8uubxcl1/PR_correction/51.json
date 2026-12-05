@@ -1,0 +1,21 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, it's a motorcycle.",
+      "start": 35.0,
+      "end": 35.0
+    },
+    {
+      "sentence": ".",
+      "start": 35.0,
+      "end": 35.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, it's a motorcycle.",
+      "current_time": 35.0
+    }
+  ],
+  "_source_original_sha256": "8b061e91354da1d09e7034892361532c83bd2de33a7d0fb545439b5db98dcc0d"
+}

@@ -1,0 +1,53 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, they are.",
+      "start": 32.0,
+      "end": 32.0
+    },
+    {
+      "sentence": ". The woman on the right is wearing a white shirt with small polka dots, and the one on the left has a black jacket over her white top.",
+      "start": 32.0,
+      "end": 40.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, they are.",
+      "current_time": 32.0
+    },
+    {
+      "text": " The woman on",
+      "current_time": 33.0
+    },
+    {
+      "text": " the right is wearing a",
+      "current_time": 34.0
+    },
+    {
+      "text": " white shirt with small",
+      "current_time": 35.0
+    },
+    {
+      "text": " polka dots,",
+      "current_time": 36.0
+    },
+    {
+      "text": " and the one on",
+      "current_time": 37.0
+    },
+    {
+      "text": " the left has a black",
+      "current_time": 38.0
+    },
+    {
+      "text": " jacket over her white",
+      "current_time": 39.0
+    },
+    {
+      "text": " top.",
+      "current_time": 40.0
+    }
+  ],
+  "_source_original_sha256": "a0f45cf360e4963888189595f148697811cd9675f7f5587a1a0bf332a908b61a"
+}

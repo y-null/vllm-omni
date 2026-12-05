@@ -1,0 +1,25 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, she's playing a flute.",
+      "start": 23.0,
+      "end": 24.0
+    },
+    {
+      "sentence": ".",
+      "start": 24.0,
+      "end": 24.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, she's playing",
+      "current_time": 23.0
+    },
+    {
+      "text": " a flute.",
+      "current_time": 24.0
+    }
+  ],
+  "_source_original_sha256": "958f2236326f3340b16b693c346893301e46d78ecb3821250deb2d16e6a680a9"
+}

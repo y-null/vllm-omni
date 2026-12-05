@@ -1,0 +1,33 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, the cruise ship is white with some black parts on it.",
+      "start": 67.958,
+      "end": 78.958
+    },
+    {
+      "sentence": ". Look, there are two people talking.",
+      "start": 78.958,
+      "end": 79.958
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, the cruise",
+      "current_time": 67.958
+    },
+    {
+      "text": " ship is white with some black parts",
+      "current_time": 77.958
+    },
+    {
+      "text": " on it. Look,",
+      "current_time": 78.958
+    },
+    {
+      "text": " there are two people talking.",
+      "current_time": 79.958
+    }
+  ],
+  "_source_original_sha256": "7f881c1689dd85d5c691c9b72f68bc9a93110f98f0ee10676ef9fe2b0f6e45ea"
+}

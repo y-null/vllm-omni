@@ -1,0 +1,61 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, they are playing American football.",
+      "start": 3.0,
+      "end": 5.0
+    },
+    {
+      "sentence": ". The players in white uniforms are chasing the player in red uniform, who is running forward with a ball in hand.",
+      "start": 5.0,
+      "end": 15.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, they",
+      "current_time": 3.0
+    },
+    {
+      "text": " are playing American",
+      "current_time": 4.0
+    },
+    {
+      "text": " football. The",
+      "current_time": 5.0
+    },
+    {
+      "text": " players in",
+      "current_time": 6.0
+    },
+    {
+      "text": " white uniforms are",
+      "current_time": 7.0
+    },
+    {
+      "text": " chasing the",
+      "current_time": 8.0
+    },
+    {
+      "text": " player in red uniform,",
+      "current_time": 9.0
+    },
+    {
+      "text": " who is",
+      "current_time": 10.0
+    },
+    {
+      "text": " running forward with",
+      "current_time": 11.0
+    },
+    {
+      "text": " a ball in",
+      "current_time": 12.0
+    },
+    {
+      "text": " hand.",
+      "current_time": 15.0
+    }
+  ],
+  "_source_original_sha256": "4044ceb43f4516f4a2758663f4cda571d8fde79270c57a2a3ea97b90da362b64"
+}

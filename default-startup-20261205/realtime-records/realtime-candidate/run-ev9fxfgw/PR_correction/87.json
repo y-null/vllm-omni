@@ -1,0 +1,54 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, they are playing an American football game.",
+      "start": 3.0,
+      "end": 5.0
+    },
+    {
+      "sentence": ". You can see the player is holding a football in his hand.",
+      "start": 5.0,
+      "end": 8.0
+    },
+    {
+      "sentence": "And now he is celebrating with teammates.",
+      "start": 8.0,
+      "end": 10.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, they are",
+      "current_time": 3.0
+    },
+    {
+      "text": " playing an American",
+      "current_time": 4.0
+    },
+    {
+      "text": " football game. You",
+      "current_time": 5.0
+    },
+    {
+      "text": " can see the player",
+      "current_time": 6.0
+    },
+    {
+      "text": " is holding a football in",
+      "current_time": 7.0
+    },
+    {
+      "text": " his hand. And now he",
+      "current_time": 8.0
+    },
+    {
+      "text": " is celebrating with",
+      "current_time": 9.0
+    },
+    {
+      "text": " teammates.",
+      "current_time": 10.0
+    }
+  ],
+  "_source_original_sha256": "4669bf6464000a784fcde0608c26299a11b9dd1b50b0a8d27611b33a1ee16e9a"
+}

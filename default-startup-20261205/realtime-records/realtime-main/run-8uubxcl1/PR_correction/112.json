@@ -1,0 +1,25 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, both of them are wearing hats.",
+      "start": 36.0,
+      "end": 37.0
+    },
+    {
+      "sentence": ".",
+      "start": 37.0,
+      "end": 37.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, both of",
+      "current_time": 36.0
+    },
+    {
+      "text": " them are wearing hats.",
+      "current_time": 37.0
+    }
+  ],
+  "_source_original_sha256": "88885b1d0f899e9ab0fd78d8a948f15e44cf49d9cf7b425eedcbaf8b4c1fc37a"
+}

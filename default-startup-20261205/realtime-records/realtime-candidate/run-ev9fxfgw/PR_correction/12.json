@@ -1,0 +1,21 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, she's sitting.",
+      "start": 34.0,
+      "end": 34.0
+    },
+    {
+      "sentence": ".",
+      "start": 34.0,
+      "end": 34.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, she's sitting.",
+      "current_time": 34.0
+    }
+  ],
+  "_source_original_sha256": "eee2bf7532a368566c2f1bfb4c29c178763a0766ba113ace9bdb02200e1724e2"
+}

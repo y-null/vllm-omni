@@ -1,0 +1,42 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, the first train is red.",
+      "start": 23.0,
+      "end": 24.0
+    },
+    {
+      "sentence": ". The second one's green and white.",
+      "start": 24.0,
+      "end": 26.0
+    },
+    {
+      "sentence": "And the third one's blue.",
+      "start": 26.0,
+      "end": 27.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, the first train",
+      "current_time": 23.0
+    },
+    {
+      "text": " is red. The",
+      "current_time": 24.0
+    },
+    {
+      "text": " second one's green and",
+      "current_time": 25.0
+    },
+    {
+      "text": " white. And the",
+      "current_time": 26.0
+    },
+    {
+      "text": " third one's blue.",
+      "current_time": 27.0
+    }
+  ],
+  "_source_original_sha256": "766fb075648ffadb1c6fb725b5ec7ded3e3ead1f7169b4b24f07c4771c592afe"
+}

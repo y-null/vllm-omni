@@ -1,0 +1,21 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, he is wearing glasses.",
+      "start": 27.0,
+      "end": 27.0
+    },
+    {
+      "sentence": ".",
+      "start": 27.0,
+      "end": 27.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, he is wearing glasses.",
+      "current_time": 27.0
+    }
+  ],
+  "_source_original_sha256": "f66225008829dd8e18d1cdb92c258537260ec0732b6047b609b4bfe80dc5ed1e"
+}

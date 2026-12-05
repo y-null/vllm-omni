@@ -1,0 +1,25 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, the man on the left is standing.",
+      "start": 34.0,
+      "end": 35.0
+    },
+    {
+      "sentence": ".",
+      "start": 35.0,
+      "end": 35.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, the man on the",
+      "current_time": 34.0
+    },
+    {
+      "text": " left is standing.",
+      "current_time": 35.0
+    }
+  ],
+  "_source_original_sha256": "c19152ed6abbfd9b13cdf0a2b72c09fe7effcf780f664a4a8b5af0861296f13e"
+}

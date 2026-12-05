@@ -1,0 +1,17 @@
+{
+  "revision": "db6f229a5ec471de4b43f3e0be2228ef637229b4",
+  "scope": "approximately 2s whole-device NVML samples; startup through generation, excludes subsequent scorer loading; not an instantaneous or model-only peak",
+  "start": "2026-12-05T14:42:41.153815",
+  "cutoff": "2026-12-05T14:57:21.787329",
+  "cutoff_rule": "benchmark_end_time captured before metric computation and accuracy scoring",
+  "samples": 424,
+  "peak_MiB": 82378,
+  "peak_GiB": 80.447265625,
+  "peak_time": "2026-12-05T14:57:20.449000",
+  "streaming_audio_graph_arena_before_GiB": 3.59,
+  "streaming_audio_graph_arena_after_GiB": 2.06,
+  "whole_device_peak_reduction_claimed": false,
+  "H100_80GB_qualified": false,
+  "raw_telemetry_sha256": "6818274c6fa2978e170ddb46f200a4bc6faa3f35eff07416c4c001ac7aef68f1",
+  "_source_original_sha256": "89d0b2eebf7e40548e965e757a74b5f1d845803ee08a7696a03713c7febfeeaf"
+}

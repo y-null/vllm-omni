@@ -1,0 +1,136 @@
+"""Validate shipped defaults through the native CLI, with no tuning overlay."""
+import argparse
+import datetime
+import hashlib
+import json
+import os
+from pathlib import Path
+import signal
+import subprocess
+import time
+import urllib.request
+
+p = argparse.ArgumentParser()
+p.add_argument('--repo', type=Path)
+p.add_argument('--mode', choices=['auto', 'turn'], required=True)
+p.add_argument('--label', required=True)
+p.add_argument('--screen', action='store_true')
+p.add_argument('--realtime', action='store_true')
+p.add_argument('--stats', action='store_true')
+a = p.parse_args()
+root = Path('$VALIDATION')
+repo = a.repo or root / ('pr-default-deploy-20261205' if a.screen and not a.realtime else 'pr-default-capacity-20261205')
+out = root / 'runs' / a.label
+out.mkdir(exist_ok=False)
+model = '$MODEL_CACHE/hub/models--openbmb--MiniCPM-o-4_5/snapshots/503e754207c94da6bb26850b4469f367c9ea3582'
+port = 18965
+env = dict(os.environ, PYTHONPATH=str(repo), HF_HOME='$MODEL_CACHE', HF_HUB_OFFLINE='1',
+           TRANSFORMERS_OFFLINE='1')
+env.pop('VLLM_WORKER_MULTIPROC_METHOD', None)
+env.pop('TOKENIZERS_PARALLELISM', None)
+assert env.get('CUDA_VISIBLE_DEVICES') == '1', env.get('CUDA_VISIBLE_DEVICES')
+server = ['vllm', 'serve', model, '--omni', '--trust-remote-code',
+          '--host', '127.0.0.1', '--port', str(port)]
+if a.mode == 'turn':
+    server += ['--deploy-config', 'vllm_omni/deploy/minicpmo_4_5_turn.yaml']
+base = ['vllm', 'bench', 'serve', '--omni', '--model', model, '--tokenizer', model,
+        '--trust-remote-code', '--host', '127.0.0.1', '--port', str(port),
+        '--backend', 'openai-chat-omni', '--endpoint', '/v1/chat/completions',
+        '--dataset-name', 'seed-tts', '--dataset-path', '$MODEL_CACHE/datasets/seed-tts-eval',
+        '--seed-tts-locale', 'en', '--no-oversample', '--disable-shuffle', '--seed', '0',
+        '--request-rate', 'inf', '--extra-body', json.dumps({'modalities': ['text', 'audio'],
+            'chat_template_kwargs': {'enable_thinking': False, 'use_tts_template': True}}),
+        '--percentile-metrics', 'ttft,tpot,e2el,audio_ttfp,audio_rtf,audio_duration',
+        '--save-result', '--save-detailed', '--result-dir', str(out),
+        '--omni-fail-fast-on-timeout', '--ready-check-timeout-sec', '0']
+if a.realtime:
+    assert a.mode == 'auto'
+    if a.stats:
+        stats_path=out/'stats.yaml'
+        stats_path.write_text(f"base_config: {repo}/vllm_omni/deploy/minicpmo_4_5.yaml\nduplex_session:\n  collect_stats: true\n")
+        server += ['--deploy-config', str(stats_path)]
+    base=['vllm','bench','serve','--omni','--model',model,'--tokenizer',model,'--trust-remote-code',
+          '--host','127.0.0.1','--port',str(port),'--backend','openai-realtime-duplex','--endpoint','/v1/realtime',
+          '--dataset-name','omni-duplex-eval','--dataset-path',str(root/'data/duplex-default-120/samples.json'),
+          '--duplex-eval-split','PR_correction','--duplex-eval-mix','question',
+          '--duplex-eval-response-root',str(out/'responses'),'--disable-shuffle','--seed','0',
+          '--request-rate','inf','--save-result','--save-detailed','--result-dir',str(out),
+          '--ready-check-timeout-sec','0']
+manifest = dict(created=datetime.datetime.now().isoformat(), revision=subprocess.check_output(
+    ['git', 'rev-parse', 'HEAD'], cwd=repo, text=True).strip(), server=server, benchmark_base=base,
+    physical_gpu=1, default_cli=True, performance_overrides={}, explicit_runtime_environment={}, metadata_patch=False, mode=a.mode, realtime=a.realtime, server_stats=a.stats,
+    constraints=dict(chunk_frames=25, cfm_steps=5, left_context=3), screen=a.screen)
+(out/'harness.py').write_bytes(Path(__file__).read_bytes())
+manifest['harness_sha256'] = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
+manifest['source_patch'] = subprocess.check_output(['git','diff','--binary'],cwd=repo,text=True)
+manifest['deploy_sha256'] = hashlib.sha256((repo/'vllm_omni/deploy/minicpmo_4_5.yaml').read_bytes()).hexdigest()
+(out/'manifest.json').write_text(json.dumps(manifest, indent=2))
+proc = None
+child = None
+def stop(*_):
+    raise SystemExit(130)
+signal.signal(signal.SIGTERM,stop)
+signal.signal(signal.SIGINT,stop)
+def terminate(process):
+    if process and process.poll() is None:
+        os.killpg(process.pid, signal.SIGTERM)
+        try: process.wait(timeout=40)
+        except subprocess.TimeoutExpired:
+            os.killpg(process.pid, signal.SIGKILL)
+            process.wait()
+try:
+    start = time.monotonic()
+    with (out/'server.log').open('w') as log:
+        proc = subprocess.Popen(server,cwd=repo,env=env,stdout=log,stderr=subprocess.STDOUT,start_new_session=True)
+    (out/'server.pid').write_text(str(proc.pid))
+    while True:
+        if proc.poll() is not None:
+            raise RuntimeError(f'native server exited {proc.returncode}')
+        try:
+            with urllib.request.urlopen(f'http://127.0.0.1:{port}/health',timeout=2) as response:
+                if response.status==200: break
+        except Exception: pass
+        if time.monotonic()-start>1200: raise TimeoutError('native server readiness exceeded1200s')
+        time.sleep(4)
+    (out/'ready.json').write_text(json.dumps(dict(elapsed_s=time.monotonic()-start,pid=proc.pid)))
+    jobs = [('screen-c8-n16',8,16,2)] if a.screen else [
+        ('c1-n32',1,32,2),('c16-n256',16,256,16),('c32-n512',32,512,32),('c64-n1088',64,1088,0)]
+    if a.realtime:
+        jobs=[('duplex-c8-n8' if a.screen else 'duplex-c8-n120',8,8 if a.screen else 120,0)]
+    for name,c,n,w in jobs:
+        cmd=base+['--max-concurrency',str(c),'--num-prompts',str(n),'--num-warmups',str(w),'--result-filename',name+'.json']
+        benv=env
+        if not a.realtime and (a.screen or c==64):
+            cmd+=['--seed-tts-wer-eval','--seed-tts-wer-save-items']
+            benv=dict(env,SEED_TTS_EVAL_DEVICE='cuda:0',SEED_TTS_SIM_EVAL='1',SEED_TTS_SIM_DEVICE='cuda:0',
+                SEED_TTS_UTMOS_EVAL='1',SEED_TTS_UTMOS_DEVICE='cuda:0',
+                SEED_TTS_WER_SAVE_AUDIO_DIR=str(out/(name+'-audio')))
+        (out/(name+'.command.json')).write_text(json.dumps(cmd,indent=2))
+        started=time.monotonic()
+        with (out/(name+'.log')).open('w') as log:
+            child=subprocess.Popen(cmd,cwd=repo,env=benv,stdout=log,stderr=subprocess.STDOUT,start_new_session=True)
+            try: code=child.wait(timeout=2400)
+            except subprocess.TimeoutExpired:
+                terminate(child)
+                raise
+        child=None
+        (out/(name+'-receipt.json')).write_text(json.dumps(dict(exit_code=code,elapsed_s=time.monotonic()-started)))
+        if code: raise RuntimeError(f'{name} exited {code}')
+        data=json.loads((out/(name+'.json')).read_text())
+        assert data['completed']==n and data['failed']==0, (name,data.get('completed'),data.get('failed'))
+        if a.realtime:
+            print('duplex metrics',{k:v for k,v in data.items() if 'duplex_' in k and not isinstance(v,(dict,list))},flush=True)
+            if a.stats:
+                assert data.get('num_duplex_busy_rtf_samples',0)>0
+                assert data.get('num_duplex_stall_ratio_samples',0)>0
+        print(name,{key:data.get(key) for key in ['mean_audio_rtf','mean_audio_ttfp_ms','seed_tts_content_error_mean','seed_tts_sim_mean']},flush=True)
+        if not a.realtime and (a.screen or c==64):
+            assert data['seed_tts_content_evaluated']==data['seed_tts_sim_evaluated']==n
+            assert data['seed_tts_content_error_mean']<=.05 and data['seed_tts_sim_mean']>=.8
+    (out/'completed').write_text(datetime.datetime.now().isoformat())
+except BaseException as error:
+    (out/'failure.json').write_text(json.dumps(dict(error=repr(error),time=datetime.datetime.now().isoformat())))
+    raise
+finally:
+    terminate(child)
+    terminate(proc)

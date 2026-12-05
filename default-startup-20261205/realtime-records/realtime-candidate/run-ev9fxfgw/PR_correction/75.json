@@ -1,0 +1,25 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, he's wearing black pants.",
+      "start": 14.0,
+      "end": 15.0
+    },
+    {
+      "sentence": ".",
+      "start": 15.0,
+      "end": 15.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, he's wearing",
+      "current_time": 14.0
+    },
+    {
+      "text": " black pants.",
+      "current_time": 15.0
+    }
+  ],
+  "_source_original_sha256": "99a3fb26be0d5129cafe583b867e3507cefcd513ff7381b467e31c914543b278"
+}

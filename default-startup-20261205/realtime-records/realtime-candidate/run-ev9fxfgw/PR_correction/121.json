@@ -1,0 +1,25 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, one of them has blonde hair.",
+      "start": 32.0,
+      "end": 33.0
+    },
+    {
+      "sentence": ".",
+      "start": 33.0,
+      "end": 33.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, one of",
+      "current_time": 32.0
+    },
+    {
+      "text": " them has blonde hair.",
+      "current_time": 33.0
+    }
+  ],
+  "_source_original_sha256": "e4e0e4f39e6e7e79f35e43cb946c19eee632f6fa6c01a6d6c5026c8281aef134"
+}

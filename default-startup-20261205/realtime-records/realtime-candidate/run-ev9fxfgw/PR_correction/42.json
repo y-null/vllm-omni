@@ -1,0 +1,33 @@
+{
+  "sentences": [
+    {
+      "sentence": "She's playing the guzheng.",
+      "start": 22.0,
+      "end": 22.0
+    },
+    {
+      "sentence": ". The sound is so beautiful, isn't it?",
+      "start": 22.0,
+      "end": 25.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " She's playing the guzheng.",
+      "current_time": 22.0
+    },
+    {
+      "text": " The sound is",
+      "current_time": 23.0
+    },
+    {
+      "text": " so beautiful, isn't",
+      "current_time": 24.0
+    },
+    {
+      "text": " it?",
+      "current_time": 25.0
+    }
+  ],
+  "_source_original_sha256": "502021da83807f58f32a552f68653ed973b80200c0c48d0eb87bc6feaeda4ac1"
+}

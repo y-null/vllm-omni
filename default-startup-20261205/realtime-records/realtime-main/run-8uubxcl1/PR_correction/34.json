@@ -1,0 +1,41 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, there are three people in the boat.",
+      "start": 14.0,
+      "end": 16.0
+    },
+    {
+      "sentence": ". They seem to be paddling along a river surrounded by palm trees.",
+      "start": 16.0,
+      "end": 19.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, there are three",
+      "current_time": 14.0
+    },
+    {
+      "text": " people in the",
+      "current_time": 15.0
+    },
+    {
+      "text": " boat. They seem to",
+      "current_time": 16.0
+    },
+    {
+      "text": " be paddling along a",
+      "current_time": 17.0
+    },
+    {
+      "text": " river surrounded",
+      "current_time": 18.0
+    },
+    {
+      "text": " by palm trees.",
+      "current_time": 19.0
+    }
+  ],
+  "_source_original_sha256": "a5da3d5bc3cc8985b493ae8a6da9fed41c11a412f91289ad30a3e7dd22d3588e"
+}

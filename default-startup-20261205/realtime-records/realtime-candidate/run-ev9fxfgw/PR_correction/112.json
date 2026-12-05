@@ -1,0 +1,25 @@
+{
+  "sentences": [
+    {
+      "sentence": "Neither of them is not wearing a hat.",
+      "start": 36.0,
+      "end": 37.0
+    },
+    {
+      "sentence": ".",
+      "start": 37.0,
+      "end": 37.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Neither of them is",
+      "current_time": 36.0
+    },
+    {
+      "text": " not wearing a hat.",
+      "current_time": 37.0
+    }
+  ],
+  "_source_original_sha256": "7f686522fe77b3a85501f820b8cbaebe86399828e783170e97d7a97f352e5de2"
+}

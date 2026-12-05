@@ -1,0 +1,37 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, she's wearing yellow shoes and the color of her dress is light blue with a yellow apron.",
+      "start": 6.0,
+      "end": 10.0
+    },
+    {
+      "sentence": ".",
+      "start": 10.0,
+      "end": 10.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, she's",
+      "current_time": 6.0
+    },
+    {
+      "text": " wearing yellow shoes",
+      "current_time": 7.0
+    },
+    {
+      "text": " and the color of",
+      "current_time": 8.0
+    },
+    {
+      "text": " her dress is light blue",
+      "current_time": 9.0
+    },
+    {
+      "text": " with a yellow apron.",
+      "current_time": 10.0
+    }
+  ],
+  "_source_original_sha256": "0ea3f65cb681b59cd4c52dc9303e03666ae330b1962ab12813225e8d5ac2d091"
+}

@@ -1,0 +1,12 @@
+{
+  "tested_head": "89e0f32913854b5683fe6b39597bc7e43f02da3a",
+  "outgoing_head": "3b5969be1c1a4d7ebd0f7b125f5c29071f3e1b34",
+  "changed": [
+    "tests/config/test_config_factory.py",
+    "tests/config/test_minicpmo_4_5_duplex_mrv2_deploy.py",
+    "vllm_omni/deploy/minicpmo_4_5.yaml"
+  ],
+  "python_AST_and_deploy_values_identical": true,
+  "production_python_and_CUDA_test_blobs_identical": true,
+  "_source_original_sha256": "855d76a5e462920b1135179ad6b625086262fb3043bc793399ceb9607b470e03"
+}

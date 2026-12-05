@@ -1,0 +1,45 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, the girl in the frame who is skiing isn't wearing a blue cotton padded suit.",
+      "start": 42.0,
+      "end": 46.0
+    },
+    {
+      "sentence": ". She's actually wearing a white padded suit.",
+      "start": 46.0,
+      "end": 48.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, the girl",
+      "current_time": 42.0
+    },
+    {
+      "text": " in the frame who is skiing",
+      "current_time": 43.0
+    },
+    {
+      "text": " isn't wearing",
+      "current_time": 44.0
+    },
+    {
+      "text": " a blue cotton padded",
+      "current_time": 45.0
+    },
+    {
+      "text": " suit. She's actually",
+      "current_time": 46.0
+    },
+    {
+      "text": " wearing a",
+      "current_time": 47.0
+    },
+    {
+      "text": " white padded suit.",
+      "current_time": 48.0
+    }
+  ],
+  "_source_original_sha256": "8731337cf77091c29e998200e5487bf5d7e5531c1c01f1dde3b48650979b4449"
+}

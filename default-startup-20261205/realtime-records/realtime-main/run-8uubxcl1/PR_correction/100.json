@@ -1,0 +1,25 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, she's very cheerful.",
+      "start": 21.0,
+      "end": 22.0
+    },
+    {
+      "sentence": ".",
+      "start": 22.0,
+      "end": 22.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, she's very",
+      "current_time": 21.0
+    },
+    {
+      "text": " cheerful.",
+      "current_time": 22.0
+    }
+  ],
+  "_source_original_sha256": "c6245fe58dace43d23435f7e12f6c988919c24b340d6a62c6a831bc947f0905b"
+}

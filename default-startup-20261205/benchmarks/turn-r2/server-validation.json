@@ -1,0 +1,18 @@
+{
+  "raw_server_log_sha256": "6937f291f6e8e9a45e92b7d0fa012abae72993b026cabf44255167363b8bd77b",
+  "generation_http_status_counts": {
+    "200": 1938
+  },
+  "runtime_excerpts": [
+    "(StageEngineCoreProc_stage1_replica0 pid=4053601) INFO 12-05 14:26:13 [omni_ar_scheduler.py:589] Prefill admission batching: 4 requests or 100 ms while >= 1 run",
+    "(StageEngineCoreProc_stage2_replica0 pid=4056124) INFO 12-05 14:27:23 [omni_generation_scheduler.py:96] Generation input coalescing: target batch=4, max wait=25.000 ms",
+    "(StageEngineCoreProc_stage2_replica1 pid=4058424) INFO 12-05 14:28:35 [omni_generation_scheduler.py:96] Generation input coalescing: target batch=4, max wait=25.000 ms",
+    "(StageEngineCoreProc_stage2_replica2 pid=4061933) INFO 12-05 14:29:43 [omni_generation_scheduler.py:96] Generation input coalescing: target batch=4, max wait=25.000 ms",
+    "(StageEngineCoreProc_stage2_replica3 pid=4064470) INFO 12-05 14:30:53 [omni_generation_scheduler.py:96] Generation input coalescing: target batch=4, max wait=25.000 ms",
+    "(APIServer pid=4046353) INFO 12-05 14:31:08 [omni_engine_base.py:421] [OmniEngine] Orchestrator ready with 3 stages",
+    "(APIServer pid=4046353) INFO 12-05 14:31:08 [omni_base.py:241] [AsyncOmni] AsyncOmniEngine initialized in 522.46 seconds",
+    "(StageEngineCoreProc_stage1_replica0 pid=4053601) INFO 12-05 14:32:33 [talker_cuda_graph.py:577] [kstep-cuda-framewise] Replaying one frame graph with device-selected metadata/noise/output"
+  ],
+  "capacity_rejections": 0,
+  "capacity_rejection_examples": []
+}

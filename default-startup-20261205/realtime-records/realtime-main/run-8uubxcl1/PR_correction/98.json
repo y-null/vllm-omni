@@ -1,0 +1,29 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, the person in the frame is wearing a yellow top.",
+      "start": 24.0,
+      "end": 26.0
+    },
+    {
+      "sentence": ".",
+      "start": 26.0,
+      "end": 26.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, the person",
+      "current_time": 24.0
+    },
+    {
+      "text": " in the frame is wearing",
+      "current_time": 25.0
+    },
+    {
+      "text": " a yellow top.",
+      "current_time": 26.0
+    }
+  ],
+  "_source_original_sha256": "cad386e43fad58b674989b0da1e38aed8d6a3fb1782b453731dddd4e0f90f8a1"
+}

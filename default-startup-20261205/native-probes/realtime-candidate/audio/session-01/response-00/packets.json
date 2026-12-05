@@ -1,0 +1,192 @@
+{
+  "response_id": "resp-duplex-c30fca1d25434028ba31b475ab621677-0-a009e73e",
+  "folder": "session-01/response-00",
+  "sample_rate_hz": 24000,
+  "duration_s": 2.44,
+  "pcm_sha256": "e09b8dcd511bf9f3c1e51938ec9d861d31dee141a6ea9cc03be0fbea313ac4cd",
+  "text": " No, she is wearing glasses.",
+  "response_done": {
+    "id": "resp-duplex-c30fca1d25434028ba31b475ab621677-0-a009e73e",
+    "object": "realtime.response",
+    "status": "completed",
+    "status_details": {
+      "type": "completed",
+      "reason": "stop"
+    },
+    "output": [
+      {
+        "id": "item_resp-duplex-c30fca1d25434028ba31b475ab621677-0-a009e73e",
+        "object": "realtime.item",
+        "type": "message",
+        "role": "assistant",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_audio",
+            "transcript": " No, she is wearing glasses.",
+            "audio_duration_ms": 2440,
+            "audio_text_marks": [
+              {
+                "text_chars": 28,
+                "audio_end_ms": 840
+              },
+              {
+                "text_chars": 28,
+                "audio_end_ms": 1840
+              },
+              {
+                "text_chars": 28,
+                "audio_end_ms": 2440
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "type": "response.output_audio.delta",
+      "session_id": "duplex-c30fca1d25434028ba31b475ab621677",
+      "response_id": "resp-duplex-c30fca1d25434028ba31b475ab621677-0-a009e73e",
+      "epoch": 0,
+      "text": "",
+      "format": "pcm",
+      "end_of_turn": true,
+      "model_speak": true,
+      "audio_duration_ms": 2440,
+      "audio_text_marks": [
+        {
+          "text_chars": 28,
+          "audio_end_ms": 2440
+        }
+      ],
+      "playback": {
+        "generated_ms": 2440,
+        "sent_ms": 2440,
+        "played_ms": 1840,
+        "committed_ms": 1840
+      },
+      "sample_rate_hz": 24000,
+      "vllm_omni": {
+        "runtime_impl": "scheduler_data_plane",
+        "owned_runtime": false,
+        "model_turn_id": 0,
+        "uses_model_runner_scheduler": true,
+        "runner_kv_backed": true,
+        "stage_metrics": {
+          "0": {
+            "num_tokens_in": 3375,
+            "num_tokens_out": 12,
+            "stage_gen_time_ms": 558.534849435091,
+            "postprocess_time_ms": 0.0,
+            "audio_duration_s": 0.0,
+            "image_pixels": 0,
+            "output_unit_count": 12,
+            "serving_time_to_first_output_ms": 185.2571964263916,
+            "vllm_ttft_ms": 138.90433311462402,
+            "inter_output_latencies_ms": [
+              45.755624771118164,
+              17.273664474487305,
+              12.738943099975586,
+              14.984369277954102,
+              13.987541198730469,
+              14.676332473754883,
+              14.095067977905273,
+              63.42649459838867,
+              16.416549682617188,
+              9.561538696289062
+            ],
+            "inter_output_latency_ms": 22.29161262512207,
+            "vllm_itls_ms": [
+              45.905234292149544,
+              15.689834952354431,
+              14.552775770425797,
+              14.377254992723465,
+              14.67163860797882,
+              14.23240453004837,
+              14.994088560342789,
+              62.32447363436222,
+              15.053603798151016,
+              12.50343956053257
+            ],
+            "vllm_itl_ms": 22.430474869906902,
+            "vllm_tpot_ms": 22.430474869906902,
+            "stage_id": 0,
+            "final_output_type": null,
+            "finish_reason": "stop",
+            "rx_transfer_bytes": 0,
+            "rx_decode_time_ms": 0.0,
+            "rx_in_flight_time_ms": 0.0,
+            "audio_frames": 0,
+            "audio_sample_rate": 0,
+            "denoise_step_latency_ms": 0.0,
+            "output_unit_type": "text",
+            "image_time_to_first_output_ms": 0.0,
+            "time_per_output_unit_ms": 13.054966926574707,
+            "orchestrator_dispatch_wait_ms": 0.11789985001087189,
+            "orchestrator_dispatch_wait_max_ms": 0.047579407691955566,
+            "orchestrator_dispatch_batches": 3
+          },
+          "1": {
+            "num_tokens_in": 0,
+            "num_tokens_out": 60,
+            "stage_gen_time_ms": 605.5116187781096,
+            "postprocess_time_ms": 0.0,
+            "audio_duration_s": 0.0,
+            "image_pixels": 0,
+            "output_unit_count": 60,
+            "serving_time_to_first_output_ms": 598.109245300293,
+            "vllm_ttft_ms": 254.7445297241211,
+            "inter_output_latencies_ms": [],
+            "inter_output_latency_ms": 0.0,
+            "vllm_itls_ms": [],
+            "vllm_itl_ms": 0.0,
+            "stage_id": 1,
+            "final_output_type": null,
+            "finish_reason": "stop",
+            "rx_transfer_bytes": 0,
+            "rx_decode_time_ms": 0.0,
+            "rx_in_flight_time_ms": 0.0,
+            "audio_frames": 0,
+            "audio_sample_rate": 0,
+            "denoise_step_latency_ms": 0.0,
+            "output_unit_type": "stream",
+            "image_time_to_first_output_ms": 0.0,
+            "time_per_output_unit_ms": 0.006314479943477746,
+            "orchestrator_dispatch_wait_ms": 0.032532960176467896,
+            "orchestrator_dispatch_wait_max_ms": 0.032532960176467896,
+            "orchestrator_dispatch_batches": 1
+          }
+        }
+      }
+    }
+  },
+  "continuity": {
+    "max_underrun_s": 0.04327771425247193,
+    "underrun_event_count": 1,
+    "is_continuous": true
+  },
+  "chunks": [
+    {
+      "file": "chunk-000.wav",
+      "received_at_s": 19.66237564943731,
+      "pcm_bytes": 40320,
+      "pcm_sha256": "10d3ce005251dd7c520608cd4958710a76281336881d76c843c956c18bebb6c6",
+      "duration_s": 0.84
+    },
+    {
+      "file": "chunk-001.wav",
+      "received_at_s": 20.54565336368978,
+      "pcm_bytes": 48000,
+      "pcm_sha256": "c0c0139593bc12c575250c6e88ce37e0cdf3f2030fa3761d1e00e5b6a2859ba5",
+      "duration_s": 1.0
+    },
+    {
+      "file": "chunk-002.wav",
+      "received_at_s": 20.644818956032395,
+      "pcm_bytes": 28800,
+      "pcm_sha256": "b74824f89bd349346557e82f79dae35d49ad6ceee09b17d41bc3ebe87302fac5",
+      "duration_s": 0.6
+    }
+  ],
+  "_source_original_sha256": "26ce731b0fff3a54029bb77bde317b4f9c11e54597f4e613747148cd84656c4f"
+}

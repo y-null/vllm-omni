@@ -1,0 +1,58 @@
+{
+  "scope": "All valid-stat responses outside the common104; composition accounting, not proof of a causal effect.",
+  "rows": {
+    "main": [
+      {
+        "sample_id": "70",
+        "audio_duration_ms": 2600.0,
+        "busy_rtf": 1.660737,
+        "stall_ratio": 0.033774,
+        "server_generation_ms": 4317.915,
+        "server_stall_ms": 87.812
+      }
+    ],
+    "candidate": [
+      {
+        "sample_id": "12",
+        "audio_duration_ms": 1720.0,
+        "busy_rtf": 17.467767,
+        "stall_ratio": 1.876923,
+        "server_generation_ms": 30044.56,
+        "server_stall_ms": 3228.308
+      },
+      {
+        "sample_id": "13",
+        "audio_duration_ms": 5520.0,
+        "busy_rtf": 3.475408,
+        "stall_ratio": 1.624926,
+        "server_generation_ms": 19184.251,
+        "server_stall_ms": 8969.592
+      },
+      {
+        "sample_id": "14",
+        "audio_duration_ms": 3280.0,
+        "busy_rtf": 6.231467,
+        "stall_ratio": 3.11799,
+        "server_generation_ms": 20439.211,
+        "server_stall_ms": 10227.007
+      },
+      {
+        "sample_id": "44",
+        "audio_duration_ms": 3000.0,
+        "busy_rtf": 1.636959,
+        "stall_ratio": 3.333876,
+        "server_generation_ms": 4910.877,
+        "server_stall_ms": 10001.629
+      },
+      {
+        "sample_id": "74",
+        "audio_duration_ms": 1880.0,
+        "busy_rtf": 2.060921,
+        "stall_ratio": 5.104357,
+        "server_generation_ms": 3874.532,
+        "server_stall_ms": 9596.192
+      }
+    ]
+  },
+  "_source_original_sha256": "7174fca1ec277d5e1f1e4a2f24e1baf20aeeea9219c32b9237ab7e95695eb6ab"
+}

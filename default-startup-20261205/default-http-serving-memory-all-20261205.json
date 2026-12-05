@@ -1,0 +1,50 @@
+{
+  "scope": "Approximately2s whole-device samples during startup through generation, before quality-scorer loading; not instantaneous, model-only or minimum required capacity.",
+  "runs": {
+    "auto-before-cap": {
+      "revision": "1e75bf01b697f64850a38efbdbb4a65e8baf224f",
+      "samples": 392,
+      "start": "2026-12-05T13:41:08.809857",
+      "cutoff": "2026-12-05T13:54:41.720891",
+      "peak_MiB": 82820,
+      "peak_GiB": 80.87890625,
+      "peak_time": "2026-12-05T13:54:41.017000",
+      "raw_telemetry_sha256": "824e4982d916adac2e374d1a68421b1fc1a3f0a240804dc68f80c72b4b6ebe6c",
+      "cutoff_rule": "benchmark_end_time captured before metric computation and accuracy scoring"
+    },
+    "turn-r1": {
+      "revision": "1e75bf01b697f64850a38efbdbb4a65e8baf224f",
+      "samples": 430,
+      "start": "2026-12-05T14:00:45.214347",
+      "cutoff": "2026-12-05T14:15:40.538929",
+      "peak_MiB": 71768,
+      "peak_GiB": 70.0859375,
+      "peak_time": "2026-12-05T14:15:39.575000",
+      "raw_telemetry_sha256": "824e4982d916adac2e374d1a68421b1fc1a3f0a240804dc68f80c72b4b6ebe6c",
+      "cutoff_rule": "benchmark_end_time captured before metric computation and accuracy scoring"
+    },
+    "turn-r2": {
+      "revision": "3b5969be1c1a4d7ebd0f7b125f5c29071f3e1b34",
+      "samples": 437,
+      "start": "2026-12-05T14:21:33.262096",
+      "cutoff": "2026-12-05T14:36:43.023427",
+      "peak_MiB": 71854,
+      "peak_GiB": 70.169921875,
+      "peak_time": "2026-12-05T14:36:41.221000",
+      "raw_telemetry_sha256": "824e4982d916adac2e374d1a68421b1fc1a3f0a240804dc68f80c72b4b6ebe6c",
+      "cutoff_rule": "benchmark_end_time captured before metric computation and accuracy scoring"
+    },
+    "auto-final": {
+      "revision": "db6f229a5ec471de4b43f3e0be2228ef637229b4",
+      "samples": 424,
+      "start": "2026-12-05T14:42:41.153815",
+      "cutoff": "2026-12-05T14:57:21.787329",
+      "peak_MiB": 82378,
+      "peak_GiB": 80.447265625,
+      "peak_time": "2026-12-05T14:57:20.449000",
+      "raw_telemetry_sha256": "6818274c6fa2978e170ddb46f200a4bc6faa3f35eff07416c4c001ac7aef68f1",
+      "cutoff_rule": "benchmark_end_time captured before metric computation and accuracy scoring"
+    }
+  },
+  "_source_original_sha256": "126421ca1a4b3f709bda212a97927cacc652ee4508e4324fb2cd091a09213216"
+}

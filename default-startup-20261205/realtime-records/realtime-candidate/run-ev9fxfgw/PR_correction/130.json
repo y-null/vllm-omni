@@ -1,0 +1,25 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, he's standing.",
+      "start": 33.0,
+      "end": 34.0
+    },
+    {
+      "sentence": ".",
+      "start": 34.0,
+      "end": 34.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, he's",
+      "current_time": 33.0
+    },
+    {
+      "text": " standing.",
+      "current_time": 34.0
+    }
+  ],
+  "_source_original_sha256": "f21a49b73529fb9769e8d63ab18afbb095da45e322205118fb72d27962844be4"
+}

@@ -1,0 +1,19 @@
+{
+  "time": "2026-12-05T13:49:49.093987",
+  "pid": 3915008,
+  "actual_cmdline": [
+    "$VENV/bin/python",
+    "$VENV/bin/vllm",
+    "serve",
+    "$MODEL_CACHE/hub/models--openbmb--MiniCPM-o-4_5/snapshots/503e754207c94da6bb26850b4469f367c9ea3582",
+    "--omni",
+    "--trust-remote-code",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18965"
+  ],
+  "native_cli_file_sha256": "37da8aed7771c2b1aeeff567360c6bfc198f99ba95297eb2d699f2865f52a3fd",
+  "cli_entrypoint": "#!$VENV/bin/python\n# -*- coding: utf-8 -*-\nimport sys\nfrom vllm.entrypoints.cli.main import main\nif __name__ == \"__main__\":\n    if sys.argv[0].endswith(\"-script.pyw\"):\n        sys.argv[0] = sys.argv[0][:-11]\n    elif sys.argv[0].endswith(\".exe\"):\n        sys.argv[0] = sys.argv[0][:-4]\n    sys.exit(main())\n",
+  "_source_original_sha256": "64d49db7c83a5a69a8a3e3c754f8e80a411ded9a09873f6fb026f221db5fbb60"
+}

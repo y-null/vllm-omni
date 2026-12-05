@@ -1,0 +1,53 @@
+{
+  "sentences": [
+    {
+      "sentence": "There are only two people playing music in the video.",
+      "start": 44.0,
+      "end": 46.0
+    },
+    {
+      "sentence": ". The melody sounds very pleasant, and it feels like listening to a light breeze on a summer day.",
+      "start": 46.0,
+      "end": 52.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " There are only two",
+      "current_time": 44.0
+    },
+    {
+      "text": " people playing music in",
+      "current_time": 45.0
+    },
+    {
+      "text": " the video. The",
+      "current_time": 46.0
+    },
+    {
+      "text": " melody sounds",
+      "current_time": 47.0
+    },
+    {
+      "text": " very pleasant, and",
+      "current_time": 48.0
+    },
+    {
+      "text": " it feels like",
+      "current_time": 49.0
+    },
+    {
+      "text": " listening to a light",
+      "current_time": 50.0
+    },
+    {
+      "text": " breeze on a summer",
+      "current_time": 51.0
+    },
+    {
+      "text": " day.",
+      "current_time": 52.0
+    }
+  ],
+  "_source_original_sha256": "3630804ae29c5b5425040a90eec8370939180f276aa12adbfe7015e41536e771"
+}

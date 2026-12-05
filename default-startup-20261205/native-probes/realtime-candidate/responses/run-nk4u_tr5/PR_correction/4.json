@@ -1,0 +1,20 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, he's wearing a yellow shirt",
+      "start": 11.0,
+      "end": 12.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, he's wearing",
+      "current_time": 11.0
+    },
+    {
+      "text": " a yellow shirt",
+      "current_time": 12.0
+    }
+  ],
+  "_source_original_sha256": "a7aee680fd3df98d661ab44a20b87aade7116de14b89c18217ac1c801cce43be"
+}

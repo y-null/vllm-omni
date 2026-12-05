@@ -1,0 +1,21 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, it's blue.",
+      "start": 35.0,
+      "end": 35.0
+    },
+    {
+      "sentence": ".",
+      "start": 35.0,
+      "end": 35.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, it's blue.",
+      "current_time": 35.0
+    }
+  ],
+  "_source_original_sha256": "c619b401f272991985f89365cb55d5736f7129984840054cc4034012ad88a1cd"
+}

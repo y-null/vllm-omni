@@ -1,0 +1,49 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, the instrument on the right is a pipa, and the one on the left is an erhu.",
+      "start": 37.0,
+      "end": 41.101
+    },
+    {
+      "sentence": ". The two people have good posture s while playing their respective instruments.",
+      "start": 41.101,
+      "end": 44.101
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, the",
+      "current_time": 37.0
+    },
+    {
+      "text": " instrument on the right",
+      "current_time": 38.0
+    },
+    {
+      "text": " is a pipa, and",
+      "current_time": 39.0
+    },
+    {
+      "text": " the one on the left is",
+      "current_time": 40.0
+    },
+    {
+      "text": " an erhu. The two people have good posture",
+      "current_time": 41.101
+    },
+    {
+      "text": " s while playing",
+      "current_time": 42.101
+    },
+    {
+      "text": " their respective",
+      "current_time": 43.101
+    },
+    {
+      "text": " instruments.",
+      "current_time": 44.101
+    }
+  ],
+  "_source_original_sha256": "58fa2f404bfde8d0b45796ead0dbe87e416265993b9aa71f5b01e836d20126aa"
+}

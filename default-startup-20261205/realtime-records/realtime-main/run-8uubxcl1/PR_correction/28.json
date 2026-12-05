@@ -1,0 +1,33 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yeah, she's playing the violin.",
+      "start": 14.0,
+      "end": 16.0
+    },
+    {
+      "sentence": ". It's so cute.",
+      "start": 16.0,
+      "end": 17.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yeah, she's",
+      "current_time": 14.0
+    },
+    {
+      "text": " playing",
+      "current_time": 15.0
+    },
+    {
+      "text": " the violin. It's",
+      "current_time": 16.0
+    },
+    {
+      "text": " so cute.",
+      "current_time": 17.0
+    }
+  ],
+  "_source_original_sha256": "005b464935f830f55ac8292328649c7976b0b7cef1895d92634b49cccb6ee2ea"
+}

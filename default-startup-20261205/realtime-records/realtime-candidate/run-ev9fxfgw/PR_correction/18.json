@@ -1,0 +1,25 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, he's playing a guitar.",
+      "start": 6.0,
+      "end": 7.0
+    },
+    {
+      "sentence": ".",
+      "start": 7.0,
+      "end": 7.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, he's",
+      "current_time": 6.0
+    },
+    {
+      "text": " playing a guitar.",
+      "current_time": 7.0
+    }
+  ],
+  "_source_original_sha256": "48177ce8ae25e27b78e4d65efcd42fb4cb0c3a8296b03ef4634bf462c0d734f9"
+}

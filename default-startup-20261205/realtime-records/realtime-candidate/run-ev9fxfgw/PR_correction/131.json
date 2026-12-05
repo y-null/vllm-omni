@@ -1,0 +1,25 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, she is playing a Guzheng.",
+      "start": 24.0,
+      "end": 25.0
+    },
+    {
+      "sentence": ".",
+      "start": 25.0,
+      "end": 25.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, she is playing a",
+      "current_time": 24.0
+    },
+    {
+      "text": " Guzheng.",
+      "current_time": 25.0
+    }
+  ],
+  "_source_original_sha256": "f76e2501387669ec7b3643c44ee69cdd8e00d82a380ed608000a24bd31d965aa"
+}

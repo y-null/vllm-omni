@@ -1,0 +1,33 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, no, she's wearing a white padded suit.",
+      "start": 42.0,
+      "end": 45.0
+    },
+    {
+      "sentence": ".",
+      "start": 45.0,
+      "end": 45.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, no, she's",
+      "current_time": 42.0
+    },
+    {
+      "text": " wearing",
+      "current_time": 43.0
+    },
+    {
+      "text": " a white padded",
+      "current_time": 44.0
+    },
+    {
+      "text": " suit.",
+      "current_time": 45.0
+    }
+  ],
+  "_source_original_sha256": "110f6089f5708b880ce11a66eb237ab945db2d97b06981eff3a98433df73b6fa"
+}

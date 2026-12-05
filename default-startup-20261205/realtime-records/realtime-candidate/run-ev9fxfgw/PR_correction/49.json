@@ -1,0 +1,25 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, it's three sixes printed on her clothes.",
+      "start": 21.0,
+      "end": 22.0
+    },
+    {
+      "sentence": ".",
+      "start": 22.0,
+      "end": 22.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, it's three",
+      "current_time": 21.0
+    },
+    {
+      "text": " sixes printed on her clothes.",
+      "current_time": 22.0
+    }
+  ],
+  "_source_original_sha256": "3d78355482e6edc33879c70cd78d1b7ea7dba8968c0a481aaa9f9248381553d3"
+}

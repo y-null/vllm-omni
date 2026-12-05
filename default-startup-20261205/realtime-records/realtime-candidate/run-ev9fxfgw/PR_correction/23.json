@@ -1,0 +1,71 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, the music is very beautiful.",
+      "start": 48.0,
+      "end": 49.0
+    },
+    {
+      "sentence": ". It's like a gentle stream flowing through my heart.",
+      "start": 49.0,
+      "end": 52.0
+    },
+    {
+      "sentence": "The girl plays the violin so well, it really makes people feel moved.",
+      "start": 53.0,
+      "end": 58.0
+    },
+    {
+      "sentence": ".",
+      "start": 58.0,
+      "end": 58.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, the",
+      "current_time": 48.0
+    },
+    {
+      "text": " music is very beautiful.",
+      "current_time": 49.0
+    },
+    {
+      "text": " It's like a",
+      "current_time": 50.0
+    },
+    {
+      "text": " gentle stream flowing",
+      "current_time": 51.0
+    },
+    {
+      "text": " through my heart.",
+      "current_time": 52.0
+    },
+    {
+      "text": " The girl",
+      "current_time": 53.0
+    },
+    {
+      "text": " plays the violin",
+      "current_time": 54.0
+    },
+    {
+      "text": " so",
+      "current_time": 55.0
+    },
+    {
+      "text": " well, it really",
+      "current_time": 56.0
+    },
+    {
+      "text": " makes people",
+      "current_time": 57.0
+    },
+    {
+      "text": " feel moved.",
+      "current_time": 58.0
+    }
+  ],
+  "_source_original_sha256": "6b433055bd5e167bbda41113136a64cf369ddb088b2bf26b78ffa06c1d107763"
+}

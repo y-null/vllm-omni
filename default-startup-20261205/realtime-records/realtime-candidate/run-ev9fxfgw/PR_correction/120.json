@@ -1,0 +1,65 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, the person on the left is playing a violin The middle one is playing an accordion and the one on the right is playing a guitar.",
+      "start": 28.0,
+      "end": 36.0
+    },
+    {
+      "sentence": ". They are not playing the same instrument.",
+      "start": 36.0,
+      "end": 39.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, the person on",
+      "current_time": 28.0
+    },
+    {
+      "text": " the left is playing",
+      "current_time": 29.0
+    },
+    {
+      "text": " a violin",
+      "current_time": 30.0
+    },
+    {
+      "text": " The middle",
+      "current_time": 31.0
+    },
+    {
+      "text": " one is playing an",
+      "current_time": 32.0
+    },
+    {
+      "text": " accordion and",
+      "current_time": 33.0
+    },
+    {
+      "text": " the one on",
+      "current_time": 34.0
+    },
+    {
+      "text": " the right is playing",
+      "current_time": 35.0
+    },
+    {
+      "text": " a guitar. They",
+      "current_time": 36.0
+    },
+    {
+      "text": " are not",
+      "current_time": 37.0
+    },
+    {
+      "text": " playing the same",
+      "current_time": 38.0
+    },
+    {
+      "text": " instrument.",
+      "current_time": 39.0
+    }
+  ],
+  "_source_original_sha256": "5d3a19c7699799d7103cb695d3d9f49150906b8f97a84adec5cb8b717187606b"
+}

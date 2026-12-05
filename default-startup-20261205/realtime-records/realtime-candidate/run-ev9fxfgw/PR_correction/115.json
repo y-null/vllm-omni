@@ -1,0 +1,29 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, only the person on the right is sitting.",
+      "start": 26.0,
+      "end": 26.0
+    },
+    {
+      "sentence": ". The one playing the violin is standing.",
+      "start": 26.0,
+      "end": 28.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, only the person on the right is sitting. The one",
+      "current_time": 26.0
+    },
+    {
+      "text": " playing the violin is",
+      "current_time": 27.0
+    },
+    {
+      "text": " standing.",
+      "current_time": 28.0
+    }
+  ],
+  "_source_original_sha256": "dd049cf2c57b470c43d554e059c361aa19b102808b722d93fe93b00f15c1adcb"
+}

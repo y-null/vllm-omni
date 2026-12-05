@@ -1,0 +1,41 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, the exterior of this cruise ship is white.",
+      "start": 38.958,
+      "end": 58.958
+    },
+    {
+      "sentence": ". Look, it's now sailing in front of some green trees.",
+      "start": 58.958,
+      "end": 71.958
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, the exterior",
+      "current_time": 38.958
+    },
+    {
+      "text": " of this cruise",
+      "current_time": 47.958
+    },
+    {
+      "text": " ship is white.",
+      "current_time": 58.958
+    },
+    {
+      "text": " Look,",
+      "current_time": 59.958
+    },
+    {
+      "text": " it's now sailing in",
+      "current_time": 70.958
+    },
+    {
+      "text": " front of some green trees.",
+      "current_time": 71.958
+    }
+  ],
+  "_source_original_sha256": "42c1e1080ae1b5e7effa64895aaf68fa3c698b44a8e6d6a701fb8e91730b33e2"
+}

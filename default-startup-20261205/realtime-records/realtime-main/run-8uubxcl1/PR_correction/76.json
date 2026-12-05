@@ -1,0 +1,29 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, the person showing the item in the shot is wearing a green short sleeved shirt.",
+      "start": 25.0,
+      "end": 27.0
+    },
+    {
+      "sentence": ".",
+      "start": 27.0,
+      "end": 27.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, the person showing the",
+      "current_time": 25.0
+    },
+    {
+      "text": " item in the shot is wearing a green short",
+      "current_time": 26.0
+    },
+    {
+      "text": " sleeved shirt.",
+      "current_time": 27.0
+    }
+  ],
+  "_source_original_sha256": "7534b66311cb29c926a9b8551e38eda16522d54dfae991fa230e0e920656d0c5"
+}

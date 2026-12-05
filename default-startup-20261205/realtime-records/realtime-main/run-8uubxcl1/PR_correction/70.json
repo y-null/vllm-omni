@@ -1,0 +1,25 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, he's wearing a black apron.",
+      "start": 17.0,
+      "end": 18.0
+    },
+    {
+      "sentence": ".",
+      "start": 18.0,
+      "end": 18.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, he's",
+      "current_time": 17.0
+    },
+    {
+      "text": " wearing a black apron.",
+      "current_time": 18.0
+    }
+  ],
+  "_source_original_sha256": "05a475bcc45c43244751379f028690417981d5ee1436414ed7dc4013da307819"
+}

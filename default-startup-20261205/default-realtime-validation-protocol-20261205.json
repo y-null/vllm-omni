@@ -1,0 +1,36 @@
+{
+  "main": "ec4b3cb5021a84a44b9f28757136262b78b43d4f",
+  "candidate": "db6f229a5ec471de4b43f3e0be2228ef637229b4",
+  "outgoing": "909b0c936af2ed924b0e1c7d453c117c70da861b",
+  "task": "same-card native realtime C8 qualification for shared CUDA defaults",
+  "workload": {
+    "samples": 120,
+    "split": "PR_correction",
+    "mix": "question",
+    "seed": 0,
+    "warmups": 0,
+    "shuffle": false,
+    "input_total_s": 4514.588306
+  },
+  "configuration": {
+    "base": "shipped automatic default",
+    "complete_duplex_session_inherited": true,
+    "max_sessions": 16,
+    "collect_stats": true,
+    "performance_overrides": {}
+  },
+  "order": [
+    "main",
+    "candidate"
+  ],
+  "expected": [
+    "120 completed / 0 failures",
+    "response completion/error/unfinished-ID audit",
+    "busy_rtf and stall_ratio coverage",
+    "first-audio and audio-volume comparison"
+  ],
+  "diagnostics": "Separate warm-service C8/n8 actual PCM/chunk-arrival probe after each timed phase, excluded from primary numbers",
+  "invalid_attempt": "statistics-only child mapping replaced the original session block, causing limit1 instead of16; preserve 4success/116capacity rejection as invalid comparison",
+  "capacity_experiment": "withdrawn during initialization to prioritize native qualification, no capacity success claimed",
+  "_source_original_sha256": "d07a3aa0ec23532463ea93ff0f9d9bc047416ac13189c8e4c095ce1d6de9f7df"
+}

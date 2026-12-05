@@ -1,0 +1,33 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, there are three people in the boat.",
+      "start": 14.0,
+      "end": 16.0
+    },
+    {
+      "sentence": ". They're paddling forward together.",
+      "start": 16.0,
+      "end": 17.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, there are three",
+      "current_time": 14.0
+    },
+    {
+      "text": " people in the",
+      "current_time": 15.0
+    },
+    {
+      "text": " boat. They're paddling",
+      "current_time": 16.0
+    },
+    {
+      "text": " forward together.",
+      "current_time": 17.0
+    }
+  ],
+  "_source_original_sha256": "e34370bc57bfb5833a457e8a7709ccf3804ab3560b7fa27db0c7af67119aec14"
+}

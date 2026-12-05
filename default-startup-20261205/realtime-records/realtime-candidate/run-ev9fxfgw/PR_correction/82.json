@@ -1,0 +1,54 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yeah, it's really pretty.",
+      "start": 35.0,
+      "end": 36.0
+    },
+    {
+      "sentence": ". But she just put on a wig cap and is starting to adjust the wig now.",
+      "start": 36.0,
+      "end": 40.575
+    },
+    {
+      "sentence": "Look, her hair color isn't purple but more like bright pink.",
+      "start": 40.575,
+      "end": 42.575
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yeah, it's",
+      "current_time": 35.0
+    },
+    {
+      "text": " really pretty. But she",
+      "current_time": 36.0
+    },
+    {
+      "text": " just put on a",
+      "current_time": 37.0
+    },
+    {
+      "text": " wig cap and is starting",
+      "current_time": 38.0
+    },
+    {
+      "text": " to adjust the wig",
+      "current_time": 39.0
+    },
+    {
+      "text": " now. Look, her hair color",
+      "current_time": 40.575
+    },
+    {
+      "text": " isn't purple but more",
+      "current_time": 41.575
+    },
+    {
+      "text": " like bright pink.",
+      "current_time": 42.575
+    }
+  ],
+  "_source_original_sha256": "544117d518291e09bf1297b4bf1263d1a66b045954b2d314e7bfdc558092a512"
+}

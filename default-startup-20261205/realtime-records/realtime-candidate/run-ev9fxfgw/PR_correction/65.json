@@ -1,0 +1,33 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, he is not.",
+      "start": 28.0,
+      "end": 28.0
+    },
+    {
+      "sentence": ". He's actually wearing a pair of white pants.",
+      "start": 28.0,
+      "end": 33.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, he is not.",
+      "current_time": 28.0
+    },
+    {
+      "text": " He's actually",
+      "current_time": 29.0
+    },
+    {
+      "text": " wearing a",
+      "current_time": 32.0
+    },
+    {
+      "text": " pair of white pants.",
+      "current_time": 33.0
+    }
+  ],
+  "_source_original_sha256": "5fbc3f767621509652f9062ca74953c6af29392fe4ebc7c3ea9f31ca927af86c"
+}

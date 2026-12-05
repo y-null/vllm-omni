@@ -1,0 +1,211 @@
+{
+  "response_id": "resp-duplex-eaec7351d1d2434e93132e71292b842f-0-1797ea31",
+  "folder": "session-00/response-00",
+  "sample_rate_hz": 24000,
+  "duration_s": 3.84,
+  "pcm_sha256": "281e523f96861488356517f1b261ee78b550cfca2f5f9d1b5ea6cd4e798fef2b",
+  "text": " No, she is wearing an orange dress.",
+  "response_done": {
+    "id": "resp-duplex-eaec7351d1d2434e93132e71292b842f-0-1797ea31",
+    "object": "realtime.response",
+    "status": "completed",
+    "status_details": {
+      "type": "completed",
+      "reason": "stop"
+    },
+    "output": [
+      {
+        "id": "item_resp-duplex-eaec7351d1d2434e93132e71292b842f-0-1797ea31",
+        "object": "realtime.item",
+        "type": "message",
+        "role": "assistant",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_audio",
+            "transcript": " No, she is wearing an orange dress.",
+            "audio_duration_ms": 3840,
+            "audio_text_marks": [
+              {
+                "text_chars": 11,
+                "audio_end_ms": 760
+              },
+              {
+                "text_chars": 11,
+                "audio_end_ms": 1000
+              },
+              {
+                "text_chars": 14,
+                "audio_end_ms": 1000
+              },
+              {
+                "text_chars": 36,
+                "audio_end_ms": 3840
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "type": "response.output_audio.delta",
+      "session_id": "duplex-eaec7351d1d2434e93132e71292b842f",
+      "response_id": "resp-duplex-eaec7351d1d2434e93132e71292b842f-0-1797ea31",
+      "epoch": 0,
+      "text": "",
+      "format": "pcm",
+      "end_of_turn": true,
+      "model_speak": true,
+      "audio_duration_ms": 3840,
+      "audio_text_marks": [
+        {
+          "text_chars": 36,
+          "audio_end_ms": 3840
+        }
+      ],
+      "playback": {
+        "generated_ms": 3840,
+        "sent_ms": 3840,
+        "played_ms": 2760,
+        "committed_ms": 2760
+      },
+      "sample_rate_hz": 24000,
+      "vllm_omni": {
+        "runtime_impl": "scheduler_data_plane",
+        "owned_runtime": false,
+        "model_turn_id": 0,
+        "uses_model_runner_scheduler": true,
+        "runner_kv_backed": true,
+        "stage_metrics": {
+          "0": {
+            "num_tokens_in": 5802,
+            "num_tokens_out": 18,
+            "stage_gen_time_ms": 520.1346687972546,
+            "postprocess_time_ms": 0.0,
+            "audio_duration_s": 0.0,
+            "image_pixels": 0,
+            "output_unit_count": 18,
+            "serving_time_to_first_output_ms": 91.07398986816406,
+            "vllm_ttft_ms": 77.26573944091797,
+            "inter_output_latencies_ms": [
+              12.978076934814453,
+              13.608217239379883,
+              13.615131378173828,
+              13.720512390136719,
+              11.6729736328125,
+              13.542890548706055,
+              17.206668853759766,
+              12.892723083496094,
+              12.969732284545898,
+              13.891220092773438,
+              13.72528076171875,
+              11.68513298034668,
+              13.264179229736328,
+              11.649370193481445
+            ],
+            "inter_output_latency_ms": 13.315864971705846,
+            "vllm_itls_ms": [
+              14.03157040476799,
+              13.778813183307648,
+              13.716943562030792,
+              13.799164444208145,
+              11.896153911948204,
+              15.201346948742867,
+              17.34176091849804,
+              13.35202157497406,
+              14.201460406184196,
+              14.13409598171711,
+              13.769857585430145,
+              11.954443529248238,
+              14.218147844076157,
+              12.079423293471336
+            ],
+            "vllm_itl_ms": 13.819657399186067,
+            "vllm_tpot_ms": 13.819657399186067,
+            "stage_id": 0,
+            "final_output_type": null,
+            "finish_reason": "stop",
+            "rx_transfer_bytes": 0,
+            "rx_decode_time_ms": 0.0,
+            "rx_in_flight_time_ms": 0.0,
+            "audio_frames": 0,
+            "audio_sample_rate": 0,
+            "denoise_step_latency_ms": 0.0,
+            "output_unit_type": "text",
+            "image_time_to_first_output_ms": 0.0,
+            "time_per_output_unit_ms": 12.527942657470703,
+            "orchestrator_dispatch_wait_ms": 0.10854378342628479,
+            "orchestrator_dispatch_wait_max_ms": 0.047326087951660156,
+            "orchestrator_dispatch_batches": 3
+          },
+          "1": {
+            "num_tokens_in": 0,
+            "num_tokens_out": 97,
+            "stage_gen_time_ms": 1418.3697383850813,
+            "postprocess_time_ms": 0.0,
+            "audio_duration_s": 0.0,
+            "image_pixels": 0,
+            "output_unit_count": 97,
+            "serving_time_to_first_output_ms": 475.88300704956055,
+            "vllm_ttft_ms": 326.51710510253906,
+            "inter_output_latencies_ms": [],
+            "inter_output_latency_ms": 0.0,
+            "vllm_itls_ms": [],
+            "vllm_itl_ms": 0.0,
+            "stage_id": 1,
+            "final_output_type": null,
+            "finish_reason": "stop",
+            "rx_transfer_bytes": 0,
+            "rx_decode_time_ms": 0.0,
+            "rx_in_flight_time_ms": 0.0,
+            "audio_frames": 0,
+            "audio_sample_rate": 0,
+            "denoise_step_latency_ms": 0.0,
+            "output_unit_type": "stream",
+            "image_time_to_first_output_ms": 0.0,
+            "time_per_output_unit_ms": 0.008428096771240234,
+            "orchestrator_dispatch_wait_ms": 0.513661652803421,
+            "orchestrator_dispatch_wait_max_ms": 0.513661652803421,
+            "orchestrator_dispatch_batches": 1
+          }
+        }
+      }
+    }
+  },
+  "continuity": {
+    "max_underrun_s": 0.329401438832283,
+    "underrun_event_count": 3,
+    "is_continuous": false
+  },
+  "chunks": [
+    {
+      "file": "chunk-000.wav",
+      "received_at_s": 15.556450756266713,
+      "pcm_bytes": 36480,
+      "pcm_sha256": "0bc655759cb3cf5947533fbbc7d9df5763087494d3e4c4f6f374470dedc10131",
+      "duration_s": 0.76
+    },
+    {
+      "file": "chunk-001.wav",
+      "received_at_s": 16.645852195098996,
+      "pcm_bytes": 48000,
+      "pcm_sha256": "8f56505846dfdcb7631f0391c72c7d938c910d26fd248fc3c6d6f1e92d6560f6",
+      "duration_s": 1.0
+    },
+    {
+      "file": "chunk-002.wav",
+      "received_at_s": 17.56126962788403,
+      "pcm_bytes": 48000,
+      "pcm_sha256": "180bf36f26d76827bf756e005e4a8aa472e0e55ba631c36b596c68d0e0d203e2",
+      "duration_s": 1.0
+    },
+    {
+      "file": "chunk-003.wav",
+      "received_at_s": 18.470879362896085,
+      "pcm_bytes": 51840,
+      "pcm_sha256": "257b46ca676d4c1e9753817df9ae1bbd16363de2325121a2e7ce5786a9ed9e16",
+      "duration_s": 1.08
+    }
+  ],
+  "_source_original_sha256": "22a3312bcd107253fb0b1e1c8255f05716e76b6fb82b739704c8b8056983dff9"
+}

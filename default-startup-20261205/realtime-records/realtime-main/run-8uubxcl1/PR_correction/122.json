@@ -1,0 +1,25 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, he is not wearing glasses.",
+      "start": 27.0,
+      "end": 28.0
+    },
+    {
+      "sentence": ".",
+      "start": 28.0,
+      "end": 28.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, he is not wearing",
+      "current_time": 27.0
+    },
+    {
+      "text": " glasses.",
+      "current_time": 28.0
+    }
+  ],
+  "_source_original_sha256": "a9c6dd0f3062d82165bdf084c3b408ec4817abdc9e7cd8c5c44babea658e6f01"
+}

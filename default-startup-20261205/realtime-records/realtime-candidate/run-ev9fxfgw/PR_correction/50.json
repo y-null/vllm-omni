@@ -1,0 +1,37 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, she's not.",
+      "start": 27.0,
+      "end": 27.0
+    },
+    {
+      "sentence": ". The lady in the suit is standing outside the door.",
+      "start": 27.0,
+      "end": 31.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, she's not. The",
+      "current_time": 27.0
+    },
+    {
+      "text": " lady in the",
+      "current_time": 28.0
+    },
+    {
+      "text": " suit is",
+      "current_time": 29.0
+    },
+    {
+      "text": " standing outside",
+      "current_time": 30.0
+    },
+    {
+      "text": " the door.",
+      "current_time": 31.0
+    }
+  ],
+  "_source_original_sha256": "db8f46bcfdc49864a50f56e7adbef8442f1459718740a56368ff5371479557bf"
+}

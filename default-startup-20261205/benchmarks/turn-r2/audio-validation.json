@@ -1,0 +1,84 @@
+{
+  "checked": 1088,
+  "nonempty_nonconstant": true,
+  "selection": "first4, highestWER, lowestSIM, longestduration; deduplicated",
+  "selected": [
+    {
+      "index": 0,
+      "id": "common_voice_en_10119832-common_voice_en_10119840",
+      "file": "audio/turn-r2/00000_common_voice_en_10119832-common_voice_en_10119840_en.wav",
+      "wer": 0.0,
+      "sim": 0.8503459692001343,
+      "reference": "Get the trust fund to the bank early.",
+      "asr": "Get the trust fund to the bank early.",
+      "wav_sha256": "dc2cdc69a45106fea608feee182bc36144f8c3458afaae106e196efaeb9a889d",
+      "duration_s": 2.72
+    },
+    {
+      "index": 1,
+      "id": "common_voice_en_10119832-common_voice_en_10119847",
+      "file": "audio/turn-r2/00001_common_voice_en_10119832-common_voice_en_10119847_en.wav",
+      "wer": 0.0,
+      "sim": 0.8762979507446289,
+      "reference": "The stained glass offered a hypnotic atmosphere.",
+      "asr": "The stained glass offered a hypnotic atmosphere.",
+      "wav_sha256": "e00e1b67e138d9521d6a79b77536a5bf4cc00ff333695d8791e1187205565b4e",
+      "duration_s": 3.88
+    },
+    {
+      "index": 2,
+      "id": "common_voice_en_103675-common_voice_en_103676",
+      "file": "audio/turn-r2/00002_common_voice_en_103675-common_voice_en_103676_en.wav",
+      "wer": 0.0,
+      "sim": 0.8721229434013367,
+      "reference": "One by one, the campfires were extinguished, and the oasis fell as quiet as the desert.",
+      "asr": "one by one the camp-fires were extinguished and the oasis fell as quiet as the desert",
+      "wav_sha256": "9b4a2276e1969a87dc22c9c06f06fd2eda3c2682c27fe8cfcf7867ea5cd9f1df",
+      "duration_s": 6.4
+    },
+    {
+      "index": 3,
+      "id": "common_voice_en_103675-common_voice_en_103677",
+      "file": "audio/turn-r2/00003_common_voice_en_103675-common_voice_en_103677_en.wav",
+      "wer": 0.0,
+      "sim": 0.8281190395355225,
+      "reference": "The boy knew the desert sensed his fear.",
+      "asr": "The boy knew the desert sensed his fear.",
+      "wav_sha256": "042b9584b70802bf509cdccda40d84d95d2520d32d773f4aa5477f4a6aee3d9b",
+      "duration_s": 2.92
+    },
+    {
+      "index": 139,
+      "id": "common_voice_en_18229682-common_voice_en_18229679",
+      "file": "audio/turn-r2/00139_common_voice_en_18229682-common_voice_en_18229679_en.wav",
+      "wer": 0.5,
+      "sim": 0.8108665943145752,
+      "reference": "Rated M for mature.",
+      "asr": "He Shi M, for Mature.",
+      "wav_sha256": "6a9b775975f8fa59b76a6b2934284e66473591fa7d03e3509f776d00083fe956",
+      "duration_s": 3.2
+    },
+    {
+      "index": 150,
+      "id": "common_voice_en_18466098-common_voice_en_18466097",
+      "file": "audio/turn-r2/00150_common_voice_en_18466098-common_voice_en_18466097_en.wav",
+      "wer": 0.0,
+      "sim": 0.556647002696991,
+      "reference": "Not a thing.",
+      "asr": "Not a thing.",
+      "wav_sha256": "2a906f64dd9ce5d440a400179bb40d92c5cab954a9090c2d2940c3b3d386cd95",
+      "duration_s": 2.12
+    },
+    {
+      "index": 321,
+      "id": "common_voice_en_19726989-common_voice_en_19726988",
+      "file": "audio/turn-r2/00321_common_voice_en_19726989-common_voice_en_19726988_en.wav",
+      "wer": 0.0,
+      "sim": 0.8611007928848267,
+      "reference": "He is a cranky, hostile, suspicious old man who appears to be a fugitive.",
+      "asr": "He is a cranky, hostile, suspicious old man who appears to be a fugitive.",
+      "wav_sha256": "fb4bd0b3c6775e96419f9b866809ecf74e526cb6334981905b78cc190ed7b8d3",
+      "duration_s": 9.0
+    }
+  ]
+}

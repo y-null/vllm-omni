@@ -1,0 +1,45 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, she is wearing a black short sleeve shirt and her playing posture looks really natural.",
+      "start": 31.0,
+      "end": 37.0
+    },
+    {
+      "sentence": ".",
+      "start": 37.0,
+      "end": 37.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, she",
+      "current_time": 31.0
+    },
+    {
+      "text": " is wearing a",
+      "current_time": 32.0
+    },
+    {
+      "text": " black short",
+      "current_time": 33.0
+    },
+    {
+      "text": " sleeve shirt",
+      "current_time": 34.0
+    },
+    {
+      "text": " and her",
+      "current_time": 35.0
+    },
+    {
+      "text": " playing posture looks",
+      "current_time": 36.0
+    },
+    {
+      "text": " really natural.",
+      "current_time": 37.0
+    }
+  ],
+  "_source_original_sha256": "961238b0b1eba5762c8c7bd71ffee09c21f12b6c255b00a1a4a26a8aadc1d009"
+}

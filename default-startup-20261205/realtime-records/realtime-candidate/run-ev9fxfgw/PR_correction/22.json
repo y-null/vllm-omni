@@ -1,0 +1,41 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, no cars appear behind him.",
+      "start": 49.0,
+      "end": 50.0
+    },
+    {
+      "sentence": ". There are several bicycles hanging on the wall behind him.",
+      "start": 50.0,
+      "end": 54.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, no cars appear",
+      "current_time": 49.0
+    },
+    {
+      "text": " behind him. There",
+      "current_time": 50.0
+    },
+    {
+      "text": " are several",
+      "current_time": 51.0
+    },
+    {
+      "text": " bicycles hanging on",
+      "current_time": 52.0
+    },
+    {
+      "text": " the wall behind",
+      "current_time": 53.0
+    },
+    {
+      "text": " him.",
+      "current_time": 54.0
+    }
+  ],
+  "_source_original_sha256": "5500cebd3b68317afe65870b34edf35dc39a86f76f5ec0537c7394bce1c0aae5"
+}

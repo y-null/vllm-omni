@@ -1,0 +1,29 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, it's not gray.",
+      "start": 16.0,
+      "end": 17.0
+    },
+    {
+      "sentence": ". It's yellow.",
+      "start": 17.0,
+      "end": 18.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, it's not",
+      "current_time": 16.0
+    },
+    {
+      "text": " gray. It's",
+      "current_time": 17.0
+    },
+    {
+      "text": " yellow.",
+      "current_time": 18.0
+    }
+  ],
+  "_source_original_sha256": "43578daa3d199838a2136bfb87bea1d94d24e82820e99ea78aa7f43bf4244e3a"
+}

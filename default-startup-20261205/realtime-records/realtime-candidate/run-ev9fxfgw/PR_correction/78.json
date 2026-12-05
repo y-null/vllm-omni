@@ -1,0 +1,53 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yeah, they all wear sunglasses.",
+      "start": 4.0,
+      "end": 6.0
+    },
+    {
+      "sentence": ". It's probably to protect their eyes from the sun and also adds a cool vibe to their performance",
+      "start": 6.0,
+      "end": 12.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yeah, they",
+      "current_time": 4.0
+    },
+    {
+      "text": " all wear",
+      "current_time": 5.0
+    },
+    {
+      "text": " sunglasses.",
+      "current_time": 6.0
+    },
+    {
+      "text": " It's",
+      "current_time": 7.0
+    },
+    {
+      "text": " probably to",
+      "current_time": 8.0
+    },
+    {
+      "text": " protect their eyes from",
+      "current_time": 9.0
+    },
+    {
+      "text": " the sun and also adds",
+      "current_time": 10.0
+    },
+    {
+      "text": " a cool vibe to",
+      "current_time": 11.0
+    },
+    {
+      "text": " their performance",
+      "current_time": 12.0
+    }
+  ],
+  "_source_original_sha256": "de7f5a90812e024affb00c6c28cab9ec4fcd7023c7211ea93991d36464c04cb2"
+}

@@ -1,0 +1,21 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, she's sitting down while playing the cello.",
+      "start": 75.029,
+      "end": 75.029
+    },
+    {
+      "sentence": ".",
+      "start": 75.029,
+      "end": 75.029
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, she's sitting down while playing the cello.",
+      "current_time": 75.029
+    }
+  ],
+  "_source_original_sha256": "6ee417e64eac131952037a628fe4708df820eba2bf7ea72a72625dcfb94650af"
+}

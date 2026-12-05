@@ -1,0 +1,88 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, the music is very beautiful.",
+      "start": 48.0,
+      "end": 49.0
+    },
+    {
+      "sentence": ". It's like a stream of silk flowing in the wind.",
+      "start": 49.0,
+      "end": 52.0
+    },
+    {
+      "sentence": "And there are many people who play the violin well, and they often perform at various venues.",
+      "start": 52.0,
+      "end": 57.0
+    },
+    {
+      "sentence": "If you want to learn more about them, I can also tell you.",
+      "start": 58.0,
+      "end": 61.029
+    },
+    {
+      "sentence": ".",
+      "start": 61.029,
+      "end": 61.029
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, the",
+      "current_time": 48.0
+    },
+    {
+      "text": " music is very beautiful.",
+      "current_time": 49.0
+    },
+    {
+      "text": " It's like a",
+      "current_time": 50.0
+    },
+    {
+      "text": " stream of silk flowing",
+      "current_time": 51.0
+    },
+    {
+      "text": " in the wind. And there",
+      "current_time": 52.0
+    },
+    {
+      "text": " are many",
+      "current_time": 53.0
+    },
+    {
+      "text": " people who play the",
+      "current_time": 54.0
+    },
+    {
+      "text": " violin well, and they",
+      "current_time": 55.0
+    },
+    {
+      "text": " often perform",
+      "current_time": 56.0
+    },
+    {
+      "text": " at various venues.",
+      "current_time": 57.0
+    },
+    {
+      "text": " If",
+      "current_time": 58.0
+    },
+    {
+      "text": " you want to learn more about",
+      "current_time": 59.0
+    },
+    {
+      "text": " them, I can",
+      "current_time": 60.0
+    },
+    {
+      "text": " also tell you.",
+      "current_time": 61.029
+    }
+  ],
+  "_source_original_sha256": "bc733fc54053c129b7f220895e61e971a9044bd16607e67a1e0c9f18a2cf3092"
+}

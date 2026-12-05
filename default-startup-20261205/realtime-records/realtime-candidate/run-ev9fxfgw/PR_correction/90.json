@@ -1,0 +1,37 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, he's playing a 12 string guitar.",
+      "start": 3.0,
+      "end": 5.0
+    },
+    {
+      "sentence": ". Look, there are two sets of strings on it.",
+      "start": 5.0,
+      "end": 8.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, he's",
+      "current_time": 3.0
+    },
+    {
+      "text": " playing a 12 string",
+      "current_time": 4.0
+    },
+    {
+      "text": " guitar. Look,",
+      "current_time": 5.0
+    },
+    {
+      "text": " there are",
+      "current_time": 7.0
+    },
+    {
+      "text": " two sets of strings on it.",
+      "current_time": 8.0
+    }
+  ],
+  "_source_original_sha256": "49152cef18da059d05654bed292a90066eb724567b2270fda055e95f3dc0183f"
+}

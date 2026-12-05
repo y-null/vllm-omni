@@ -1,0 +1,37 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, there is no rabbit next to the man.",
+      "start": 38.0,
+      "end": 41.0
+    },
+    {
+      "sentence": ". There is a dog sitting behind him.",
+      "start": 41.0,
+      "end": 42.467
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No,",
+      "current_time": 38.0
+    },
+    {
+      "text": " there",
+      "current_time": 39.0
+    },
+    {
+      "text": " is no rabbit next",
+      "current_time": 40.0
+    },
+    {
+      "text": " to the man. There",
+      "current_time": 41.0
+    },
+    {
+      "text": " is a dog sitting behind him.",
+      "current_time": 42.467
+    }
+  ],
+  "_source_original_sha256": "1de36c1e641b12146fff48f15a2ec43a04447f040776a96771dd89aedf1e1f52"
+}

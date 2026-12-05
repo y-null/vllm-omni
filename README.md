@@ -1,11 +1,13 @@
-# MiniCPM-o 4.5 turn + ngram validation artifacts
+# MiniCPM-o 4.5 validation artifacts
+
+The records below describe the historical explicit turn-overlay validation. See [shared default-startup and realtime-duplex qualification](default-startup-20261205/README.md) for the newer native CLI runs, merged-target validation, memory limits and mixed realtime results.
 
 These are evaluation records and **model-generated audio**, separate from the optimization code diff.
 
 - Measured main baseline: `80a7d9286cf34b0973fe1fd525a0d1c0c63db23b`.
 - Measured optimization source: `20289603d7f30ca533bf0a4c97ba3854ab22abbf`.
-- Outgoing code head: `40d22ead224a950bd844cbc38c570f315c3d799e`; its only later change is matching recipe startup/logging flags already used in the measurements.
-- Current review target: `ec4b3cb5021a84a44b9f28757136262b78b43d4f`. Its conflict-free merge was inspected statically, with a [bounded runtime gap](target-review.json).
+- Historical published code head: `40d22ead224a950bd844cbc38c570f315c3d799e`; its only later change is matching recipe startup/logging flags already used in the measurements.
+- Historical review target: `ec4b3cb5021a84a44b9f28757136262b78b43d4f`. Its conflict-free merge was inspected statically, with a [bounded runtime gap](target-review.json).
 - One NVIDIA L20X, 143771 MiB memory, driver570.133.20; four same-card Code2Wav processes through MPS, TP1. Python3.12.13, Torch2.14.0/CUDA13.0 build, vLLM0.34.0, Transformers5.22.2, FlashInfer0.7.3.
 - [MiniCPM-o-4_5](https://huggingface.co/openbmb/MiniCPM-o-4_5) snapshot `503e754207c94da6bb26850b4469f367c9ea3582`.
 - English [Seed-TTS-Eval](https://huggingface.co/datasets/zhaochenyang20/seed-tts-eval), 1088 unique utterances /666 reference WAVs; metadata SHA256 `7cd29f701743e6c7033edbca764ddc0b979de8c4f4907eff5e5454682114661f`.

@@ -1,0 +1,45 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, the instrument on the right is a pipa, and the one on the left is a Ruan.",
+      "start": 37.0,
+      "end": 41.101
+    },
+    {
+      "sentence": ". The two people's playing skills are indeed very good.",
+      "start": 41.101,
+      "end": 43.101
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, the",
+      "current_time": 37.0
+    },
+    {
+      "text": " instrument on the right",
+      "current_time": 38.0
+    },
+    {
+      "text": " is a pipa, and",
+      "current_time": 39.0
+    },
+    {
+      "text": " the one on the left is a",
+      "current_time": 40.0
+    },
+    {
+      "text": " Ruan. The two people's playing skills",
+      "current_time": 41.101
+    },
+    {
+      "text": " are indeed very",
+      "current_time": 42.101
+    },
+    {
+      "text": " good.",
+      "current_time": 43.101
+    }
+  ],
+  "_source_original_sha256": "18b1667d94fb24bf7657ca41e3529c6756fe0177a0e4433d1a76dc871b5e3fc6"
+}

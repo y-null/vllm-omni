@@ -1,0 +1,37 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, he's wearing a red shirt.",
+      "start": 37.0,
+      "end": 39.0
+    },
+    {
+      "sentence": ". His trumpet playing really sounds nice.",
+      "start": 39.0,
+      "end": 41.054
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, he's wearing",
+      "current_time": 37.0
+    },
+    {
+      "text": " a red",
+      "current_time": 38.0
+    },
+    {
+      "text": " shirt. His",
+      "current_time": 39.0
+    },
+    {
+      "text": " trumpet playing",
+      "current_time": 40.0
+    },
+    {
+      "text": " really sounds nice.",
+      "current_time": 41.054
+    }
+  ],
+  "_source_original_sha256": "45027f9a5c1330960d3993cc163c08cc3e7469c0912076a41b69dec8fd99bf9e"
+}
