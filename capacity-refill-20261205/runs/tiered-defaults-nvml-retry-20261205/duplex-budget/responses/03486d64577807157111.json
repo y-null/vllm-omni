@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, the exterior of this cruise ship is white.",
+      "start": 66.958,
+      "end": 78.958
+    },
+    {
+      "sentence": ".",
+      "start": 78.958,
+      "end": 78.958
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, the exterior",
+      "current_time": 66.958
+    },
+    {
+      "text": " of this cruise",
+      "current_time": 77.958
+    },
+    {
+      "text": " ship is white.",
+      "current_time": 78.958
+    }
+  ]
+}

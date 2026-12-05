@@ -1,0 +1,179 @@
+QUALITY_START 2026-12-05T22:45:21.077474 ["vllm", "bench", "serve", "--omni", "--model", "${MODEL}", "--tokenizer", "${MODEL}", "--trust-remote-code", "--host", "127.0.0.1", "--port", "18966", "--request-rate", "inf", "--disable-shuffle", "--seed", "0", "--save-result", "--save-detailed", "--result-dir", "${RUN_ROOT}/runs/tiered-h200-recovery-20261205/h200-recovered", "--ready-check-timeout-sec", "0", "--backend", "openai-chat-omni", "--endpoint", "/v1/chat/completions", "--dataset-name", "seed-tts", "--dataset-path", "${SEED_TTS_DATA}", "--seed-tts-locale", "en", "--no-oversample", "--extra-body", "{\"modalities\": [\"text\", \"audio\"], \"chat_template_kwargs\": {\"enable_thinking\": false, \"use_tts_template\": true}}", "--percentile-metrics", "ttft,tpot,e2el,audio_ttfp,audio_rtf,audio_duration", "--max-concurrency", "16", "--num-prompts", "32", "--num-warmups", "0", "--seed-tts-wer-eval", "--seed-tts-wer-save-items", "--result-filename", "quality-n32.json"]
+${FINAL_REPO}/vllm_omni/version.py:55: RuntimeWarning: vLLM and vLLM-Omni appear to have mismatched major/minor versions:
+ --> vLLM-Omni version 0.1.dev2892+g3204a0b2a
+ --> vLLM version 0.34.0
+This will likely cause compatibility issues.
+  warn_if_misaligned_vllm_version()
+W1205 22:45:21.443000 3187370 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1205 22:45:21.443000 3187370 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1205 22:45:21.444000 3187370 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+Namespace(subparser='bench', bench_type='serve', dispatch_function=<function OmniBenchmarkServingSubcommand.cmd at 0x7f5629e92660>, omni=True, trust_remote_code=True, seed=0, num_prompts=32, dataset_name='seed-tts', no_stream=False, dataset_path='${SEED_TTS_DATA}', no_oversample=True, skip_chat_template=False, enable_multimodal_chat=False, disable_shuffle=True, custom_output_len=256, custom_ensure_client_side_data=False, spec_bench_output_len=256, spec_bench_category=None, sharegpt_output_len=None, timed_trace_chunk_hash_size=16, timed_trace_sec_multiplier=1, timed_trace_label_timestamp='timestamp', timed_trace_label_input_length='input_length', timed_trace_label_output_length='output_length', timed_trace_label_hash_ids='hash_ids', blazedit_min_distance=0.0, blazedit_max_distance=1.0, asr_max_audio_len_sec=inf, asr_min_audio_len_sec=0.0, random_input_len=1024, random_output_len=128, random_range_ratio='0.0', random_prefix_len=0, random_batch_size=1, no_reranker=False, random_mm_base_items_per_request=1, random_mm_num_mm_items_range_ratio=0.0, random_mm_limit_mm_per_prompt={'image': 255, 'video': 1}, random_mm_bucket_config={(256, 256, 1): 0.5, (720, 1280, 1): 0.5, (720, 1280, 16): 0.0}, hf_subset=None, hf_split=None, hf_name=None, hf_output_len=None, bfcl_categories=None, prefix_repetition_prefix_len=256, prefix_repetition_suffix_len=256, prefix_repetition_num_prefixes=10, prefix_repetition_output_len=128, speed_bench_dataset_subset='qualitative', speed_bench_output_len=4096, speed_bench_category=None, label=None, backend='openai-chat-omni', base_url=None, host='127.0.0.1', port=18966, endpoint='/v1/chat/completions', header=None, max_concurrency=16, model='${MODEL}', input_len=None, output_len=None, tokenizer='${MODEL}', tokenizer_mode='auto', use_beam_search=False, logprobs=None, request_rate=inf, burstiness=1.0, probe_request_rate=0.0, disable_tqdm=False, num_warmups=0, profile=False, save_result=True, save_detailed=True, append_result=False, metadata=None, result_dir='${RUN_ROOT}/runs/tiered-h200-recovery-20261205/h200-recovered', result_filename='quality-n32.json', ignore_eos=False, self_timed=None, percentile_metrics='ttft,tpot,e2el,audio_ttfp,audio_rtf,audio_duration', metric_percentiles='99', goodput=None, request_id_prefix='bench-21cd91ff-', top_p=None, top_k=None, min_p=None, temperature=None, frequency_penalty=None, presence_penalty=None, repetition_penalty=None, served_model_name=None, lora_modules=None, lora_assignment='random', ramp_up_strategy=None, ramp_up_start_rps=None, ramp_up_end_rps=None, ready_check_timeout_sec=0, chat_template_kwargs=None, extra_body={'modalities': ['text', 'audio'], 'chat_template_kwargs': {'enable_thinking': False, 'use_tts_template': True}, 'return_stage_metrics': True}, skip_tokenizer_init=False, insecure=False, plot_timeline=False, timeline_itl_thresholds='25,50', plot_dataset_stats=False, daily_omni_qa_json=None, daily_omni_video_dir=None, daily_omni_inline_local_video=False, daily_omni_input_mode='all', daily_omni_pack_mode='qwen', daily_omni_save_eval_items=False, videomme_parquet=None, videomme_video_dir=None, videomme_subtitle_dir=None, videomme_pack_mode='minicpm-frames', videomme_max_frames=None, videomme_duration='all', videomme_use_subtitle=False, videomme_inline_local_video=False, videomme_save_eval_items=False, omniinteract_subsets=['1q1a', '1q1a_math', '1qna'], omniinteract_scenario_tags=None, omniinteract_scenario_focus=False, omniinteract_video_list=None, omniinteract_timeout_s=900.0, omniinteract_media_timeout_s=600.0, omniinteract_max_video_duration_s=3600.0, omniinteract_ref_audio=None, omniinteract_turn_detection='none', omniinteract_instructions=None, omniinteract_require_response=False, omniinteract_output_dir=PosixPath('omniinteract-output'), omniinteract_evaluate=False, omniinteract_judge_base_url='http://127.0.0.1:8000', omniinteract_judge_model=None, omniinteract_judge_api_key='EMPTY', omniinteract_judge_timeout_s=60.0, omniinteract_judge_max_tokens=512, omniinteract_eval_workers=8, omniinteract_eval_output_dir=None, omniinteract_eval_skip_existing=False, duplex_eval_split='all', duplex_eval_family='all', duplex_eval_ids=None, duplex_eval_media_root=None, duplex_eval_ref_audio=None, duplex_eval_turn_detection='none', duplex_eval_instructions=None, duplex_eval_fps=1.0, duplex_eval_mix='question', duplex_eval_response_root=PosixPath('omni-duplex-eval-output'), duplex_eval_evaluate=False, duplex_eval_judge_base_url='http://127.0.0.1:8001/v1', duplex_eval_judge_model=None, duplex_eval_judge_api_key='EMPTY', duplex_eval_judge_timeout_s=600.0, duplex_eval_judge_video_mode='video_url', duplex_eval_judge_fps=2, duplex_eval_judge_frame_max_side=1920, duplex_eval_window_size=10.0, duplex_eval_eval_workers=1, duplex_metric_aggregation='session', duplex_sample_pool_size=None, seed_tts_reference_as_input=False, seed_tts_locale='en', seed_tts_turns_per_session=1, seed_tts_root=None, seed_tts_file_ref_audio=False, seed_tts_inline_ref_audio=False, seed_tts_system_prompt=None, seed_tts_wer_eval=True, seed_tts_wer_save_items=True, omni_isolate_prefix_cache=False, print_stage=False, omni_request_timeout_s=None, omni_fail_fast_on_timeout=False, bot_task='think', realtime_video_image=None, realtime_video_prompt=None, realtime_video_negative_prompt=None, realtime_video_num_chunks=16, realtime_video_camera_pattern='forward', realtime_video_width=None, realtime_video_height=None, realtime_video_fps=None, realtime_video_seed=None, realtime_video_flow_shift=None, realtime_video_warmup_num_chunks=None, realtime_video_warmup_chunks=6, realtime_video_chunk_slo_ms=None, realtime_video_target_fps=None, realtime_video_playback_buffer_chunks=1, realtime_video_first_chunk_timeout=900.0, realtime_video_chunk_timeout=300.0, realtime_video_ping_interval=20.0, realtime_video_save_video=None, realtime_video_print_chunks=False, realtime_video_evaluate=None, realtime_video_candidate=None, realtime_video_eval_output_dir=PosixPath('realtime-video-evaluation'), realtime_video_evaluator_root=None, realtime_video_evaluator_python=None, realtime_video_evaluator_requirements=None, mixed_omni_config=None, log_config_file=None, logging_config=LoggingConfig(log_level='INFO', formatter='text', configure_logging=True, pylogging_config_file=None))
+[0;36m(MainProcess pid=3187370)[0;0m [32mINFO[0m [90m12-05 22:46:06[0m [90m[seed_tts_dataset.py:277][0m Loaded Seed-TTS: root=${SEED_TTS_DATA} locale=en rows=1088 inline_ref_audio=True
+[0;36m(MainProcess pid=3187370)[0;0m [32mINFO[0m [90m12-05 22:46:07[0m [90m[seed_tts_dataset.py:356][0m Seed-TTS: built 32 sessions (asked 32, turns_per_session=1)
+[0;36m(MainProcess pid=3187370)[0;0m [32mINFO[0m [90m12-05 22:46:07[0m [90m[datasets.py:310][0m Skipping oversampling. Total samples: 32.
+WARNING: vllm bench serve no longer sets temperature==0 (greedy) in requests by default. The default will be determined on the server side and can be model/API specific. For the old behavior, include --temperature=0.
+Per-request timeout: 900s
+Starting initial single prompt test run...
+Skipping endpoint ready check.
+Starting main benchmark run...
+Traffic request rate: inf
+Burstiness factor: 1.0 (Poisson process)
+Maximum request concurrency: 16
+  0%|          | 0/32 [00:00<?, ?it/s]  3%|▎         | 1/32 [00:00<00:17,  1.75it/s] 34%|███▍      | 11/32 [00:00<00:01, 20.51it/s] 50%|█████     | 16/32 [00:01<00:00, 16.71it/s] 62%|██████▎   | 20/32 [00:01<00:00, 19.09it/s] 84%|████████▍ | 27/32 [00:01<00:00, 27.79it/s]100%|██████████| 32/32 [00:01<00:00, 29.59it/s]100%|██████████| 32/32 [00:01<00:00, 21.77it/s]
+tip: install termplotlib and gnuplot to plot the metrics
+============ Serving Benchmark Result ============
+Successful requests:                     32        
+Failed requests:                         0         
+Maximum request concurrency:             16        
+Benchmark duration (s):                  1.47      
+Request throughput (req/s):              21.77     
+Peak concurrent requests:                31.00     
+----------------End-to-end Latency----------------
+Mean E2EL (ms):                          631.15    
+Median E2EL (ms):                        635.12    
+P99 E2EL (ms):                           995.56    
+================== Text Result ===================
+Total input tokens:                      4411      
+Total generated tokens:                  443       
+Output token throughput (tok/s):         301.33    
+Peak output token throughput (tok/s):    31.00     
+Peak concurrent requests:                31.00     
+Total Token throughput (tok/s):          3301.75   
+---------------Time to First Token----------------
+Mean TTFT (ms):                          157.12    
+Median TTFT (ms):                        179.26    
+P99 TTFT (ms):                           238.63    
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          1.68      
+Median TPOT (ms):                        1.44      
+P99 TPOT (ms):                           4.61      
+================== Audio Result ==================
+Total audio duration generated(s):       132.76    
+Total audio frames generated:            3186240   
+Audio throughput(audio duration/s):      90.30     
+Streaming continuity OK rate:            100.00%   
+---------------Time to First Packet---------------
+Mean AUDIO_TTFP (ms):                    428.67    
+Median AUDIO_TTFP (ms):                  449.30    
+P99 AUDIO_TTFP (ms):                     485.54    
+-----------------Real Time Factor-----------------
+Mean AUDIO_RTF:                          0.16      
+Median AUDIO_RTF:                        0.16      
+P99 AUDIO_RTF:                           0.21      
+------------------Audio Duration------------------
+Mean AUDIO_DURATION (s):                 4.15      
+Median AUDIO_DURATION (s):               3.80      
+P99 AUDIO_DURATION (s):                  7.62      
+==================================================
+[0;36m(MainProcess pid=3187370)[0;0m [33mWARNING[0m [90m12-05 22:46:09[0m [90m[seed_tts_eval.py:512][0m Loading UTMOS TorchScript from Hugging Face 'balacoon/utmos' file 'utmos.jit' onto cuda:0 (rewriting traced cuda:0 device constants)...
+${USER_DATA}/.venv/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+[0;36m(MainProcess pid=3187370)[0;0m [33mWARNING[0m [90m12-05 22:46:10[0m [90m[seed_tts_eval.py:603][0m Loading Seed-TTS eval Whisper HF model 'openai/whisper-large-v3' on cuda:0 (one-time, seed-tts-eval protocol)...
+Loading weights:   0%|          | 0/1259 [00:00<?, ?it/s]Loading weights:  23%|██▎       | 293/1259 [00:00<00:00, 2916.86it/s]Loading weights:  47%|████▋     | 587/1259 [00:00<00:00, 2926.27it/s]Loading weights:  70%|██████▉   | 880/1259 [00:00<00:00, 2800.13it/s]Loading weights:  92%|█████████▏| 1161/1259 [00:00<00:00, 2691.58it/s]Loading weights: 100%|██████████| 1259/1259 [00:00<00:00, 2755.26it/s]
+[transformers] Using custom `forced_decoder_ids` from the (generation) config. This is deprecated in favor of the `task` and `language` flags/config options.
+[transformers] Passing `generation_config` together with generation-related arguments=({'begin_suppress_tokens', 'suppress_tokens'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer WhisperTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+[0;36m(MainProcess pid=3187370)[0;0m [33mWARNING[0m [90m12-05 22:46:13[0m [90m[seed_tts_eval.py:272][0m Loading WavLM 'microsoft/wavlm-base-plus' on cuda:0 for Seed-TTS SIM (embedding cosine; not identical to seed-tts-eval UniSpeech SV checkpoint).
+Loading weights:   0%|          | 0/248 [00:00<?, ?it/s]Loading weights: 100%|██████████| 248/248 [00:00<00:00, 41997.23it/s]
+${USER_DATA}/.venv/lib/python3.12/site-packages/torch/nn/functional.py:6829: UserWarning: Support for mismatched key_padding_mask and attn_mask is deprecated. Use same type for both instead.
+  key_padding_mask = _canonical_mask(
+===== Seed-TTS eval (seed-tts-eval protocol) =====
+Evaluated (WER, lower is better):        32        
+Mean WER:                                0.0139    
+Median WER:                              0.0000    
+Request failed:                          0         
+No PCM captured:                         0         
+ASR / WER failed:                        0         
+Saved eval WAVs:                         32        
+Saved eval WAV dir:                      ${RUN_ROOT}/runs/tiered-h200-recovery-20261205/h200-recovered/quality-audio
+SIM evaluated (higher ~ closer):         32        
+Mean SIM:                                0.8544    
+Median SIM:                              0.8601    
+SIM skipped (no ref path):               0         
+SIM embedding errors:                    0         
+UTMOS evaluated (JIT MOS, higher better): 32        
+Mean UTMOS:                              3.3588    
+Median UTMOS:                            3.3600    
+UTMOS errors:                            0         
+==================================================
+QUALITY_END {'seed_tts_content_evaluated': 32, 'seed_tts_content_error_mean': 0.013914700495582848, 'seed_tts_sim_evaluated': 32, 'seed_tts_sim_mean': 0.8543612007051706, 'seed_tts_utmos_evaluated': 32, 'seed_tts_utmos_mean': 3.3588116616010666}
+QUALITY_START 2026-12-05T22:46:24.537460 ["vllm", "bench", "serve", "--omni", "--model", "${MODEL}", "--tokenizer", "${MODEL}", "--trust-remote-code", "--host", "127.0.0.1", "--port", "18966", "--request-rate", "inf", "--disable-shuffle", "--seed", "0", "--save-result", "--save-detailed", "--result-dir", "${RUN_ROOT}/runs/tiered-h200-recovery-20261205/h200-recovered", "--ready-check-timeout-sec", "0", "--backend", "openai-chat-omni", "--endpoint", "/v1/chat/completions", "--dataset-name", "seed-tts", "--dataset-path", "${SEED_TTS_DATA}", "--seed-tts-locale", "en", "--no-oversample", "--extra-body", "{\"modalities\": [\"text\", \"audio\"], \"chat_template_kwargs\": {\"enable_thinking\": false, \"use_tts_template\": true}}", "--percentile-metrics", "ttft,tpot,e2el,audio_ttfp,audio_rtf,audio_duration", "--max-concurrency", "64", "--num-prompts", "1088", "--num-warmups", "0", "--seed-tts-wer-eval", "--seed-tts-wer-save-items", "--result-filename", "quality-n1088.json"]
+[0;36m(MainProcess pid=3187370)[0;0m [32mINFO[0m [90m12-05 22:46:24[0m [90m[main.py:33][0m Delegating entrypoint handling to vllm-omni
+Namespace(subparser='bench', bench_type='serve', dispatch_function=<function OmniBenchmarkServingSubcommand.cmd at 0x7f5629e92660>, omni=True, trust_remote_code=True, seed=0, num_prompts=1088, dataset_name='seed-tts', no_stream=False, dataset_path='${SEED_TTS_DATA}', no_oversample=True, skip_chat_template=False, enable_multimodal_chat=False, disable_shuffle=True, custom_output_len=256, custom_ensure_client_side_data=False, spec_bench_output_len=256, spec_bench_category=None, sharegpt_output_len=None, timed_trace_chunk_hash_size=16, timed_trace_sec_multiplier=1, timed_trace_label_timestamp='timestamp', timed_trace_label_input_length='input_length', timed_trace_label_output_length='output_length', timed_trace_label_hash_ids='hash_ids', blazedit_min_distance=0.0, blazedit_max_distance=1.0, asr_max_audio_len_sec=inf, asr_min_audio_len_sec=0.0, random_input_len=1024, random_output_len=128, random_range_ratio='0.0', random_prefix_len=0, random_batch_size=1, no_reranker=False, random_mm_base_items_per_request=1, random_mm_num_mm_items_range_ratio=0.0, random_mm_limit_mm_per_prompt={'image': 255, 'video': 1}, random_mm_bucket_config={(256, 256, 1): 0.5, (720, 1280, 1): 0.5, (720, 1280, 16): 0.0}, hf_subset=None, hf_split=None, hf_name=None, hf_output_len=None, bfcl_categories=None, prefix_repetition_prefix_len=256, prefix_repetition_suffix_len=256, prefix_repetition_num_prefixes=10, prefix_repetition_output_len=128, speed_bench_dataset_subset='qualitative', speed_bench_output_len=4096, speed_bench_category=None, label=None, backend='openai-chat-omni', base_url=None, host='127.0.0.1', port=18966, endpoint='/v1/chat/completions', header=None, max_concurrency=64, model='${MODEL}', input_len=None, output_len=None, tokenizer='${MODEL}', tokenizer_mode='auto', use_beam_search=False, logprobs=None, request_rate=inf, burstiness=1.0, probe_request_rate=0.0, disable_tqdm=False, num_warmups=0, profile=False, save_result=True, save_detailed=True, append_result=False, metadata=None, result_dir='${RUN_ROOT}/runs/tiered-h200-recovery-20261205/h200-recovered', result_filename='quality-n1088.json', ignore_eos=False, self_timed=None, percentile_metrics='ttft,tpot,e2el,audio_ttfp,audio_rtf,audio_duration', metric_percentiles='99', goodput=None, request_id_prefix='bench-fb9ddbe3-', top_p=None, top_k=None, min_p=None, temperature=None, frequency_penalty=None, presence_penalty=None, repetition_penalty=None, served_model_name=None, lora_modules=None, lora_assignment='random', ramp_up_strategy=None, ramp_up_start_rps=None, ramp_up_end_rps=None, ready_check_timeout_sec=0, chat_template_kwargs=None, extra_body={'modalities': ['text', 'audio'], 'chat_template_kwargs': {'enable_thinking': False, 'use_tts_template': True}, 'return_stage_metrics': True}, skip_tokenizer_init=False, insecure=False, plot_timeline=False, timeline_itl_thresholds='25,50', plot_dataset_stats=False, daily_omni_qa_json=None, daily_omni_video_dir=None, daily_omni_inline_local_video=False, daily_omni_input_mode='all', daily_omni_pack_mode='qwen', daily_omni_save_eval_items=False, videomme_parquet=None, videomme_video_dir=None, videomme_subtitle_dir=None, videomme_pack_mode='minicpm-frames', videomme_max_frames=None, videomme_duration='all', videomme_use_subtitle=False, videomme_inline_local_video=False, videomme_save_eval_items=False, omniinteract_subsets=['1q1a', '1q1a_math', '1qna'], omniinteract_scenario_tags=None, omniinteract_scenario_focus=False, omniinteract_video_list=None, omniinteract_timeout_s=900.0, omniinteract_media_timeout_s=600.0, omniinteract_max_video_duration_s=3600.0, omniinteract_ref_audio=None, omniinteract_turn_detection='none', omniinteract_instructions=None, omniinteract_require_response=False, omniinteract_output_dir=PosixPath('omniinteract-output'), omniinteract_evaluate=False, omniinteract_judge_base_url='http://127.0.0.1:8000', omniinteract_judge_model=None, omniinteract_judge_api_key='EMPTY', omniinteract_judge_timeout_s=60.0, omniinteract_judge_max_tokens=512, omniinteract_eval_workers=8, omniinteract_eval_output_dir=None, omniinteract_eval_skip_existing=False, duplex_eval_split='all', duplex_eval_family='all', duplex_eval_ids=None, duplex_eval_media_root=None, duplex_eval_ref_audio=None, duplex_eval_turn_detection='none', duplex_eval_instructions=None, duplex_eval_fps=1.0, duplex_eval_mix='question', duplex_eval_response_root=PosixPath('omni-duplex-eval-output'), duplex_eval_evaluate=False, duplex_eval_judge_base_url='http://127.0.0.1:8001/v1', duplex_eval_judge_model=None, duplex_eval_judge_api_key='EMPTY', duplex_eval_judge_timeout_s=600.0, duplex_eval_judge_video_mode='video_url', duplex_eval_judge_fps=2, duplex_eval_judge_frame_max_side=1920, duplex_eval_window_size=10.0, duplex_eval_eval_workers=1, duplex_metric_aggregation='session', duplex_sample_pool_size=None, seed_tts_reference_as_input=False, seed_tts_locale='en', seed_tts_turns_per_session=1, seed_tts_root=None, seed_tts_file_ref_audio=False, seed_tts_inline_ref_audio=False, seed_tts_system_prompt=None, seed_tts_wer_eval=True, seed_tts_wer_save_items=True, omni_isolate_prefix_cache=False, print_stage=False, omni_request_timeout_s=None, omni_fail_fast_on_timeout=False, bot_task='think', realtime_video_image=None, realtime_video_prompt=None, realtime_video_negative_prompt=None, realtime_video_num_chunks=16, realtime_video_camera_pattern='forward', realtime_video_width=None, realtime_video_height=None, realtime_video_fps=None, realtime_video_seed=None, realtime_video_flow_shift=None, realtime_video_warmup_num_chunks=None, realtime_video_warmup_chunks=6, realtime_video_chunk_slo_ms=None, realtime_video_target_fps=None, realtime_video_playback_buffer_chunks=1, realtime_video_first_chunk_timeout=900.0, realtime_video_chunk_timeout=300.0, realtime_video_ping_interval=20.0, realtime_video_save_video=None, realtime_video_print_chunks=False, realtime_video_evaluate=None, realtime_video_candidate=None, realtime_video_eval_output_dir=PosixPath('realtime-video-evaluation'), realtime_video_evaluator_root=None, realtime_video_evaluator_python=None, realtime_video_evaluator_requirements=None, mixed_omni_config=None, log_config_file=None, logging_config=LoggingConfig(log_level='INFO', formatter='text', configure_logging=True, pylogging_config_file=None))
+[0;36m(MainProcess pid=3187370)[0;0m [32mINFO[0m [90m12-05 22:46:24[0m [90m[seed_tts_dataset.py:277][0m Loaded Seed-TTS: root=${SEED_TTS_DATA} locale=en rows=1088 inline_ref_audio=True
+[0;36m(MainProcess pid=3187370)[0;0m [32mINFO[0m [90m12-05 22:46:26[0m [90m[seed_tts_dataset.py:356][0m Seed-TTS: built 1088 sessions (asked 1088, turns_per_session=1)
+[0;36m(MainProcess pid=3187370)[0;0m [32mINFO[0m [90m12-05 22:46:26[0m [90m[datasets.py:310][0m Skipping oversampling. Total samples: 1088.
+WARNING: vllm bench serve no longer sets temperature==0 (greedy) in requests by default. The default will be determined on the server side and can be model/API specific. For the old behavior, include --temperature=0.
+Per-request timeout: 900s
+Starting initial single prompt test run...
+Skipping endpoint ready check.
+Starting main benchmark run...
+Traffic request rate: inf
+Burstiness factor: 1.0 (Poisson process)
+Maximum request concurrency: 64
+  0%|          | 0/1088 [00:00<?, ?it/s]  0%|          | 1/1088 [00:01<26:55,  1.49s/it]  0%|          | 5/1088 [00:01<04:29,  4.02it/s]  1%|          | 13/1088 [00:01<01:39, 10.79it/s]  2%|▏         | 25/1088 [00:01<00:44, 23.86it/s]  4%|▍         | 41/1088 [00:02<00:25, 40.61it/s]  5%|▍         | 51/1088 [00:02<00:20, 50.14it/s]  6%|▌         | 60/1088 [00:02<00:20, 50.33it/s]  6%|▋         | 68/1088 [00:03<00:48, 21.02it/s]  7%|▋         | 74/1088 [00:03<00:45, 22.36it/s]  7%|▋         | 79/1088 [00:03<00:40, 25.14it/s]  8%|▊         | 87/1088 [00:03<00:31, 32.20it/s]  9%|▉         | 96/1088 [00:03<00:26, 36.91it/s] 10%|█         | 113/1088 [00:04<00:17, 54.90it/s] 11%|█         | 121/1088 [00:04<00:19, 50.22it/s] 12%|█▏        | 129/1088 [00:04<00:19, 48.70it/s] 12%|█▏        | 135/1088 [00:04<00:21, 43.68it/s] 13%|█▎        | 140/1088 [00:04<00:28, 32.73it/s] 13%|█▎        | 144/1088 [00:05<00:43, 21.52it/s] 14%|█▍        | 151/1088 [00:05<00:39, 23.86it/s] 14%|█▍        | 156/1088 [00:05<00:34, 27.35it/s] 15%|█▍        | 162/1088 [00:05<00:28, 32.37it/s] 16%|█▌        | 169/1088 [00:05<00:24, 37.82it/s] 16%|█▋        | 179/1088 [00:06<00:21, 42.89it/s] 17%|█▋        | 190/1088 [00:06<00:20, 44.23it/s] 18%|█▊        | 195/1088 [00:06<00:19, 45.10it/s] 19%|█▊        | 203/1088 [00:06<00:30, 29.22it/s] 19%|█▉        | 207/1088 [00:07<00:39, 22.43it/s] 19%|█▉        | 211/1088 [00:07<00:37, 23.26it/s] 20%|█▉        | 214/1088 [00:07<00:37, 23.03it/s] 20%|██        | 222/1088 [00:07<00:27, 31.95it/s] 21%|██        | 227/1088 [00:07<00:26, 32.19it/s] 22%|██▏       | 240/1088 [00:08<00:17, 47.19it/s] 23%|██▎       | 246/1088 [00:08<00:17, 47.03it/s] 24%|██▎       | 256/1088 [00:08<00:15, 54.56it/s] 24%|██▍       | 262/1088 [00:08<00:17, 46.28it/s] 25%|██▍       | 269/1088 [00:09<00:34, 24.04it/s] 25%|██▌       | 273/1088 [00:09<00:38, 21.28it/s] 26%|██▌       | 280/1088 [00:09<00:30, 26.73it/s] 26%|██▋       | 286/1088 [00:09<00:25, 31.69it/s] 27%|██▋       | 291/1088 [00:09<00:25, 30.80it/s] 27%|██▋       | 299/1088 [00:09<00:20, 38.54it/s] 28%|██▊       | 308/1088 [00:10<00:16, 46.09it/s] 29%|██▉       | 317/1088 [00:10<00:15, 49.88it/s] 30%|██▉       | 324/1088 [00:10<00:15, 49.61it/s] 30%|███       | 330/1088 [00:10<00:14, 51.58it/s] 31%|███       | 336/1088 [00:11<00:35, 21.44it/s] 31%|███▏      | 341/1088 [00:11<00:36, 20.55it/s] 32%|███▏      | 346/1088 [00:11<00:33, 22.40it/s] 32%|███▏      | 351/1088 [00:11<00:28, 25.93it/s] 33%|███▎      | 355/1088 [00:11<00:26, 27.29it/s] 33%|███▎      | 359/1088 [00:11<00:24, 29.60it/s] 34%|███▍      | 372/1088 [00:12<00:14, 50.06it/s] 35%|███▍      | 379/1088 [00:12<00:14, 47.57it/s] 36%|███▌      | 389/1088 [00:12<00:12, 57.67it/s] 36%|███▋      | 396/1088 [00:12<00:12, 53.88it/s] 37%|███▋      | 403/1088 [00:13<00:35, 19.16it/s] 38%|███▊      | 409/1088 [00:13<00:30, 22.54it/s] 38%|███▊      | 414/1088 [00:13<00:29, 22.83it/s] 39%|███▉      | 422/1088 [00:13<00:23, 28.78it/s] 40%|████      | 437/1088 [00:14<00:14, 44.24it/s] 41%|████      | 444/1088 [00:14<00:14, 45.79it/s] 42%|████▏     | 453/1088 [00:14<00:11, 53.44it/s] 42%|████▏     | 460/1088 [00:14<00:11, 53.69it/s] 43%|████▎     | 467/1088 [00:15<00:28, 21.64it/s] 43%|████▎     | 472/1088 [00:15<00:28, 21.26it/s] 44%|████▍     | 476/1088 [00:15<00:27, 22.36it/s] 45%|████▍     | 485/1088 [00:15<00:20, 28.86it/s] 45%|████▌     | 492/1088 [00:16<00:17, 33.55it/s] 46%|████▌     | 497/1088 [00:16<00:16, 35.76it/s] 47%|████▋     | 510/1088 [00:16<00:12, 47.43it/s] 48%|████▊     | 518/1088 [00:16<00:11, 50.18it/s] 49%|████▊     | 528/1088 [00:16<00:09, 58.40it/s] 49%|████▉     | 535/1088 [00:17<00:26, 21.26it/s] 50%|████▉     | 540/1088 [00:17<00:24, 22.25it/s] 50%|█████     | 547/1088 [00:17<00:19, 27.48it/s] 51%|█████     | 552/1088 [00:17<00:17, 30.05it/s] 52%|█████▏    | 561/1088 [00:17<00:13, 39.76it/s] 53%|█████▎    | 573/1088 [00:18<00:10, 50.93it/s] 54%|█████▎    | 583/1088 [00:18<00:08, 59.27it/s] 54%|█████▍    | 591/1088 [00:18<00:09, 52.57it/s] 55%|█████▍    | 598/1088 [00:19<00:24, 20.30it/s] 55%|█████▌    | 603/1088 [00:19<00:21, 22.94it/s] 56%|█████▌    | 608/1088 [00:19<00:18, 26.12it/s] 56%|█████▋    | 613/1088 [00:19<00:16, 28.81it/s] 58%|█████▊    | 626/1088 [00:19<00:10, 42.75it/s] 59%|█████▊    | 637/1088 [00:20<00:09, 47.67it/s] 59%|█████▉    | 645/1088 [00:20<00:08, 52.97it/s] 60%|██████    | 655/1088 [00:20<00:07, 58.80it/s] 61%|██████    | 662/1088 [00:21<00:19, 21.48it/s] 61%|██████▏   | 669/1088 [00:21<00:17, 23.56it/s] 62%|██████▏   | 674/1088 [00:21<00:16, 24.42it/s] 62%|██████▏   | 678/1088 [00:21<00:15, 26.30it/s] 63%|██████▎   | 688/1088 [00:21<00:12, 33.11it/s] 64%|██████▎   | 693/1088 [00:22<00:11, 35.49it/s] 65%|██████▌   | 710/1088 [00:22<00:06, 54.80it/s] 66%|██████▌   | 719/1088 [00:22<00:06, 52.92it/s] 67%|██████▋   | 725/1088 [00:22<00:07, 48.02it/s] 67%|██████▋   | 731/1088 [00:22<00:09, 37.51it/s] 68%|██████▊   | 736/1088 [00:23<00:15, 22.43it/s] 68%|██████▊   | 740/1088 [00:23<00:14, 24.44it/s] 68%|██████▊   | 744/1088 [00:23<00:14, 22.95it/s] 69%|██████▉   | 748/1088 [00:23<00:14, 23.89it/s] 69%|██████▉   | 754/1088 [00:23<00:11, 28.04it/s] 70%|██████▉   | 759/1088 [00:24<00:10, 30.29it/s] 71%|███████   | 775/1088 [00:24<00:07, 44.35it/s] 72%|███████▏  | 787/1088 [00:24<00:05, 55.48it/s] 73%|███████▎  | 793/1088 [00:24<00:05, 55.20it/s] 73%|███████▎  | 799/1088 [00:25<00:09, 29.91it/s] 74%|███████▍  | 804/1088 [00:25<00:12, 22.61it/s] 74%|███████▍  | 808/1088 [00:25<00:12, 22.92it/s] 75%|███████▍  | 812/1088 [00:25<00:12, 22.34it/s] 76%|███████▌  | 824/1088 [00:25<00:07, 35.39it/s] 76%|███████▌  | 829/1088 [00:26<00:07, 36.49it/s] 77%|███████▋  | 840/1088 [00:26<00:05, 41.65it/s] 78%|███████▊  | 854/1088 [00:26<00:04, 58.34it/s] 79%|███████▉  | 862/1088 [00:27<00:07, 31.46it/s] 80%|███████▉  | 868/1088 [00:27<00:08, 25.65it/s] 80%|████████  | 873/1088 [00:27<00:08, 26.70it/s] 81%|████████▏ | 885/1088 [00:27<00:05, 34.63it/s] 82%|████████▏ | 896/1088 [00:27<00:04, 44.08it/s] 83%|████████▎ | 903/1088 [00:28<00:03, 47.25it/s] 84%|████████▍ | 913/1088 [00:28<00:03, 46.62it/s] 84%|████████▍ | 919/1088 [00:28<00:03, 43.09it/s] 85%|████████▍ | 924/1088 [00:29<00:07, 22.15it/s] 85%|████████▌ | 928/1088 [00:29<00:07, 22.53it/s] 86%|████████▌ | 935/1088 [00:29<00:05, 27.68it/s] 86%|████████▋ | 939/1088 [00:29<00:05, 28.91it/s] 87%|████████▋ | 947/1088 [00:29<00:03, 36.70it/s] 88%|████████▊ | 955/1088 [00:29<00:03, 40.25it/s] 89%|████████▉ | 970/1088 [00:29<00:01, 59.68it/s] 90%|████████▉ | 978/1088 [00:30<00:02, 50.52it/s] 90%|█████████ | 984/1088 [00:30<00:02, 43.94it/s] 91%|█████████ | 990/1088 [00:30<00:02, 36.12it/s] 91%|█████████▏| 995/1088 [00:31<00:04, 23.06it/s] 92%|█████████▏| 999/1088 [00:31<00:03, 22.84it/s] 92%|█████████▏| 1002/1088 [00:31<00:03, 21.56it/s] 92%|█████████▏| 1006/1088 [00:31<00:03, 23.60it/s] 93%|█████████▎| 1016/1088 [00:31<00:02, 32.50it/s] 95%|█████████▍| 1029/1088 [00:31<00:01, 48.39it/s] 95%|█████████▌| 1036/1088 [00:31<00:01, 51.74it/s] 96%|█████████▌| 1046/1088 [00:32<00:00, 60.04it/s] 97%|█████████▋| 1053/1088 [00:32<00:00, 51.64it/s] 97%|█████████▋| 1059/1088 [00:32<00:00, 44.24it/s] 98%|█████████▊| 1069/1088 [00:32<00:00, 55.49it/s] 99%|█████████▉| 1082/1088 [00:32<00:00, 69.29it/s]100%|██████████| 1088/1088 [00:32<00:00, 33.29it/s]
+tip: install termplotlib and gnuplot to plot the metrics
+============ Serving Benchmark Result ============
+Successful requests:                     1088      
+Failed requests:                         0         
+Maximum request concurrency:             64        
+Benchmark duration (s):                  32.68     
+Request throughput (req/s):              33.29     
+Peak concurrent requests:                116.00    
+----------------End-to-end Latency----------------
+Mean E2EL (ms):                          1893.45   
+Median E2EL (ms):                        1914.08   
+P99 E2EL (ms):                           2674.56   
+================== Text Result ===================
+Total input tokens:                      150386    
+Total generated tokens:                  15477     
+Output token throughput (tok/s):         473.58    
+Peak output token throughput (tok/s):    64.00     
+Peak concurrent requests:                116.00    
+Total Token throughput (tok/s):          5075.22   
+---------------Time to First Token----------------
+Mean TTFT (ms):                          122.48    
+Median TTFT (ms):                        94.58     
+P99 TTFT (ms):                           542.09    
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          1.87      
+Median TPOT (ms):                        1.64      
+P99 TPOT (ms):                           6.70      
+================== Audio Result ==================
+Total audio duration generated(s):       4885.60   
+Total audio frames generated:            117254400 
+Audio throughput(audio duration/s):      149.49    
+Streaming continuity OK rate:            100.00%   
+---------------Time to First Packet---------------
+Mean AUDIO_TTFP (ms):                    934.74    
+Median AUDIO_TTFP (ms):                  903.37    
+P99 AUDIO_TTFP (ms):                     1306.06   
+-----------------Real Time Factor-----------------
+Mean AUDIO_RTF:                          0.44      
+Median AUDIO_RTF:                        0.43      
+P99 AUDIO_RTF:                           0.69      
+------------------Audio Duration------------------
+Mean AUDIO_DURATION (s):                 4.49      
+Median AUDIO_DURATION (s):               4.44      
+P99 AUDIO_DURATION (s):                  7.53      
+==================================================
+===== Seed-TTS eval (seed-tts-eval protocol) =====
+Evaluated (WER, lower is better):        1088      
+Mean WER:                                0.0233    
+Median WER:                              0.0000    
+Request failed:                          0         
+No PCM captured:                         0         
+ASR / WER failed:                        0         
+Saved eval WAVs:                         1088      
+Saved eval WAV dir:                      ${RUN_ROOT}/runs/tiered-h200-recovery-20261205/h200-recovered/quality-audio
+SIM evaluated (higher ~ closer):         1088      
+Mean SIM:                                0.8642    
+Median SIM:                              0.8672    
+SIM skipped (no ref path):               0         
+SIM embedding errors:                    0         
+UTMOS evaluated (JIT MOS, higher better): 1088      
+Mean UTMOS:                              3.3623    
+Median UTMOS:                            3.3692    
+UTMOS errors:                            0         
+==================================================
+QUALITY_END {'seed_tts_content_evaluated': 1088, 'seed_tts_content_error_mean': 0.023275593756373385, 'seed_tts_sim_evaluated': 1088, 'seed_tts_sim_mean': 0.8642423529835308, 'seed_tts_utmos_evaluated': 1088, 'seed_tts_utmos_mean': 3.3623259363367275}

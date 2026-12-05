@@ -1,0 +1,6 @@
+Waiting for GPUs... (queue position: 2)
+Queue position updated: 1
+Reserved 1 GPU(s): [1] for command execution (timeout: 1h 0m 0s)
+Released automatically if no GPU usage is detected for 30m
+final-budget completed
+h200-recovered completed

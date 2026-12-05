@@ -1,0 +1,5 @@
+{
+  "registered": "2026-12-05T21:40:59.810938",
+  "additional_phase": "samefirst16 native inputs at C16 after originalC8 before quality32",
+  "reason": "Validate actual default16-session capacity for the2replica candidate while service is already running. OriginalHTTP/C64/C8 timing unchanged. Avoid another2replica startup solely for capacity."
+}

@@ -1,0 +1,21 @@
+{
+  "recorded": "2026-12-05T20:36:39.802648",
+  "vllm_files": {
+    "${USER_DATA}/.venv/lib/python3.12/site-packages/vllm/v1/engine/core_client.py": {
+      "sha256": "b6307a6302935d9ccd72c0faa5ec1fa88ab2112a2166de8a97238a6661bf73e6",
+      "mtime": 1794995067.9474576
+    },
+    "${USER_DATA}/.venv/lib/python3.12/site-packages/vllm/v1/utils.py": {
+      "sha256": "ef7185dfc98d950ebb42b3885b71b73551db387958bbc41dbaf46067162cc856",
+      "mtime": 1794995065.549136
+    },
+    "${USER_DATA}/.venv/lib/python3.12/site-packages/vllm/v1/engine/utils.py": {
+      "sha256": "5c29f3a0ac94842a14a070d115013ab06ecf69abd07057388fffd7101d3dc14a",
+      "mtime": 1794995068.0816324
+    },
+    "${USER_DATA}/.venv/lib/python3.12/site-packages/vllm/entrypoints/cli/main.py": {
+      "sha256": "f9f892cb9ddd5bbf2dd817e544ad27222c0566132478bd6c79e399c7cfb7382b",
+      "mtime": 1794994989.9625342
+    }
+  }
+}

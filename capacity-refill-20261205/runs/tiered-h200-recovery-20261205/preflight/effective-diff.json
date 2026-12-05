@@ -1,0 +1,7 @@
+[
+  {
+    "path": ".connectors.connector_of_shared_memory.extra.code2wav_bfloat16_attention_cache",
+    "before": true,
+    "after": false
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "recorded": "2026-12-05T23:02:10.951555",
+  "status": "Validated local source; publication pending independent final review",
+  "outgoing_head": "14074e94618ef98ae00ffac692273680aceb03fe",
+  "frozen_benchmark_head": "bed37e268ad541f5d5bf1e3e67d1206aa6799640",
+  "replicas": {
+    "shared_duplex": 3,
+    "turn": 4,
+    "explicit_h200_duplex": 4
+  },
+  "regular_cap": "omitted, existing0 default",
+  "refill": "omitted, existingFalse default; retains opt-in for specific near-full layouts",
+  "shared_C64_four_pass_mean": 0.4407382154788618,
+  "final_native_coverage": "all16 audio, busy/stall, complete stats/metas, zero errors/timeouts in selected nativeC16 and recoveredH200nativeC8",
+  "quality": "1088 complete WER/SIM/UTMOS each selected/recovered endpoint; all gate checks and conditional historical comparisons pass, not proof of equivalence",
+  "physical_hardware_qualified": {
+    "H100": false,
+    "H200": false
+  },
+  "negative_records": "pretraffic calibration failure; incomplete two-replica C8 and original H200 C8 coverage not treated as valid16-sample comparisons; root cause not established"
+}

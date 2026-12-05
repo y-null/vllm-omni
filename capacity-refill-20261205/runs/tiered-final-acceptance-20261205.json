@@ -1,0 +1,51 @@
+{
+  "scope": "Final endpoints only, all negative/partial rounds separately retained. Physical L20X; serving-only poststartup memory constraint is not H100/H200 hardware qualification. No waveform-identity/human-listening/equivalence guarantee.",
+  "accepted": true,
+  "endpoints": {
+    "final-budget": {
+      "source": "bed37e268ad541f5d5bf1e3e67d1206aa6799640",
+      "native_startup_deadlines": true,
+      "C64": [
+        0.4414708613835926,
+        0.4361278993448244
+      ],
+      "C64_mean": 0.4387993803642085,
+      "native": {
+        "num_duplex_client_ttfp_ms_samples": 16,
+        "num_duplex_busy_rtf_samples": 16,
+        "num_duplex_stall_ratio_samples": 16,
+        "mean_duplex_busy_rtf": 1.651238,
+        "mean_duplex_stall_ratio": 0.302369
+      },
+      "quality": {
+        "seed_tts_content_error_mean": 0.02302537538520283,
+        "seed_tts_sim_mean": 0.8642855505185092,
+        "seed_tts_utmos_mean": 3.3620346635580063
+      },
+      "effective_capacity_MiB": 80999.0
+    },
+    "h200-recovered": {
+      "source": "bed37e268ad541f5d5bf1e3e67d1206aa6799640",
+      "native_startup_deadlines": true,
+      "C64": [
+        0.44976622552604306,
+        0.4335893670175113
+      ],
+      "C64_mean": 0.44167779627177717,
+      "native": {
+        "num_duplex_client_ttfp_ms_samples": 16,
+        "num_duplex_busy_rtf_samples": 16,
+        "num_duplex_stall_ratio_samples": 16,
+        "mean_duplex_busy_rtf": 1.000322,
+        "mean_duplex_stall_ratio": 0.14942
+      },
+      "quality": {
+        "seed_tts_content_error_mean": 0.023275593756373385,
+        "seed_tts_sim_mean": 0.8642423529835308,
+        "seed_tts_utmos_mean": 3.3623259363367275
+      },
+      "fused_CFM_replicas": 4,
+      "positive_slot_pool_logs": 4
+    }
+  }
+}

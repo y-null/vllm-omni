@@ -1,0 +1,15 @@
+{
+  "registered": "2026-12-05T21:40:26.249900",
+  "revision": "bed37e268ad541f5d5bf1e3e67d1206aa6799640",
+  "before": "retained h200-profile with BF16 storage-cache override",
+  "candidate": "same effective settings except cache flag false, equivalent to removing obsolete flag from H200 profile",
+  "prediction": "Restore matching FP16 fused CFM and slot-pool eligibility; expect C64 RTF to return toward ~0.44-0.5, not a hardware-specific H200 estimate. Other profile flags may still impose costs.",
+  "checks": [
+    "all timed phases complete without failures",
+    "four Whole-Euler fused_body=True logs; positive slot-pool log and no cache-dtype or slot-pool fallback",
+    "paired original C64 text and audio duration comparison",
+    "fixed32 WER<=.05 SIM>=.8 screen",
+    "one final1088 WER/SIM/UTMOS after screen in same client/service"
+  ],
+  "limits": "one recovered service plus two timed C64 passes, no independent repeated H200 service; physical L20X, not H200 hardware. No OOM/performance hardware guarantee. Precision paths differ so waveform identity is not expected. FP16 and BF16 storage both2bytes; do not claim memory reduction from element width."
+}

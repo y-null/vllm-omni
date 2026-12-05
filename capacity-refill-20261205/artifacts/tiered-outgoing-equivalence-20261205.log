@@ -1,0 +1,55 @@
+${RUN_ROOT}/pr-tiered-final-20261205/vllm_omni/version.py:55: RuntimeWarning: vLLM and vLLM-Omni appear to have mismatched major/minor versions:
+ --> vLLM-Omni version 0.1.dev2892+g3204a0b2a
+ --> vLLM version 0.34.0
+This will likely cause compatibility issues.
+  warn_if_misaligned_vllm_version()
+W1205 22:38:16.247000 3161308 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1205 22:38:16.248000 3161308 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1205 22:38:16.248000 3161308 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+W1205 22:38:27.316000 3161308 torch/utils/cpp_extension.py:183] No CUDA runtime is found, using CUDA_HOME='/usr/local/cuda'
+{
+  "outgoing_head": "14074e94618ef98ae00ffac692273680aceb03fe",
+  "frozen_benchmark_head": "bed37e268ad541f5d5bf1e3e67d1206aa6799640",
+  "production_python_cuda_identity_to_published_3c1": true,
+  "cuda_profile_equivalence": [
+    {
+      "profile": "minicpmo_4_5.yaml",
+      "measured_snapshot": "runs/tiered-final-validation-20261205/preflight/final-budget.effective.json",
+      "shipped_collect_stats": false,
+      "normalizations": [
+        "collect_stats=True measurement instrumentation; shipped inference settings unchanged"
+      ],
+      "matching_canonical_sha256": "579cbb43eb5bd06bb917a38ab462b2cd14a79f57a1fadfb2c7e1ae48f5004222"
+    },
+    {
+      "profile": "minicpmo_4_5_turn.yaml",
+      "measured_snapshot": "runs/tiered-defaults-20261205/preflight/turn-budget.effective.json",
+      "shipped_collect_stats": false,
+      "normalizations": [
+        "collect_stats=True measurement instrumentation; shipped inference settings unchanged"
+      ],
+      "matching_canonical_sha256": "a565a149b73fd60c4b991c06460d65f314079fbeee1be3d2cc3d40c0607afd5f"
+    },
+    {
+      "profile": "minicpmo_4_5_duplex_h200.yaml",
+      "measured_snapshot": "runs/tiered-h200-recovery-20261205/preflight/h200-recovered.effective.json",
+      "shipped_collect_stats": false,
+      "normalizations": [
+        "collect_stats=True measurement instrumentation; shipped inference settings unchanged",
+        "omitted BF16 storage-cache key uses the verified existing read_bool_flag False default"
+      ],
+      "matching_canonical_sha256": "6f0af628060d73a714c0c649f5358bd6faf7f4f4b245f85d20d062d5f87f4dd7"
+    }
+  ],
+  "unchanged_nonCUDA_defaults_since_bed37": [
+    "npu/minicpmo_4_5.yaml",
+    "npu/minicpmo_4_5_turn.yaml",
+    "rocm/minicpmo_4_5.yaml",
+    "rocm/minicpmo_4_5_turn.yaml",
+    "xpu/minicpmo_4_5.yaml",
+    "xpu/minicpmo_4_5_turn.yaml",
+    "musa/minicpmo_4_5.yaml",
+    "musa/minicpmo_4_5_turn.yaml"
+  ],
+  "scope": "Effective configuration proof, not hardware qualification; H200 is a CUDA-specific named profile. Inherited multiGPU replica counts are covered by config regressions, not model-service benchmarks."
+}

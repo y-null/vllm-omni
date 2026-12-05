@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, he was wearing glasses before.",
+      "start": 26.0,
+      "end": 27.0
+    },
+    {
+      "sentence": ". He took them off and put them somewhere else.",
+      "start": 27.0,
+      "end": 30.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, he was wearing",
+      "current_time": 26.0
+    },
+    {
+      "text": " glasses before.",
+      "current_time": 27.0
+    },
+    {
+      "text": " He took them",
+      "current_time": 28.0
+    },
+    {
+      "text": " off and put them",
+      "current_time": 29.0
+    },
+    {
+      "text": " somewhere else.",
+      "current_time": 30.0
+    }
+  ]
+}

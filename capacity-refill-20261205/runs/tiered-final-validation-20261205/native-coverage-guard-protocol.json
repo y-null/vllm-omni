@@ -1,0 +1,7 @@
+{
+  "registered": "2026-12-05T22:13:26.038484",
+  "scope": "Post-result validation only, before final timed client begins. No timing or request logic changes. Final/nativeC16 and H200/nativeC8 must have all16 audio/TTFP/busy/stall samples, no unfinished/error artifacts, before fullquality may run.",
+  "reason": "Two-replica nativeC8 returned completed16/failed0 but only8 audio and6 busy/stall; subsequent nativeC16 wasvalid16. Do not treat HTTP completion as native audio validity.",
+  "previous_sha256": "6eb560e8cff37ce31ea764402613776da517edc35c41c8ad6582c4c1448ccdb4",
+  "guarded_sha256": "503388e712b74ba29fb74358ffe682c8fa1c2d35108155e09aa2d0c48ac557be"
+}

@@ -1,0 +1,8 @@
+{
+  "scope": "Budget calibration failure before timed requests; not model OOM/performance failure. Same duplex2 configuration will be retried once; successful arms are retained.",
+  "cuda_reported_total_MiB": 143166.8125,
+  "nvml_reported_total_MiB": 143771,
+  "original_effective_budget_MiB": 81601,
+  "requested_MiB": 81000,
+  "fix": "Compute total, baseline and helper overhead in NVML units consistently, then independently verify the resulting effective capacity."
+}

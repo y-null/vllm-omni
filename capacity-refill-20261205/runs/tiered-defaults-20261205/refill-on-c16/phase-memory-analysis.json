@@ -1,0 +1,18 @@
+[
+  {
+    "phase": "c1.json",
+    "sampled_peak_MiB": 55206.0
+  },
+  {
+    "phase": "c16-r1.json",
+    "sampled_peak_MiB": 58838.0
+  },
+  {
+    "phase": "c16-r2.json",
+    "sampled_peak_MiB": 59614.0
+  },
+  {
+    "phase": "refill-queue-probe.json",
+    "sampled_peak_MiB": 59718.0
+  }
+]

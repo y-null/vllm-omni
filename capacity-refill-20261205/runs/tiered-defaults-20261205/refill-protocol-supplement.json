@@ -1,0 +1,14 @@
+{
+  "registered": "2026-12-05T21:15:09.779207",
+  "scope": "Before either refill arm starts, add one identical short queue-presence probe after C1 and both C16 measurements. No change to requested C1/C16 traffic or any production-profile timing.",
+  "reason": "Capacity16 is necessary but may not create a waiting queue at end-to-end concurrency16 due to upstream/downstream backpressure. The guard also requires waiting work.",
+  "probe": {
+    "client_concurrency": 32,
+    "Talker_capacity": 16,
+    "requests": 128,
+    "warmups": 0
+  },
+  "interpretation": "Use existing coalesced-refill log only as positive path-coverage evidence. These C32 client probe metrics are not C16 performance results.",
+  "original_helper_sha256": "4ca6102fce843c0717410d43063382bba5aa0db48dd984201254f6f0d2e1128d",
+  "supplemented_helper_sha256": "6eb560e8cff37ce31ea764402613776da517edc35c41c8ad6582c4c1448ccdb4"
+}

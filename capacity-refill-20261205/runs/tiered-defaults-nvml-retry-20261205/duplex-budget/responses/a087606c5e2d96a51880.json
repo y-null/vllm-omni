@@ -1,0 +1,58 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, he is wearing spectacles.",
+      "start": 31.0,
+      "end": 32.0
+    },
+    {
+      "sentence": ". He is strumming the guitar and singing with his whole heart.",
+      "start": 32.0,
+      "end": 35.0
+    },
+    {
+      "sentence": "His expressions are very vivid and natural.",
+      "start": 36.0,
+      "end": 38.0
+    },
+    {
+      "sentence": ".",
+      "start": 38.0,
+      "end": 38.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, he is wearing",
+      "current_time": 31.0
+    },
+    {
+      "text": " spectacles. He",
+      "current_time": 32.0
+    },
+    {
+      "text": " is strumming the",
+      "current_time": 33.0
+    },
+    {
+      "text": " guitar and singing with",
+      "current_time": 34.0
+    },
+    {
+      "text": " his whole heart.",
+      "current_time": 35.0
+    },
+    {
+      "text": " His expressions",
+      "current_time": 36.0
+    },
+    {
+      "text": " are very",
+      "current_time": 37.0
+    },
+    {
+      "text": " vivid and natural.",
+      "current_time": 38.0
+    }
+  ]
+}

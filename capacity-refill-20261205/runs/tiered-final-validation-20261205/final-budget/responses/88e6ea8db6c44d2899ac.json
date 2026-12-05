@@ -1,0 +1,40 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, he's wearing spectacles.",
+      "start": 31.0,
+      "end": 32.0
+    },
+    {
+      "sentence": ". He may have a visual impairment and is using them to see clearly.",
+      "start": 32.0,
+      "end": 36.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, he's wearing",
+      "current_time": 31.0
+    },
+    {
+      "text": " spectacles. He",
+      "current_time": 32.0
+    },
+    {
+      "text": " may have a",
+      "current_time": 33.0
+    },
+    {
+      "text": " visual impairment and",
+      "current_time": 34.0
+    },
+    {
+      "text": " is using",
+      "current_time": 35.0
+    },
+    {
+      "text": " them to see clearly.",
+      "current_time": 36.0
+    }
+  ]
+}

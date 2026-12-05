@@ -1,0 +1,69 @@
+{
+  "scope": "One independent service per arm, two C16 passes within each service; capacity16\u4e13\u9879, productionTalker64. C1 negativecontrol. ProbeC32client is diagnosticonly. Existing logat21:57:14 provesfirsthitduringC16-r1phase (warmupsincluded), not triggerfrequency or timedhitcount. No stable-gain/significanceclaim.",
+  "rows": [
+    {
+      "phase": "c1",
+      "off_RTF": 0.08074150439397038,
+      "on_RTF": 0.08140818970784813,
+      "RTF_percent": 0.8257033589871288,
+      "off_TTFP_ms": 202.22149410983548,
+      "on_TTFP_ms": 203.70819536037743,
+      "TTFP_percent": 0.7351845841542692,
+      "off_mean_audio_s": 4.0825,
+      "on_mean_audio_s": 4.0825,
+      "generated_texts_equal": true,
+      "same_fixed_input_order": true,
+      "on_RTF_with_fixed_off_audio_durations": 0.08140818970784812,
+      "off_mean_audio_latency_s": 0.3016934230690822,
+      "on_mean_audio_latency_s": 0.30379926710156724
+    },
+    {
+      "phase": "c16-r1",
+      "off_RTF": 0.17960226263703152,
+      "on_RTF": 0.1743089273533252,
+      "RTF_percent": -2.9472542305349014,
+      "off_TTFP_ms": 414.4492409322993,
+      "on_TTFP_ms": 411.5476234219386,
+      "TTFP_percent": -0.7001140848595822,
+      "off_mean_audio_s": 4.340468749999999,
+      "on_mean_audio_s": 4.35328125,
+      "generated_texts_equal": true,
+      "same_fixed_input_order": true,
+      "on_RTF_with_fixed_off_audio_durations": 0.17440185228106345,
+      "off_mean_audio_latency_s": 0.7513519725034712,
+      "on_mean_audio_latency_s": 0.7260388623399194
+    },
+    {
+      "phase": "c16-r2",
+      "off_RTF": 0.17402174572362608,
+      "on_RTF": 0.17036516079724,
+      "RTF_percent": -2.101222988644935,
+      "off_TTFP_ms": 399.34378818725236,
+      "on_TTFP_ms": 386.83129824494245,
+      "TTFP_percent": -3.1332626955606457,
+      "off_mean_audio_s": 4.36984375,
+      "on_mean_audio_s": 4.35484375,
+      "generated_texts_equal": true,
+      "same_fixed_input_order": true,
+      "on_RTF_with_fixed_off_audio_durations": 0.16996389259685465,
+      "off_mean_audio_latency_s": 0.7346354581604828,
+      "on_mean_audio_latency_s": 0.7159802487803972
+    },
+    {
+      "phase": "refill-queue-probe",
+      "off_RTF": 0.312711512039235,
+      "on_RTF": 0.30671326508869645,
+      "RTF_percent": -1.9181407526135286,
+      "off_TTFP_ms": 824.8261300614104,
+      "on_TTFP_ms": 822.9561733605806,
+      "TTFP_percent": -0.2267091975724056,
+      "off_mean_audio_s": 4.1246875,
+      "on_mean_audio_s": 4.1390625000000005,
+      "generated_texts_equal": true,
+      "same_fixed_input_order": true,
+      "on_RTF_with_fixed_off_audio_durations": 0.30767572423899375,
+      "off_mean_audio_latency_s": 1.2373668223881396,
+      "on_mean_audio_latency_s": 1.2099064945214195
+    }
+  ]
+}

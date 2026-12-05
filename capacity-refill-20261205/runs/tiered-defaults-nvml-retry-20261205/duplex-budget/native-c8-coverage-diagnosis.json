@@ -1,0 +1,14 @@
+{
+  "scope": "NativeC8 candidate rejected for incomplete audio/metric coverage; do not compare meanstall .91586 (6samples) with other16sample runs. TimedHTTP C64 still1088/1088 each, separate claim.",
+  "completed": 16,
+  "failed": 0,
+  "audio_ttfp_samples": 8,
+  "busy_samples": 6,
+  "stall_samples": 6,
+  "reason": "Undiagnosed native duplex missing response/audio/metric coverage, not an OOM claim. Raw logs/results retained.",
+  "observations": [
+    "NativeC8 PHASE_START22:07:47; stage0 Triton _scaled_softmax_kernel JIT warning22:08:00; new encodergraph shapes60/1032/7224 captured22:08:10-13 and2064at22:08:55-56.",
+    "Stage0 release_request_resources RPC timeouts22:08:20 onward; no OOM trace found.",
+    "Subsequent nativeC16 valid16audio/busy/stall; meanbusy1.203469/stall.211704. ColdJIT/capture is a timing-correlated lead, not established cause or proof of replica-count fault."
+  ]
+}

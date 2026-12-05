@@ -1,0 +1,8 @@
+{
+  "pid": 1319553,
+  "command": "source ${USER_DATA}/.venv/bin/activate && exec gpu run --gpu-ids 1 --timeout 60m --wait 3h --note 'PR11710 selected final profile only: nativeC16 memory plus one full1088 quality' -- bash ${RUN_ROOT}/scripts/tiered_final_reserved_20261205.sh",
+  "source": "bed37e268ad541f5d5bf1e3e67d1206aa6799640",
+  "requires": "prior original and duplex2 retry completion, explicit selected decision and CPU preflight",
+  "runtime": "60m",
+  "gpu": 1
+}

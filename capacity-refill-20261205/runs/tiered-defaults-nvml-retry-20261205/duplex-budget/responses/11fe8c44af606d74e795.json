@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence": "There are only two people playing music in the video.",
+      "start": 44.0,
+      "end": 46.0
+    },
+    {
+      "sentence": ". The two people sitting on the red sofa are playing ukulele, producing a pleasant sound that fills the room.",
+      "start": 46.0,
+      "end": 52.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " There are only two",
+      "current_time": 44.0
+    },
+    {
+      "text": " people playing music in",
+      "current_time": 45.0
+    },
+    {
+      "text": " the video. The",
+      "current_time": 46.0
+    },
+    {
+      "text": " two people sitting",
+      "current_time": 47.0
+    },
+    {
+      "text": " on the red sofa are playing",
+      "current_time": 48.0
+    },
+    {
+      "text": " ukulele,",
+      "current_time": 49.0
+    },
+    {
+      "text": " producing a",
+      "current_time": 50.0
+    },
+    {
+      "text": " pleasant sound that",
+      "current_time": 51.0
+    },
+    {
+      "text": " fills the room.",
+      "current_time": 52.0
+    }
+  ]
+}

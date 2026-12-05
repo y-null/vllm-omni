@@ -1,0 +1,326 @@
+{
+  "scope": "1088 fixed English utterances, reusing recorded repository Whisper WER, WavLM proxy SIM and UTMOS; arithmetic utterance means. Historical controls differ in service/configuration history and are not newly paired process runs. All comparisons retained.",
+  "uncertainty": "5000 paired-utterance bootstrap resamples, seed42, averaging historical service repeats per utterance first. Conditional descriptive intervals, not service-level uncertainty, multiple-testing-adjusted tests, a proof of equivalence, or human listening. New endpoints have one full-scored service each. Earlier full-patch adverse/positive repeats remain in the original evidence.",
+  "endpoints": {
+    "duplex-three-final": {
+      "source_sha256": "c57fb3fd5c13e23e8f4fcd6f9049f26483a3c91bd54e0af361bb8bc22838e589",
+      "count": 1088,
+      "means": {
+        "WER": 0.02302537538520282,
+        "SIM": 0.8642855505185092,
+        "UTMOS": 3.3620346635580063
+      },
+      "comparisons": {
+        "historical-auto-four-replicas": {
+          "historical_source_sha256": [
+            "80ef4196dacff9623fe3595209b92be8001a204530288d305e37406dd7bbd63f"
+          ],
+          "historical_means": [
+            0.023356989117011194,
+            0.8641746600761133,
+            3.3622517956092075
+          ],
+          "metrics": {
+            "WER": {
+              "delta": -0.0003316137318083684,
+              "conditional_95_interval": [
+                -0.002878671254705262,
+                0.0019175786900227317
+              ],
+              "descriptive_adverse_signal": false
+            },
+            "SIM": {
+              "delta": 0.0001108904423959115,
+              "conditional_95_interval": [
+                -0.00043243686257697205,
+                0.0006973551641054012
+              ],
+              "descriptive_adverse_signal": false
+            },
+            "UTMOS": {
+              "delta": -0.00021713205120142768,
+              "conditional_95_interval": [
+                -0.0006550531012608725,
+                0.00024137681021409825
+              ],
+              "descriptive_adverse_signal": false
+            }
+          }
+        },
+        "historical-turn-two-services": {
+          "historical_source_sha256": [
+            "c06a184190e1991c5c00da109499525f18f4fe260c28048f1513d391564e977e",
+            "98e07988debb8f06b72e8fcb872d50afc1a25851b43afcfd5ef89ced76e70d65"
+          ],
+          "historical_means": [
+            0.02292353157559789,
+            0.8643659170004813,
+            3.362083009279826
+          ],
+          "metrics": {
+            "WER": {
+              "delta": 0.00010184380960494727,
+              "conditional_95_interval": [
+                -0.001510114496342938,
+                0.0017266751292773807
+              ],
+              "descriptive_adverse_signal": false
+            },
+            "SIM": {
+              "delta": -8.036648197209134e-05,
+              "conditional_95_interval": [
+                -0.0005335405338829492,
+                0.0003457907176412202
+              ],
+              "descriptive_adverse_signal": false
+            },
+            "UTMOS": {
+              "delta": -4.8345721819821524e-05,
+              "conditional_95_interval": [
+                -0.000418252930702532,
+                0.00032880873528911756
+              ],
+              "descriptive_adverse_signal": false
+            }
+          }
+        },
+        "original-main-three-services": {
+          "historical_source_sha256": [
+            "83da0965e365cd2e0121f98fac9ef41dc802728921106b1cffb4434d9f35d92f",
+            "480f6110b717e6af4b08ed55496f0eaa16b0d00dd03a5ac80c0fa18c10d8fdca",
+            "752d8b992db08d79a708fbad7d405fbbd156740d6ef51cbff0b6d1deab07b747"
+          ],
+          "historical_means": [
+            0.023043177452096598,
+            0.8645413601588386,
+            3.362228497643681
+          ],
+          "metrics": {
+            "WER": {
+              "delta": -1.780206689376237e-05,
+              "conditional_95_interval": [
+                -0.0016524733048913945,
+                0.0015980458898860166
+              ],
+              "descriptive_adverse_signal": false
+            },
+            "SIM": {
+              "delta": -0.00025580964032925714,
+              "conditional_95_interval": [
+                -0.0006515746580108122,
+                0.00012544657140240047
+              ],
+              "descriptive_adverse_signal": false
+            },
+            "UTMOS": {
+              "delta": -0.00019383408567484362,
+              "conditional_95_interval": [
+                -0.0005392346987683431,
+                0.00014940865849163404
+              ],
+              "descriptive_adverse_signal": false
+            }
+          }
+        },
+        "original-pr-three-services": {
+          "historical_source_sha256": [
+            "8f0b09c78ec738c11620aa59d66f235da7bfdd109ffa50cedcc0371fbe9d1c1c",
+            "224edb96d0338ec40671532d8825016d4cfeee234e6fe2f52444d39561019067",
+            "e2f863d4dc9c1caa00285360c36b7bd2ade0b42b3a8573e977e510bc0c2f3eb6"
+          ],
+          "historical_means": [
+            0.023821986571898362,
+            0.8644156418740742,
+            3.3620199676529983
+          ],
+          "metrics": {
+            "WER": {
+              "delta": -0.0007966111866955292,
+              "conditional_95_interval": [
+                -0.0023654608922031584,
+                0.0007338737766262636
+              ],
+              "descriptive_adverse_signal": false
+            },
+            "SIM": {
+              "delta": -0.00013009135556571623,
+              "conditional_95_interval": [
+                -0.0005597557653399073,
+                0.0002666670409049458
+              ],
+              "descriptive_adverse_signal": false
+            },
+            "UTMOS": {
+              "delta": 1.4695905002895363e-05,
+              "conditional_95_interval": [
+                -0.00033967226889786774,
+                0.0003673512324252575
+              ],
+              "descriptive_adverse_signal": false
+            }
+          }
+        }
+      }
+    },
+    "h200-recovered": {
+      "source_sha256": "ac53483e9745d6a32108d9e99364a5b33ace4979afde6b12d73da793a65e2237",
+      "count": 1088,
+      "means": {
+        "WER": 0.023275593756373378,
+        "SIM": 0.8642423529835308,
+        "UTMOS": 3.3623259363367275
+      },
+      "comparisons": {
+        "historical-auto-four-replicas": {
+          "historical_source_sha256": [
+            "80ef4196dacff9623fe3595209b92be8001a204530288d305e37406dd7bbd63f"
+          ],
+          "historical_means": [
+            0.023356989117011194,
+            0.8641746600761133,
+            3.3622517956092075
+          ],
+          "metrics": {
+            "WER": {
+              "delta": -8.139536063781417e-05,
+              "conditional_95_interval": [
+                -0.0027907286386751368,
+                0.0023143114333341423
+              ],
+              "descriptive_adverse_signal": false
+            },
+            "SIM": {
+              "delta": 6.769290741752175e-05,
+              "conditional_95_interval": [
+                -0.00042303659651866726,
+                0.0006015700698994533
+              ],
+              "descriptive_adverse_signal": false
+            },
+            "UTMOS": {
+              "delta": 7.414072751998901e-05,
+              "conditional_95_interval": [
+                -0.0003431327860145008,
+                0.00047274652101537756
+              ],
+              "descriptive_adverse_signal": false
+            }
+          }
+        },
+        "historical-turn-two-services": {
+          "historical_source_sha256": [
+            "c06a184190e1991c5c00da109499525f18f4fe260c28048f1513d391564e977e",
+            "98e07988debb8f06b72e8fcb872d50afc1a25851b43afcfd5ef89ced76e70d65"
+          ],
+          "historical_means": [
+            0.02292353157559789,
+            0.8643659170004813,
+            3.362083009279826
+          ],
+          "metrics": {
+            "WER": {
+              "delta": 0.00035206218077550117,
+              "conditional_95_interval": [
+                -0.0016348044242468955,
+                0.002393943762937753
+              ],
+              "descriptive_adverse_signal": false
+            },
+            "SIM": {
+              "delta": -0.00012356401695048108,
+              "conditional_95_interval": [
+                -0.0005502505433362196,
+                0.00029231790549066986
+              ],
+              "descriptive_adverse_signal": false
+            },
+            "UTMOS": {
+              "delta": 0.00024292705690159518,
+              "conditional_95_interval": [
+                -0.00011969632195199237,
+                0.0005975609836990341
+              ],
+              "descriptive_adverse_signal": false
+            }
+          }
+        },
+        "original-main-three-services": {
+          "historical_source_sha256": [
+            "83da0965e365cd2e0121f98fac9ef41dc802728921106b1cffb4434d9f35d92f",
+            "480f6110b717e6af4b08ed55496f0eaa16b0d00dd03a5ac80c0fa18c10d8fdca",
+            "752d8b992db08d79a708fbad7d405fbbd156740d6ef51cbff0b6d1deab07b747"
+          ],
+          "historical_means": [
+            0.023043177452096598,
+            0.8645413601588386,
+            3.362228497643681
+          ],
+          "metrics": {
+            "WER": {
+              "delta": 0.00023241630427679177,
+              "conditional_95_interval": [
+                -0.0014425451690230138,
+                0.0019213188474447658
+              ],
+              "descriptive_adverse_signal": false
+            },
+            "SIM": {
+              "delta": -0.0002990071753076469,
+              "conditional_95_interval": [
+                -0.0006873323463414807,
+                0.00010817035411795088
+              ],
+              "descriptive_adverse_signal": false
+            },
+            "UTMOS": {
+              "delta": 9.743869304657309e-05,
+              "conditional_95_interval": [
+                -0.00024244698202784191,
+                0.0004292181747801209
+              ],
+              "descriptive_adverse_signal": false
+            }
+          }
+        },
+        "original-pr-three-services": {
+          "historical_source_sha256": [
+            "8f0b09c78ec738c11620aa59d66f235da7bfdd109ffa50cedcc0371fbe9d1c1c",
+            "224edb96d0338ec40671532d8825016d4cfeee234e6fe2f52444d39561019067",
+            "e2f863d4dc9c1caa00285360c36b7bd2ade0b42b3a8573e977e510bc0c2f3eb6"
+          ],
+          "historical_means": [
+            0.023821986571898362,
+            0.8644156418740742,
+            3.3620199676529983
+          ],
+          "metrics": {
+            "WER": {
+              "delta": -0.000546392815524975,
+              "conditional_95_interval": [
+                -0.0022860558460645526,
+                0.0011916040572103102
+              ],
+              "descriptive_adverse_signal": false
+            },
+            "SIM": {
+              "delta": -0.00017328889054410597,
+              "conditional_95_interval": [
+                -0.0005612054401460829,
+                0.00020300150648051531
+              ],
+              "descriptive_adverse_signal": false
+            },
+            "UTMOS": {
+              "delta": 0.0003059686837243121,
+              "conditional_95_interval": [
+                -2.4836716771706188e-05,
+                0.000627531374202059
+              ],
+              "descriptive_adverse_signal": false
+            }
+          }
+        }
+      }
+    }
+  }
+}

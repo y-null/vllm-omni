@@ -1,0 +1,5 @@
+{
+  "outgoing_head": "14074e94618ef98ae00ffac692273680aceb03fe",
+  "frozen_benchmark_head": "bed37e268ad541f5d5bf1e3e67d1206aa6799640",
+  "scope": "New detached worktree for committed CPU checks; running benchmark worktree remains frozen and clean."
+}

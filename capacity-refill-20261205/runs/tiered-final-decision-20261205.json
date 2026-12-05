@@ -1,0 +1,9 @@
+{
+  "registered": "2026-12-05T22:12:43.266453",
+  "status": "Candidate for final acceptance, not adopted. NativeC16 constrained-memory and fullquality checks required.",
+  "replicas": 3,
+  "source": "bed37e268ad541f5d5bf1e3e67d1206aa6799640",
+  "reason": "C64 mean .442677 vs two-replica .462705. Three-replica nativeC8 screen has16/16 valid metrics and audio; two-replica nativeC8 is anomalous: only8 audio and6 busy/stall metrics plus Stage0 release timeouts. The .91586 six-sample stall is NOT directly comparable to .18066 sixteen-sample result. Two-replica nativeC16 subsequently has16/16 metrics and stall .211704, so nativeC8 anomaly is not proven a replica-count cause. Select faster3candidate, require fresh native16 and fullquality before adoption.",
+  "tradeoff": "Two replicas have morememory headroom and better C1/C64 TTFP; three-replica C64 and nativeC8 screen safer to accept after finalvalidation. Not a globaloptimum claim.",
+  "unchanged": "chunk25,left3,CFM5,micro4;seqcaps64;fixed8/4GiBKV;no regularcap16;refill omittedFalse"
+}

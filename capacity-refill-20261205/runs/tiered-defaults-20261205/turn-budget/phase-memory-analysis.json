@@ -1,0 +1,26 @@
+[
+  {
+    "phase": "c1.json",
+    "sampled_peak_MiB": 55248.0
+  },
+  {
+    "phase": "c4.json",
+    "sampled_peak_MiB": 55360.0
+  },
+  {
+    "phase": "c16.json",
+    "sampled_peak_MiB": 58568.0
+  },
+  {
+    "phase": "c32.json",
+    "sampled_peak_MiB": 63288.0
+  },
+  {
+    "phase": "c64-r1.json",
+    "sampled_peak_MiB": 71316.0
+  },
+  {
+    "phase": "c64-r2.json",
+    "sampled_peak_MiB": 71518.0
+  }
+]

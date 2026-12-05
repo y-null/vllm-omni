@@ -1,0 +1,13 @@
+base_config: ${FINAL_REPO}/vllm_omni/deploy/minicpmo_4_5_turn.yaml
+duplex_session:
+  collect_stats: true
+  max_sessions: 16
+platforms:
+  cuda:
+    stages:
+    - additional_config:
+        ar_prefill_admission_max_wait_ms: 100
+        ar_prefill_admission_min_batch: 4
+        minicpmo_talker_refill_coalesce: false
+      max_num_seqs: 16
+      stage_id: 1

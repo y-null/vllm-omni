@@ -1,0 +1,9 @@
+{
+  "time": "2026-12-05T21:57:50.619622",
+  "failures": [
+    {
+      "label": "duplex-budget",
+      "error": "AssertionError(('pressure budget not established', 81601.0))"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+base_config: ${FINAL_REPO}/vllm_omni/deploy/minicpmo_4_5_turn.yaml
+duplex_session:
+  collect_stats: true
+  max_sessions: 16

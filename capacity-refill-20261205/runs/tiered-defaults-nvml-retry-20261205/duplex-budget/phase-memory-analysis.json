@@ -1,0 +1,34 @@
+[
+  {
+    "phase": "c1.json",
+    "sampled_peak_MiB": 53412.0
+  },
+  {
+    "phase": "c4.json",
+    "sampled_peak_MiB": 53842.0
+  },
+  {
+    "phase": "c16.json",
+    "sampled_peak_MiB": 57822.0
+  },
+  {
+    "phase": "c32.json",
+    "sampled_peak_MiB": 61796.0
+  },
+  {
+    "phase": "c64-r1.json",
+    "sampled_peak_MiB": 67636.0
+  },
+  {
+    "phase": "c64-r2.json",
+    "sampled_peak_MiB": 68192.0
+  },
+  {
+    "phase": "duplex-c8-n16.json",
+    "sampled_peak_MiB": 69850.0
+  },
+  {
+    "phase": "duplex-c16-n16.json",
+    "sampled_peak_MiB": 71064.0
+  }
+]

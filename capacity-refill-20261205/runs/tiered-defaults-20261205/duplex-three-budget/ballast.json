@@ -1,0 +1,12 @@
+{
+  "cuda_total_MiB": 143166.8125,
+  "nvml_total_MiB": 143771.0,
+  "nvml_used_before_helper_MiB": 57375.0,
+  "nvml_used_after_context_MiB": 57899.0,
+  "free_before_MiB": 85268.6875,
+  "free_after_MiB": 23020.6875,
+  "allocated_MiB": 62247.0,
+  "helper_overhead_MiB": 524.0,
+  "requested_effective_capacity_MiB": 81000,
+  "scope": "NVML-calibrated available-memory pressure after native startup; physical GPU remains L20X, not H100/H200 performance or startup emulation."
+}

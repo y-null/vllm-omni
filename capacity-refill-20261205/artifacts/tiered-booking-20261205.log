@@ -1,0 +1,16 @@
+Reserved 1 GPU(s): [1] for command execution (timeout: 2h 30m 0s)
+Released automatically if no GPU usage is detected for 30m
+duplex-budget FAILED AssertionError(('pressure budget not established', 81601.0))
+duplex-three-budget completed
+turn-budget completed
+h200-profile completed
+refill-off-c16 completed
+refill-on-c16 completed
+Traceback (most recent call last):
+  File "${RUN_ROOT}/scripts/tiered_validation_20261205.py", line 121, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "${RUN_ROOT}/scripts/tiered_validation_20261205.py", line 119, in main
+    if failures:raise RuntimeError(failures)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: [{'label': 'duplex-budget', 'error': "AssertionError(('pressure budget not established', 81601.0))"}]

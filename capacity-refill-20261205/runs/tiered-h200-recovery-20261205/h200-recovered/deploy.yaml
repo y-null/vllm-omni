@@ -1,0 +1,8 @@
+base_config: ${FINAL_REPO}/vllm_omni/deploy/minicpmo_4_5_duplex_h200.yaml
+connectors:
+  connector_of_shared_memory:
+    extra:
+      code2wav_bfloat16_attention_cache: false
+duplex_session:
+  collect_stats: true
+  max_sessions: 16

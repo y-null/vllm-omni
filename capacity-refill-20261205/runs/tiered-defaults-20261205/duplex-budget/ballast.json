@@ -1,0 +1,9 @@
+{
+  "total_MiB": 143166.8125,
+  "free_before_MiB": 90127.625,
+  "free_after_MiB": 28481.625,
+  "allocated_MiB": 61643.625,
+  "helper_overhead_MiB": 523.1875,
+  "requested_effective_capacity_MiB": 81000.0,
+  "scope": "Available-memory pressure after native startup; physical GPU remains L20X, not H100/H200 performance or startup emulation."
+}

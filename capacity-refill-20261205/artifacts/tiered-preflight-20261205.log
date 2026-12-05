@@ -1,0 +1,16 @@
+${FINAL_REPO}/vllm_omni/version.py:55: RuntimeWarning: vLLM and vLLM-Omni appear to have mismatched major/minor versions:
+ --> vLLM-Omni version 0.1.dev2892+g3204a0b2a
+ --> vLLM version 0.34.0
+This will likely cause compatibility issues.
+  warn_if_misaligned_vllm_version()
+W1205 20:34:54.777000 1176657 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1205 20:34:54.778000 1176657 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1205 20:34:54.778000 1176657 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+W1205 20:35:32.117000 1176657 torch/utils/cpp_extension.py:183] No CUDA runtime is found, using CUDA_HOME='/usr/local/cuda'
+duplex-budget replicas 2 talker cap 64 pressure True
+duplex-three-budget replicas 3 talker cap 64 pressure True
+turn-budget replicas 4 talker cap 64 pressure True
+h200-profile replicas 4 talker cap 64 pressure False
+refill-off-c16 replicas 4 talker cap 16 pressure False
+refill-on-c16 replicas 4 talker cap 16 pressure False
+refill pair exactly one effective leaf [{'path': '.stages.1.engine_extras.additional_config.minicpmo_talker_refill_coalesce', 'off': False, 'on': True}]
