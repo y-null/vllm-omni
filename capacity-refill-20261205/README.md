@@ -71,7 +71,26 @@ Final duplex3:1088 scored, WER2.3025375%, SIM0.86428555, UTMOS3.36203466. Correc
 
 Saved vectors are compared to prior automatic4, prior turn2 services, original main3 and original PR3 services; all24 paired-utterance descriptive95% intervals span zero.5000 bootstrap draws, seed42, historical repeats averaged per utterance first. This is not service-level uncertainty, multiple-testing-adjusted inference, equivalence or human listening. Earlier adverse/follow-up results remain in the parent evidence. See `runs/tiered-quality-historical-comparison-20261205.json` and the analysis script. WavLM is a proxy, not the official UniSpeech SV checkpoint.
 
-Raw final full-set WAVs are retained locally but omitted from this text export. H200 small32 and full1088 shared save names; intermediate32 WAVs were overwritten, explicitly marked unavailable in quality-audio-provenance.json. Their score JSON remains independent; do not use later full WAVs as the pre-screen originals. Final1088 WAVs/scores remain intact.
+All final full-set WAVs remain locally retained; the eight-sample subset below is included without audio editing or resampling. H200 small32 and full1088 shared save names; intermediate32 WAVs were overwritten, explicitly marked unavailable in quality-audio-provenance.json. Their score JSON remains independent; do not use later full WAVs as the pre-screen originals. Final1088 WAVs/scores remain intact.
+
+## Actual generated HTTP PCM
+
+Eight deterministic post-run selections from the two full-quality HTTP endpoints: first, last, highest WER, lowest SIM (first row on ties). These are actual generated24kHz mono16-bit WAVs, not reference recordings, timed-pass audio, newly generated demonstrations or native-duplex PCM. Exact target/ASR text, utterance IDs, scores, file hashes and source-quality hashes are in [samples.json](audio/samples.json). Worst examples are intentionally retained.
+
+| Endpoint | Role | WAV | WER | SIM |
+| --- | --- | --- | ---: | ---: |
+| duplex-three-final | first | [audio](audio/duplex-three-final/first.wav) | 0.000000 | 0.852505 |
+| duplex-three-final | last | [audio](audio/duplex-three-final/last.wav) | 0.000000 | 0.821259 |
+| duplex-three-final | worst-wer | [audio](audio/duplex-three-final/worst-wer.wav) | 0.500000 | 0.771057 |
+| duplex-three-final | lowest-sim | [audio](audio/duplex-three-final/lowest-sim.wav) | 0.000000 | 0.554508 |
+| h200-recovered | first | [audio](audio/h200-recovered/first.wav) | 0.000000 | 0.846436 |
+| h200-recovered | last | [audio](audio/h200-recovered/last.wav) | 0.000000 | 0.819551 |
+| h200-recovered | worst-wer | [audio](audio/h200-recovered/worst-wer.wav) | 0.750000 | 0.800572 |
+| h200-recovered | lowest-sim | [audio](audio/h200-recovered/lowest-sim.wav) | 0.000000 | 0.558116 |
+
+This round's native probes retained text/chunks metadata and statistics, not PCM recordings. They establish completion/statistic coverage only. Older native output/continuity examples remain historical representatives, not audio from the new3/H200 endpoints. No new listening/continuity quality claim is made.
+
+Selected-audio transport SHA256:ffdd136b23e873a0366486560cc66dd4aad5afd65bc986de79e7fd293e024c2c. The eight WAVs are byte-for-byte copies of their existing generated files; no GPU/model run was added.
 
 ## Reproduction and integrity
 

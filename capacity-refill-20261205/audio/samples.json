@@ -1,0 +1,193 @@
+{
+  "scope": "Actual generated HTTP full-quality-run PCM, not reference audio, timed-pass recordings or native-duplex PCM. Deterministic post-run first/last/highest-WER/lowest-SIM selection; no new generation, editing, resampling or rescoring. Worst cases intentionally retained.",
+  "selection": "Input-order first/last; maxWER and minSIM choose first matching row on ties. Four roles per endpoint; overlapping roles, if any, remain explicitly identified.",
+  "model_source": "bed37e268ad541f5d5bf1e3e67d1206aa6799640",
+  "outgoing_source": "14074e94618ef98ae00ffac692273680aceb03fe",
+  "measured_hardware": "L20X SM8.9, one GPU; profile name H200 is not physical H200 qualification",
+  "samples": [
+    {
+      "endpoint": "duplex-three-final",
+      "role": "first",
+      "input_index": 0,
+      "utterance_id": "common_voice_en_10119832-common_voice_en_10119840",
+      "file": "audio/duplex-three-final/first.wav",
+      "sha256": "8224b44ee44ccccc4b4241a9d169331f7cccb650b8c25cb5aa54f2cb9f6e27d1",
+      "format": {
+        "sample_rate_hz": 24000,
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "frames": 65280
+      },
+      "duration_s": 2.72,
+      "reference_text": "Get the trust fund to the bank early.",
+      "asr_text": "Get the trust fund to the bank early.",
+      "WER": 0.0,
+      "SIM": 0.8525052666664124,
+      "UTMOS": 3.3079235553741455,
+      "source_quality_json": "runs/tiered-final-validation-20261205/final-budget/quality-n1088.json",
+      "source_quality_original_sha256": "c57fb3fd5c13e23e8f4fcd6f9049f26483a3c91bd54e0af361bb8bc22838e589",
+      "source_quality_published_sha256": "7802a57cf5fe1e6845d0915628644c6571fe02915fd77ab1eab21db189ae8965"
+    },
+    {
+      "endpoint": "duplex-three-final",
+      "role": "last",
+      "input_index": 1087,
+      "utterance_id": "common_voice_en_96260-common_voice_en_96263",
+      "file": "audio/duplex-three-final/last.wav",
+      "sha256": "4295290fad2b8ac4292743d03065cbbe790ced9804c240efae31c2909e832936",
+      "format": {
+        "sample_rate_hz": 24000,
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "frames": 78720
+      },
+      "duration_s": 3.28,
+      "reference_text": "He got up early with the idea of finding it.",
+      "asr_text": "He got up early with the idea of finding it.",
+      "WER": 0.0,
+      "SIM": 0.821259081363678,
+      "UTMOS": 3.3409416675567627,
+      "source_quality_json": "runs/tiered-final-validation-20261205/final-budget/quality-n1088.json",
+      "source_quality_original_sha256": "c57fb3fd5c13e23e8f4fcd6f9049f26483a3c91bd54e0af361bb8bc22838e589",
+      "source_quality_published_sha256": "7802a57cf5fe1e6845d0915628644c6571fe02915fd77ab1eab21db189ae8965"
+    },
+    {
+      "endpoint": "duplex-three-final",
+      "role": "worst-wer",
+      "input_index": 139,
+      "utterance_id": "common_voice_en_18229682-common_voice_en_18229679",
+      "file": "audio/duplex-three-final/worst-wer.wav",
+      "sha256": "c488c83bb9e1c6199a1ba16a7c98db591c384f05f9ccbcc6fb7679d797a4ee0d",
+      "format": {
+        "sample_rate_hz": 24000,
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "frames": 54720
+      },
+      "duration_s": 2.28,
+      "reference_text": "Rated M for mature.",
+      "asr_text": "He Yanem for Mature",
+      "WER": 0.5,
+      "SIM": 0.7710566520690918,
+      "UTMOS": 3.278874635696411,
+      "source_quality_json": "runs/tiered-final-validation-20261205/final-budget/quality-n1088.json",
+      "source_quality_original_sha256": "c57fb3fd5c13e23e8f4fcd6f9049f26483a3c91bd54e0af361bb8bc22838e589",
+      "source_quality_published_sha256": "7802a57cf5fe1e6845d0915628644c6571fe02915fd77ab1eab21db189ae8965"
+    },
+    {
+      "endpoint": "duplex-three-final",
+      "role": "lowest-sim",
+      "input_index": 150,
+      "utterance_id": "common_voice_en_18466098-common_voice_en_18466097",
+      "file": "audio/duplex-three-final/lowest-sim.wav",
+      "sha256": "8eb605d73d6079d9921f4e09e28944adb2bb95a0e1421a88a57628d1ea5fa987",
+      "format": {
+        "sample_rate_hz": 24000,
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "frames": 50880
+      },
+      "duration_s": 2.12,
+      "reference_text": "Not a thing.",
+      "asr_text": "Not a thing.",
+      "WER": 0.0,
+      "SIM": 0.5545076131820679,
+      "UTMOS": 3.2633814811706543,
+      "source_quality_json": "runs/tiered-final-validation-20261205/final-budget/quality-n1088.json",
+      "source_quality_original_sha256": "c57fb3fd5c13e23e8f4fcd6f9049f26483a3c91bd54e0af361bb8bc22838e589",
+      "source_quality_published_sha256": "7802a57cf5fe1e6845d0915628644c6571fe02915fd77ab1eab21db189ae8965"
+    },
+    {
+      "endpoint": "h200-recovered",
+      "role": "first",
+      "input_index": 0,
+      "utterance_id": "common_voice_en_10119832-common_voice_en_10119840",
+      "file": "audio/h200-recovered/first.wav",
+      "sha256": "2e1c63b7b18f8fae2ce531ddcd29a275f939be8dbbf1903052ebd6d699476dbf",
+      "format": {
+        "sample_rate_hz": 24000,
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "frames": 65280
+      },
+      "duration_s": 2.72,
+      "reference_text": "Get the trust fund to the bank early.",
+      "asr_text": "Get the trust fund to the bank early.",
+      "WER": 0.0,
+      "SIM": 0.8464362025260925,
+      "UTMOS": 3.3084959983825684,
+      "source_quality_json": "runs/tiered-h200-recovery-20261205/h200-recovered/quality-n1088.json",
+      "source_quality_original_sha256": "ac53483e9745d6a32108d9e99364a5b33ace4979afde6b12d73da793a65e2237",
+      "source_quality_published_sha256": "c16df8019c9ade89e159dc26a95fd5b03c92080770df6d81ec3aedeb9c11ec53"
+    },
+    {
+      "endpoint": "h200-recovered",
+      "role": "last",
+      "input_index": 1087,
+      "utterance_id": "common_voice_en_96260-common_voice_en_96263",
+      "file": "audio/h200-recovered/last.wav",
+      "sha256": "837d5fa88f64c70563fe14d927cb593b1da8d11bb277a5c5ae64ec079b9c9737",
+      "format": {
+        "sample_rate_hz": 24000,
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "frames": 83520
+      },
+      "duration_s": 3.48,
+      "reference_text": "He got up early with the idea of finding it.",
+      "asr_text": "He got up early with the idea of finding it.",
+      "WER": 0.0,
+      "SIM": 0.8195505142211914,
+      "UTMOS": 3.3505868911743164,
+      "source_quality_json": "runs/tiered-h200-recovery-20261205/h200-recovered/quality-n1088.json",
+      "source_quality_original_sha256": "ac53483e9745d6a32108d9e99364a5b33ace4979afde6b12d73da793a65e2237",
+      "source_quality_published_sha256": "c16df8019c9ade89e159dc26a95fd5b03c92080770df6d81ec3aedeb9c11ec53"
+    },
+    {
+      "endpoint": "h200-recovered",
+      "role": "worst-wer",
+      "input_index": 139,
+      "utterance_id": "common_voice_en_18229682-common_voice_en_18229679",
+      "file": "audio/h200-recovered/worst-wer.wav",
+      "sha256": "4b934f7e923c892a3ea6c564ad2f251e9c09e115efc73ec956bf99bedb533995",
+      "format": {
+        "sample_rate_hz": 24000,
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "frames": 54720
+      },
+      "duration_s": 2.28,
+      "reference_text": "Rated M for mature.",
+      "asr_text": "He Yin Em for Mature",
+      "WER": 0.75,
+      "SIM": 0.8005719184875488,
+      "UTMOS": 3.279232978820801,
+      "source_quality_json": "runs/tiered-h200-recovery-20261205/h200-recovered/quality-n1088.json",
+      "source_quality_original_sha256": "ac53483e9745d6a32108d9e99364a5b33ace4979afde6b12d73da793a65e2237",
+      "source_quality_published_sha256": "c16df8019c9ade89e159dc26a95fd5b03c92080770df6d81ec3aedeb9c11ec53"
+    },
+    {
+      "endpoint": "h200-recovered",
+      "role": "lowest-sim",
+      "input_index": 150,
+      "utterance_id": "common_voice_en_18466098-common_voice_en_18466097",
+      "file": "audio/h200-recovered/lowest-sim.wav",
+      "sha256": "cb1fe43bc0686369a177e8f1ca3c0195df2896bb20bc9349e8e997ff6f86c50c",
+      "format": {
+        "sample_rate_hz": 24000,
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "frames": 50880
+      },
+      "duration_s": 2.12,
+      "reference_text": "Not a thing.",
+      "asr_text": "Not a thing.",
+      "WER": 0.0,
+      "SIM": 0.5581156015396118,
+      "UTMOS": 3.2637181282043457,
+      "source_quality_json": "runs/tiered-h200-recovery-20261205/h200-recovered/quality-n1088.json",
+      "source_quality_original_sha256": "ac53483e9745d6a32108d9e99364a5b33ace4979afde6b12d73da793a65e2237",
+      "source_quality_published_sha256": "c16df8019c9ade89e159dc26a95fd5b03c92080770df6d81ec3aedeb9c11ec53"
+    }
+  ]
+}
