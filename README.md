@@ -31,3 +31,21 @@ The separate question-audio warmup row failed dataset parsing before serving
 a request. The two measured rows passed, and the emitted frames and terminal
 events were verified for every audible response. The timing includes eligible
 first-use work and is not a steady-state or 66-case estimate.
+
+## Shipped default deployment smoke
+
+`default-deploy-smoke.zip` records separate C2 and C8 Soundtrack smoke cases
+with the standard single-card Ascend deployment. Both cases use the shipped
+YAML and its inherited base. The server sets the session cap to eight and
+enables statistics. No feature flags are overridden. The client records PCM
+and terminal events.
+
+The manifest binds the measurements to their source revision and identifies
+the final follow-up revision tested with the graph capability and eager
+guards. The standard smoke deployment runs both affected stages with
+`enforce_eager: false`. The resolvable deployment flags and its active
+per-device graph APIs use the same enabled branch with the guards.
+
+The raw timing and audio from these small smoke cases describe successful
+default serving. They do not compare default latency to a matched baseline.
+The earlier pair archive contains the baseline and enabled C2 measurement.
