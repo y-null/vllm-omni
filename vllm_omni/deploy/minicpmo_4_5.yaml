@@ -254,6 +254,13 @@ platforms:
     model_runner: v2
     stages:
       - stage_id: 0
+        hf_overrides:
+          duplex_audio_encoder_batching: true
+          duplex_bf16_vision_preprocess: true
+          duplex_pack_prompt_handoff: true
+          duplex_vision_cpu_workers: 8
+          duplex_vision_early_cpu: true
+          duplex_zero_fbank: true
         # Keep the three stages' concurrency caps aligned so the top tier is
         # not gated by a single stage.
         max_num_seqs: 8
