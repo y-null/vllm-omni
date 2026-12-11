@@ -307,13 +307,25 @@ class NPUOmniARModelRunner(NPUOmniV2RunnerMixin, OmniARModelRunner, NPUModelRunn
         if excluded_op and getattr(getattr(cfg, "model_config", None), "model_stage", None) == "tts":
             from vllm_ascend.compilation import compiler_interface
 
-            set_blacklist = compiler_interface._set_static_kernel_blacklist
+            # Older vllm_ascend builds do not expose the static-kernel blacklist
+            # hook. Without it the excluded op simply keeps whatever the stock
+            # blacklist says, which is the behaviour that build already has, so
+            # warn and continue instead of failing stage 1 at import time.
+            set_blacklist = getattr(compiler_interface, "_set_static_kernel_blacklist", None)
+            if set_blacklist is None:
+                logger.warning(
+                    "MINICPMO_TALKER_STATIC_EXCLUDED_OP=%s requested but this "
+                    "vllm_ascend has no _set_static_kernel_blacklist; keeping the "
+                    "stock Talker static-kernel path",
+                    excluded_op,
+                )
+            else:
 
-            def set_talker_blacklist(blacklist):
-                set_blacklist([*blacklist, excluded_op])
-                logger.info("MiniCPM-o Talker static kernel keeps %s on the default path", excluded_op)
+                def set_talker_blacklist(blacklist):
+                    set_blacklist([*blacklist, excluded_op])
+                    logger.info("MiniCPM-o Talker static kernel keeps %s on the default path", excluded_op)
 
-            compiler_interface._set_static_kernel_blacklist = set_talker_blacklist
+                compiler_interface._set_static_kernel_blacklist = set_talker_blacklist
         if (
             any("MiniCPMO45" in str(a) for a in architectures)
             and os.environ.get("VLLM_OMNI_STATIC_SHAPE_V2", "1") == "1"
