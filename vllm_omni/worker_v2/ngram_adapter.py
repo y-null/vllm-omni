@@ -58,7 +58,10 @@ class _SchedulerNgramSpeculator:
     num_extra_query_per_req = 0
 
     # The scheduler tracks request state and context limits for this proposer.
-    def add_request(self, req_index: int) -> None:
+    def add_request(self, req_index: int, *args: Any, **kwargs: Any) -> None:
+        # vLLM 0.35's model runner passes (req_index, new_req_data) while older
+        # builds passed only req_index. This adapter tracks no state, so accept
+        # and ignore the extra argument on either signature.
         pass
 
     def on_requests_finished(self, finished_req_ids: set[str]) -> None:
