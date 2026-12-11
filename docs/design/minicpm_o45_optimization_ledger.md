@@ -91,14 +91,42 @@ ccb8246ef  (0.34 基线)
   挂载 `/models/MiniCPM-o-4_5`，分支 `bench034`（= 本 0.34 分支），vllm 0.34.0，8 NPU 可见
 - 预约方式已打通：`npu run --gpus N` → 设 `ASCEND_RT_VISIBLE_DEVICES` → 传入容器
 - **仓库 NPU 默认布局是三 stage 同卡**（`minicpmo_4_5.yaml` 的 npu 段自注释为
-  "single-card co-location budget"），与 L20X 上被证明最差的布局一致
-- **端到端 duplex RTF 尚未在昇腾上测出**
+  "single-card co-location budget"）
+
+### 昇腾侧的官方基准与布局
+
+评测口径不是自制的，仓库里已有：`tests/dfx/perf/tests/test_minicpmo_4_5_omni_duplex_eval.json`，
+mark 为 `npu: A3 / num_cards: 2`，C1 取 15 条、C8 取 120 条，`duplex_eval_split: PR_correction`、
+`duplex_eval_mix: question`，数据集 `omni-duplex-eval`。
+
+该 test 的 server `update` 给出同卡三 stage 的**正确显存切分**：
+
+| 键 | 值 |
+| --- | --- |
+| `duplex_session.max_sessions` | 8 |
+| `platforms.npu.stages.2.num_replicas` | 2 |
+| `platforms.npu.stages.2.devices` | `"0,0"` |
+| `platforms.npu.stages.2.gpu_memory_utilization` | **0.11** |
+
+主 yaml 的 npu stage2 是 0.22。用 0.22 在同卡上起三 stage 会 OOM
+（`LLM stage-2 replica-0 exited before READY`）；官方基准给 0.11 正是为了在同一张
+60 GiB 卡上同时容纳 Thinker 的 KV、Talker 与 Code2Wav 的两个副本。**这不是布局问题，
+是显存预算问题**——早前把它归因为"同卡不可行"是错的。
+
+官方另有多卡 profile `minicpmo_4_5_2device.yaml`：Thinker 独占一张，Talker 与 Code2Wav
+各 2 副本跨两张卡，并带一批昇腾专用开关（`minicpmo_talker_compact_decode`、
+`fused_decode`、`hybrid_context`、`wide_graph_capacity: 256`、
+`MINICPMO_NPU_KSTEP_SKIP_TERMINAL_TAIL=1`）。
+
+其中 `MINICPMO_NPU_KSTEP_SKIP_TERMINAL_TAIL`（`worker/talker_multiframe.py:266`）就是
+turn-end 的正确解法：整批停止后跳过剩余帧的图重放，走 `terminal_kstep_tail`。早前在
+L20X 上试图自己实现 device 端 drain 是重复劳动，0.34 的 NPU 路径已经做了。
 
 ### 待办
 
-1. 在 910B1 上测出同卡基线的 C1/C8 duplex RTF
-2. 给昇腾加多卡 profile（每 stage 一卡），对照测试
-3. 两项都带 WER，确认精度
+1. 按官方 test 参数（2 卡、stage2 双副本 0.11）测出 910B1 上的 C1/C8 duplex RTF
+2. 用 `minicpmo_4_5_2device.yaml` 对照，确认多卡是否优于同卡
+3. 两项都带 WER
 
 ## 六、操作规范（本清单的合规要求）
 
