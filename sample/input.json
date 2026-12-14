@@ -1,0 +1,42 @@
+{
+  "dataset": "zhaochenyang20/seed-tts-eval",
+  "id": "common_voice_en_10119832-common_voice_en_10119840",
+  "reference": "en/prompt-wavs/common_voice_en_10119832.wav",
+  "payload": {
+    "model": "openbmb/MiniCPM-o-4_5",
+    "messages": [
+      {
+        "role": "system",
+        "content": [
+          {
+            "type": "text",
+            "text": "You are Qwen, a virtual human capable of generating text and speech. Read the user message aloud verbatim. Output exactly the user message."
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "Get the trust fund to the bank early."
+          }
+        ]
+      }
+    ],
+    "modalities": [
+      "text",
+      "audio"
+    ],
+    "stream": true,
+    "max_tokens": 256,
+    "temperature": 0,
+    "chat_template_kwargs": {
+      "enable_thinking": false,
+      "use_tts_template": true
+    },
+    "ref_text": "We asked over twenty different people, and they all said it was his.",
+    "language": "English",
+    "task_type": "Base"
+  }
+}

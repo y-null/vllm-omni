@@ -1,0 +1,22 @@
+tests/platforms/npu/test_minicpmo_long_prefill.py::test_talker_static_kernel_blacklist_is_idempotent --- Running test: test_talker_static_kernel_blacklist_is_idempotent
+tests/platforms/npu/test_minicpmo_long_prefill.py::test_talker_static_kernel_blacklist_extends_runtime_tuple --- Running test: test_talker_static_kernel_blacklist_extends_runtime_tuple
+tests/platforms/npu/test_minicpmo_long_prefill.py::test_talker_static_kernel_blacklist_reaches_runtime --- Running test: test_talker_static_kernel_blacklist_reaches_runtime
+tests/platforms/npu/test_minicpmo_long_prefill.py::test_talker_static_kernel_blacklist_is_noop_without_supported_contract --- Running test: test_talker_static_kernel_blacklist_is_noop_without_supported_contract
+======================= 61 passed, 19 warnings in 26.80s =======================
+36 passed, 4 warnings in 1.26s
+(StageEngineCoreProc_stage1_replica1 pid=8009) INFO 12-14 09:18:42 [minicpmo_runner.py:103] MiniCPM-o Talker static kernel keeps ScatterPaKvCache on the default path
+(StageEngineCoreProc_stage1_replica0 pid=11138) INFO 12-14 09:23:10 [minicpmo_runner.py:103] MiniCPM-o Talker static kernel keeps ScatterPaKvCache on the default path
+OmniServer started successfully
+Successful requests:                     32        
+Failed requests:                         0         
+[baseline-check] WARNING SKIP: No matching baseline for hardware '910B'; available hardware: ['A3']
+Successful requests:                     256       
+Failed requests:                         0         
+[baseline-check] WARNING SKIP: No matching baseline for hardware '910B'; available hardware: ['A3']
+Successful requests:                     512       
+Failed requests:                         0         
+[baseline-check] WARNING SKIP: No matching baseline for hardware '910B'; available hardware: ['A3']
+Successful requests:                     1088      
+Failed requests:                         0         
+[baseline-check] WARNING SKIP: No matching baseline for hardware '910B'; available hardware: []
+================== 2 passed, 4 warnings in 2896.31s (0:48:16) ==================
