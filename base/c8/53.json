@@ -1,0 +1,40 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, it's yellow not white.",
+      "start": 5.0,
+      "end": 8.0
+    },
+    {
+      "sentence": ". And it's short-sleeved, so I guess you're right that it's pretty.",
+      "start": 8.0,
+      "end": 15.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, it's",
+      "current_time": 5.0
+    },
+    {
+      "text": " yellow",
+      "current_time": 6.0
+    },
+    {
+      "text": " not white. And",
+      "current_time": 8.0
+    },
+    {
+      "text": " it's short-sleeved,",
+      "current_time": 10.0
+    },
+    {
+      "text": " so I guess",
+      "current_time": 12.0
+    },
+    {
+      "text": " you're right that it's pretty.",
+      "current_time": 15.0
+    }
+  ]
+}

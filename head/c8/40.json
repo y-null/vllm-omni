@@ -1,0 +1,54 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, no, there are two women dancing in the room.",
+      "start": 32.0,
+      "end": 35.0
+    },
+    {
+      "sentence": ". Then a third woman entered.",
+      "start": 35.0,
+      "end": 36.0
+    },
+    {
+      "sentence": "They're not on the street at all.",
+      "start": 37.0,
+      "end": 38.713
+    },
+    {
+      "sentence": ".",
+      "start": 38.713,
+      "end": 38.713
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, no, there",
+      "current_time": 32.0
+    },
+    {
+      "text": " are two women",
+      "current_time": 33.0
+    },
+    {
+      "text": " dancing in",
+      "current_time": 34.0
+    },
+    {
+      "text": " the room. Then a third",
+      "current_time": 35.0
+    },
+    {
+      "text": " woman entered.",
+      "current_time": 36.0
+    },
+    {
+      "text": " They're not on",
+      "current_time": 37.0
+    },
+    {
+      "text": " the street at all.",
+      "current_time": 38.713
+    }
+  ]
+}

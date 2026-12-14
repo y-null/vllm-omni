@@ -1,0 +1,40 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yeah, it' s very bright and comfortable looking.",
+      "start": 15.0,
+      "end": 18.0
+    },
+    {
+      "sentence": ". I think this color suits him well.",
+      "start": 18.0,
+      "end": 20.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yeah, it'",
+      "current_time": 15.0
+    },
+    {
+      "text": " s very",
+      "current_time": 16.0
+    },
+    {
+      "text": " bright and comfortable",
+      "current_time": 17.0
+    },
+    {
+      "text": " looking. I",
+      "current_time": 18.0
+    },
+    {
+      "text": " think this",
+      "current_time": 19.0
+    },
+    {
+      "text": " color suits him well.",
+      "current_time": 20.0
+    }
+  ]
+}

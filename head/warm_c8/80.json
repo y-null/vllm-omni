@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, they are very focused on their performance.",
+      "start": 30.0,
+      "end": 32.0
+    },
+    {
+      "sentence": ".",
+      "start": 32.0,
+      "end": 32.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, they are very",
+      "current_time": 30.0
+    },
+    {
+      "text": " focused on",
+      "current_time": 31.0
+    },
+    {
+      "text": " their performance.",
+      "current_time": 32.0
+    }
+  ]
+}

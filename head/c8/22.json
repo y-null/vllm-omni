@@ -1,0 +1,40 @@
+{
+  "sentences": [
+    {
+      "sentence": "I don't think so.",
+      "start": 50.0,
+      "end": 50.0
+    },
+    {
+      "sentence": ". It looks like a garage, and there are several bicycles hanging on the wall behind him.",
+      "start": 50.0,
+      "end": 55.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " I don't think so. It",
+      "current_time": 50.0
+    },
+    {
+      "text": " looks like a garage,",
+      "current_time": 51.0
+    },
+    {
+      "text": " and there",
+      "current_time": 52.0
+    },
+    {
+      "text": " are several bicycles",
+      "current_time": 53.0
+    },
+    {
+      "text": " hanging on",
+      "current_time": 54.0
+    },
+    {
+      "text": " the wall behind him.",
+      "current_time": 55.0
+    }
+  ]
+}

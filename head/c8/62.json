@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, the color of the background behind the girl who is speaking in the video is not black.",
+      "start": 51.0,
+      "end": 57.0
+    },
+    {
+      "sentence": ". It is a pinkish purple.",
+      "start": 57.0,
+      "end": 58.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, the",
+      "current_time": 51.0
+    },
+    {
+      "text": " color of the background behind",
+      "current_time": 52.0
+    },
+    {
+      "text": " the girl who is",
+      "current_time": 54.0
+    },
+    {
+      "text": " speaking in the video",
+      "current_time": 55.0
+    },
+    {
+      "text": " is not",
+      "current_time": 56.0
+    },
+    {
+      "text": " black. It",
+      "current_time": 57.0
+    },
+    {
+      "text": " is a pinkish purple.",
+      "current_time": 58.0
+    }
+  ]
+}

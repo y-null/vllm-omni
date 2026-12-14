@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, she's wearing a blue dress.",
+      "start": 15.0,
+      "end": 17.0
+    },
+    {
+      "sentence": ". She is playing the violin while standing next to another girl who is playing the cello.",
+      "start": 17.0,
+      "end": 24.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, she's wearing",
+      "current_time": 15.0
+    },
+    {
+      "text": " a blue dress.",
+      "current_time": 17.0
+    },
+    {
+      "text": " She is playing",
+      "current_time": 18.0
+    },
+    {
+      "text": " the violin while",
+      "current_time": 20.0
+    },
+    {
+      "text": " standing next",
+      "current_time": 21.0
+    },
+    {
+      "text": " to another girl who",
+      "current_time": 22.0
+    },
+    {
+      "text": " is playing the cello.",
+      "current_time": 24.0
+    }
+  ]
+}

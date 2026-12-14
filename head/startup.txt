@@ -1,0 +1,5 @@
+| 2     910B1               | OK            | 105.8       48                0    / 0             |
+(APIServer pid=934734) INFO 12-14 14:05:47 [startup.py:38] vLLM server version 0.35.0, serving model openbmb/MiniCPM-o-4_5
+(StageEngineCoreProc_stage0_replica0 pid=935245) INFO 12-14 14:10:20 [minicpmo_4_5_omni.py:2551] MiniCPM-o Ascend vision prepared 2 encoder graphs in 0.11s (13.9 MiB allocated, -66.0 MiB reserved)
+| 2     910B1               | OK            | 96.1        49                0    / 0             |
+(APIServer pid=934734) INFO 12-14 14:05:49 [plugin.py:1109] MiniCPM-o single-card Duplex Thinker: FULL graphs with prefill buckets [80, 96, 160, 240, 320, 400]

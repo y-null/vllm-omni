@@ -1,0 +1,40 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yeah, there are two people.",
+      "start": 38.0,
+      "end": 40.0
+    },
+    {
+      "sentence": ". One looks like a doctor, and the other seems to be a nurse.",
+      "start": 40.0,
+      "end": 44.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yeah, there",
+      "current_time": 38.0
+    },
+    {
+      "text": " are two people. One",
+      "current_time": 40.0
+    },
+    {
+      "text": " looks like a",
+      "current_time": 41.0
+    },
+    {
+      "text": " doctor, and the other",
+      "current_time": 42.0
+    },
+    {
+      "text": " seems to be a",
+      "current_time": 43.0
+    },
+    {
+      "text": " nurse.",
+      "current_time": 44.0
+    }
+  ]
+}

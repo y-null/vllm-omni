@@ -1,0 +1,40 @@
+{
+  "sentences": [
+    {
+      "sentence": "I think it's the girl in a light blue dress, not pink one.",
+      "start": 52.0,
+      "end": 56.0
+    },
+    {
+      "sentence": ". The music is so lovely indeed.",
+      "start": 56.0,
+      "end": 58.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " I think it's the girl in",
+      "current_time": 52.0
+    },
+    {
+      "text": " a light blue dress,",
+      "current_time": 53.0
+    },
+    {
+      "text": " not pink",
+      "current_time": 54.0
+    },
+    {
+      "text": " one. The",
+      "current_time": 56.0
+    },
+    {
+      "text": " music is so",
+      "current_time": 57.0
+    },
+    {
+      "text": " lovely indeed.",
+      "current_time": 58.0
+    }
+  ]
+}

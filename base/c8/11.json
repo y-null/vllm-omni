@@ -1,0 +1,48 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, he is wearing glasses but they're not sunglasses He doesn't look inebriated either.",
+      "start": 32.0,
+      "end": 38.0
+    },
+    {
+      "sentence": ". His movements are quite coordinated and steady.",
+      "start": 38.0,
+      "end": 40.855
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, he is wearing",
+      "current_time": 32.0
+    },
+    {
+      "text": " glasses but they're",
+      "current_time": 33.0
+    },
+    {
+      "text": " not sunglasses",
+      "current_time": 34.0
+    },
+    {
+      "text": " He doesn't look inebriated",
+      "current_time": 37.0
+    },
+    {
+      "text": " either. His",
+      "current_time": 38.0
+    },
+    {
+      "text": " movements are",
+      "current_time": 39.0
+    },
+    {
+      "text": " quite coordinated",
+      "current_time": 40.0
+    },
+    {
+      "text": " and steady.",
+      "current_time": 40.855
+    }
+  ]
+}

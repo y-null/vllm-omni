@@ -1,0 +1,32 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, the item placed on the table is not square.",
+      "start": 23.0,
+      "end": 26.0
+    },
+    {
+      "sentence": ". It's a circle.",
+      "start": 26.0,
+      "end": 27.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, the item placed",
+      "current_time": 23.0
+    },
+    {
+      "text": " on the table is",
+      "current_time": 24.0
+    },
+    {
+      "text": " not square. It's",
+      "current_time": 26.0
+    },
+    {
+      "text": " a circle.",
+      "current_time": 27.0
+    }
+  ]
+}

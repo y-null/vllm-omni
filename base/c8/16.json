@@ -1,0 +1,33 @@
+{
+  "sentences": [
+    {
+      "sentence": "Wait, no.",
+      "start": 28.0,
+      "end": 28.0
+    },
+    {
+      "sentence": ". He's wearing glasses.",
+      "start": 28.0,
+      "end": 30.0
+    },
+    {
+      "sentence": "I'm sorry for the mistake.",
+      "start": 30.0,
+      "end": 31.04
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Wait, no. He's wearing",
+      "current_time": 28.0
+    },
+    {
+      "text": " glasses. I'm",
+      "current_time": 30.0
+    },
+    {
+      "text": " sorry for the mistake.",
+      "current_time": 31.04
+    }
+  ]
+}

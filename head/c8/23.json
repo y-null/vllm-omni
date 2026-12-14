@@ -1,0 +1,56 @@
+{
+  "sentences": [
+    {
+      "sentence": "I totally agree with you.",
+      "start": 50.0,
+      "end": 51.0
+    },
+    {
+      "sentence": ". The girl's violin playing skills are so good, and her performance really feels like she is expressing the music deeply through her movements.",
+      "start": 51.0,
+      "end": 59.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " I totally agree",
+      "current_time": 50.0
+    },
+    {
+      "text": " with you. The girl's",
+      "current_time": 51.0
+    },
+    {
+      "text": " violin playing",
+      "current_time": 52.0
+    },
+    {
+      "text": " skills are",
+      "current_time": 53.0
+    },
+    {
+      "text": " so good, and",
+      "current_time": 54.0
+    },
+    {
+      "text": " her performance",
+      "current_time": 55.0
+    },
+    {
+      "text": " really feels like",
+      "current_time": 56.0
+    },
+    {
+      "text": " she is expressing the",
+      "current_time": 57.0
+    },
+    {
+      "text": " music deeply through",
+      "current_time": 58.0
+    },
+    {
+      "text": " her movements.",
+      "current_time": 59.0
+    }
+  ]
+}

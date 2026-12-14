@@ -1,0 +1,32 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, those are not stars.",
+      "start": 9.0,
+      "end": 9.0
+    },
+    {
+      "sentence": ". Those are Christmas ornaments commonly used to decorate the tree.",
+      "start": 9.0,
+      "end": 14.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, those are not stars. Those",
+      "current_time": 9.0
+    },
+    {
+      "text": " are Christmas",
+      "current_time": 10.0
+    },
+    {
+      "text": " ornaments commonly used",
+      "current_time": 12.0
+    },
+    {
+      "text": " to decorate the tree.",
+      "current_time": 14.0
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, he is not wearing sunglasses.",
+      "start": 32.0,
+      "end": 32.0
+    },
+    {
+      "sentence": ". He wears eyeglasses and appears to be singing or talking passionately.",
+      "start": 32.0,
+      "end": 36.0
+    },
+    {
+      "sentence": "I don't think he's intoxicated.",
+      "start": 36.0,
+      "end": 39.0
+    },
+    {
+      "sentence": ".",
+      "start": 39.0,
+      "end": 39.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, he is not wearing sunglasses. He",
+      "current_time": 32.0
+    },
+    {
+      "text": " wears eyeglasses and appears",
+      "current_time": 34.0
+    },
+    {
+      "text": " to be",
+      "current_time": 35.0
+    },
+    {
+      "text": " singing or talking passionately. I",
+      "current_time": 36.0
+    },
+    {
+      "text": " don't think",
+      "current_time": 38.0
+    },
+    {
+      "text": " he's intoxicated.",
+      "current_time": 39.0
+    }
+  ]
+}

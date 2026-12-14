@@ -1,0 +1,98 @@
+{
+  "sentences": [
+    {
+      "sentence": "The man on the left is playing a tuba.",
+      "start": 7.0,
+      "end": 9.0
+    },
+    {
+      "sentence": ". He wears sunglasses and a black hat, the middle one plays a clarinet with focus while also wearing a hat, and the man on the right strums a banjo rhythmically.",
+      "start": 9.0,
+      "end": 21.916
+    },
+    {
+      "sentence": "They are all dressed in coordinated white shirts paired with black vests and black pants.",
+      "start": 22.916,
+      "end": 28.916
+    },
+    {
+      "sentence": ".",
+      "start": 28.916,
+      "end": 28.916
+    }
+  ],
+  "chunks": [
+    {
+      "text": " The man on the left",
+      "current_time": 7.0
+    },
+    {
+      "text": " is playing a tuba. He",
+      "current_time": 9.0
+    },
+    {
+      "text": " wears sunglasses",
+      "current_time": 10.0
+    },
+    {
+      "text": " and a",
+      "current_time": 11.0
+    },
+    {
+      "text": " black hat, the",
+      "current_time": 12.0
+    },
+    {
+      "text": " middle one plays a",
+      "current_time": 14.0
+    },
+    {
+      "text": " clarinet with",
+      "current_time": 15.0
+    },
+    {
+      "text": " focus while",
+      "current_time": 16.0
+    },
+    {
+      "text": " also wearing a hat,",
+      "current_time": 17.0
+    },
+    {
+      "text": " and the man",
+      "current_time": 18.0
+    },
+    {
+      "text": " on the right strums",
+      "current_time": 20.0
+    },
+    {
+      "text": " a banjo rhythmically.",
+      "current_time": 21.916
+    },
+    {
+      "text": " They",
+      "current_time": 22.916
+    },
+    {
+      "text": " are all dressed in",
+      "current_time": 23.916
+    },
+    {
+      "text": " coordinated white shirts",
+      "current_time": 25.916
+    },
+    {
+      "text": " paired with",
+      "current_time": 26.916
+    },
+    {
+      "text": " black vests and",
+      "current_time": 27.916
+    },
+    {
+      "text": " black pants.",
+      "current_time": 28.916
+    }
+  ]
+}

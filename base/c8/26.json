@@ -1,0 +1,57 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yeah, there are two people.",
+      "start": 39.0,
+      "end": 41.0
+    },
+    {
+      "sentence": ". One of them looks like a doctor.",
+      "start": 41.0,
+      "end": 44.0
+    },
+    {
+      "sentence": "I think she's trying to tell us that psychedelic s may have a place in modern medicine.",
+      "start": 44.0,
+      "end": 50.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yeah, there",
+      "current_time": 39.0
+    },
+    {
+      "text": " are two people. One",
+      "current_time": 41.0
+    },
+    {
+      "text": " of them looks",
+      "current_time": 42.0
+    },
+    {
+      "text": " like a doctor. I",
+      "current_time": 44.0
+    },
+    {
+      "text": " think she's",
+      "current_time": 45.0
+    },
+    {
+      "text": " trying to tell us that psychedelic",
+      "current_time": 47.0
+    },
+    {
+      "text": " s may",
+      "current_time": 48.0
+    },
+    {
+      "text": " have a place in",
+      "current_time": 49.0
+    },
+    {
+      "text": " modern medicine.",
+      "current_time": 50.0
+    }
+  ]
+}

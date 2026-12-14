@@ -1,0 +1,40 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, the girl speaking now is wearing a black leather jacket.",
+      "start": 12.0,
+      "end": 15.0
+    },
+    {
+      "sentence": ". Her tone of voice indeed carries a sense of coolness and attitude, which adds to her overall style.",
+      "start": 15.0,
+      "end": 20.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, the girl speaking now",
+      "current_time": 12.0
+    },
+    {
+      "text": " is wearing a black leather",
+      "current_time": 14.0
+    },
+    {
+      "text": " jacket. Her",
+      "current_time": 15.0
+    },
+    {
+      "text": " tone of voice indeed carries a",
+      "current_time": 16.0
+    },
+    {
+      "text": " sense of coolness and attitude, which adds",
+      "current_time": 18.0
+    },
+    {
+      "text": " to her overall style.",
+      "current_time": 20.0
+    }
+  ]
+}

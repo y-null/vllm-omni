@@ -1,0 +1,70 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, she's wearing a yellow short-sleeve.",
+      "start": 5.0,
+      "end": 7.0
+    },
+    {
+      "sentence": ". The color is very bright and vivid.",
+      "start": 7.0,
+      "end": 10.0
+    },
+    {
+      "sentence": "It matches her blue hair really well.",
+      "start": 11.0,
+      "end": 13.0
+    },
+    {
+      "sentence": ". Look at how she just scratched the back of her head.",
+      "start": 13.0,
+      "end": 15.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, she's",
+      "current_time": 5.0
+    },
+    {
+      "text": " wearing",
+      "current_time": 6.0
+    },
+    {
+      "text": " a yellow short-sleeve.",
+      "current_time": 7.0
+    },
+    {
+      "text": " The",
+      "current_time": 8.0
+    },
+    {
+      "text": " color is very",
+      "current_time": 9.0
+    },
+    {
+      "text": " bright and vivid.",
+      "current_time": 10.0
+    },
+    {
+      "text": " It matches",
+      "current_time": 11.0
+    },
+    {
+      "text": " her blue hair really",
+      "current_time": 12.0
+    },
+    {
+      "text": " well. Look",
+      "current_time": 13.0
+    },
+    {
+      "text": " at how she just scratched",
+      "current_time": 14.0
+    },
+    {
+      "text": " the back of her head.",
+      "current_time": 15.0
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, they are very elegant.",
+      "start": 31.0,
+      "end": 32.0
+    },
+    {
+      "sentence": ". Their movements are so graceful, it's almost like watching a dance performance.",
+      "start": 32.0,
+      "end": 36.227
+    },
+    {
+      "sentence": "I agree with you that one of them is wearing glasses.",
+      "start": 36.227,
+      "end": 38.227
+    },
+    {
+      "sentence": ". The glasses give him a scholarly air, adding to his charm.",
+      "start": 38.227,
+      "end": 42.227
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, they are very",
+      "current_time": 31.0
+    },
+    {
+      "text": " elegant.",
+      "current_time": 32.0
+    },
+    {
+      "text": " Their movements are",
+      "current_time": 33.0
+    },
+    {
+      "text": " so graceful, it's",
+      "current_time": 34.227
+    },
+    {
+      "text": " almost like",
+      "current_time": 35.227
+    },
+    {
+      "text": " watching a dance performance. I",
+      "current_time": 36.227
+    },
+    {
+      "text": " agree with you that one of them is wearing",
+      "current_time": 37.227
+    },
+    {
+      "text": " glasses. The",
+      "current_time": 38.227
+    },
+    {
+      "text": " glasses give",
+      "current_time": 39.227
+    },
+    {
+      "text": " him a scholarly air, adding",
+      "current_time": 41.227
+    },
+    {
+      "text": " to his charm.",
+      "current_time": 42.227
+    }
+  ]
+}

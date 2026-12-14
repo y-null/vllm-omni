@@ -1,0 +1,57 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yeah, she's playing the violin with such grace and precision.",
+      "start": 14.0,
+      "end": 17.0
+    },
+    {
+      "sentence": ". Her movements are so fluid, it looks like she has been practicing for ages.",
+      "start": 17.0,
+      "end": 23.0
+    },
+    {
+      "sentence": "The sound must be beautiful.",
+      "start": 23.0,
+      "end": 24.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yeah, she's playing",
+      "current_time": 14.0
+    },
+    {
+      "text": " the violin",
+      "current_time": 15.0
+    },
+    {
+      "text": " with such grace and precision.",
+      "current_time": 17.0
+    },
+    {
+      "text": " Her movements",
+      "current_time": 19.0
+    },
+    {
+      "text": " are so fluid, it",
+      "current_time": 20.0
+    },
+    {
+      "text": " looks like",
+      "current_time": 21.0
+    },
+    {
+      "text": " she has been practicing for",
+      "current_time": 22.0
+    },
+    {
+      "text": " ages. The",
+      "current_time": 23.0
+    },
+    {
+      "text": " sound must be beautiful.",
+      "current_time": 24.0
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, he's wearing a white shirt and a blue suit.",
+      "start": 9.0,
+      "end": 11.0
+    },
+    {
+      "sentence": ". He's explaining something in front of the map now.",
+      "start": 11.0,
+      "end": 14.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, he's wearing a",
+      "current_time": 9.0
+    },
+    {
+      "text": " white shirt and",
+      "current_time": 10.0
+    },
+    {
+      "text": " a blue suit. He's",
+      "current_time": 11.0
+    },
+    {
+      "text": " explaining something in",
+      "current_time": 13.0
+    },
+    {
+      "text": " front of the map now.",
+      "current_time": 14.0
+    }
+  ]
+}

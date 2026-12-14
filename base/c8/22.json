@@ -1,0 +1,40 @@
+{
+  "sentences": [
+    {
+      "sentence": "I don't think so.",
+      "start": 51.0,
+      "end": 51.0
+    },
+    {
+      "sentence": ". The items behind him are mostly bicycles, and there's no car visible at all.",
+      "start": 51.0,
+      "end": 58.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " I don't think so. The",
+      "current_time": 51.0
+    },
+    {
+      "text": " items behind",
+      "current_time": 52.0
+    },
+    {
+      "text": " him are mostly",
+      "current_time": 54.0
+    },
+    {
+      "text": " bicycles, and",
+      "current_time": 55.0
+    },
+    {
+      "text": " there's no car",
+      "current_time": 57.0
+    },
+    {
+      "text": " visible at all.",
+      "current_time": 58.0
+    }
+  ]
+}

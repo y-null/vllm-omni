@@ -1,0 +1,20 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, she is wearing a black leather jacket.",
+      "start": 11.0,
+      "end": 11.0
+    },
+    {
+      "sentence": ".",
+      "start": 11.0,
+      "end": 11.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, she is wearing a black leather jacket.",
+      "current_time": 11.0
+    }
+  ]
+}

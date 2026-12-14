@@ -1,0 +1,24 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, it's not.",
+      "start": 10.0,
+      "end": 10.0
+    },
+    {
+      "sentence": ". The fuel tank is red.",
+      "start": 10.0,
+      "end": 12.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, it's not. The fuel tank",
+      "current_time": 10.0
+    },
+    {
+      "text": " is red.",
+      "current_time": 12.0
+    }
+  ]
+}
