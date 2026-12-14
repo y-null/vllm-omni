@@ -1,0 +1,23 @@
+{
+  "summary": {
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "samples": 8,
+    "pr": {
+      "samples": 8,
+      "mean_all_success": 0.75,
+      "by_task": {
+        "correction": 0.75
+      }
+    }
+  },
+  "per_id": {
+    "12": true,
+    "7": false,
+    "11": false,
+    "8": true,
+    "16": true,
+    "13": true,
+    "20": true,
+    "22": true
+  }
+}

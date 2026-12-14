@@ -1,0 +1,54 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, there are indeed four people sitting in the classroom.",
+      "start": 11.0,
+      "end": 12.0
+    },
+    {
+      "sentence": ". They appear to be students listening attentively.",
+      "start": 12.0,
+      "end": 15.0
+    },
+    {
+      "sentence": "And now we can see a close-up shot of the speaker's upper body.",
+      "start": 15.0,
+      "end": 20.0
+    },
+    {
+      "sentence": ".",
+      "start": 20.0,
+      "end": 20.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, there are indeed four people",
+      "current_time": 11.0
+    },
+    {
+      "text": " sitting in the classroom. They",
+      "current_time": 12.0
+    },
+    {
+      "text": " appear to be",
+      "current_time": 13.0
+    },
+    {
+      "text": " students listening attentively. And",
+      "current_time": 15.0
+    },
+    {
+      "text": " now we can see a",
+      "current_time": 17.0
+    },
+    {
+      "text": " close-up shot of the speaker's",
+      "current_time": 19.0
+    },
+    {
+      "text": " upper body.",
+      "current_time": 20.0
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, they are very handsome.",
+      "start": 30.0,
+      "end": 31.0
+    },
+    {
+      "sentence": ". They look like professional musicians.",
+      "start": 31.0,
+      "end": 33.0
+    },
+    {
+      "sentence": "Their playing skills seem quite impressive.",
+      "start": 34.227,
+      "end": 36.227
+    },
+    {
+      "sentence": ".",
+      "start": 36.227,
+      "end": 36.227
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, they are very",
+      "current_time": 30.0
+    },
+    {
+      "text": " handsome.",
+      "current_time": 31.0
+    },
+    {
+      "text": " They look like",
+      "current_time": 32.0
+    },
+    {
+      "text": " professional musicians.",
+      "current_time": 33.0
+    },
+    {
+      "text": " Their",
+      "current_time": 34.227
+    },
+    {
+      "text": " playing skills seem quite",
+      "current_time": 35.227
+    },
+    {
+      "text": " impressive.",
+      "current_time": 36.227
+    }
+  ]
+}

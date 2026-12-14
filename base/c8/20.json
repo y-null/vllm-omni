@@ -1,0 +1,27 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, he's wearing a ring on his left hand",
+      "start": 10.0,
+      "end": 13.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, he's",
+      "current_time": 10.0
+    },
+    {
+      "text": " wearing",
+      "current_time": 11.0
+    },
+    {
+      "text": " a ring on his",
+      "current_time": 12.0
+    },
+    {
+      "text": " left hand",
+      "current_time": 13.0
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, he isn't.",
+      "start": 32.0,
+      "end": 32.0
+    },
+    {
+      "sentence": ". He's wearing glasses and playing guitar.",
+      "start": 32.0,
+      "end": 35.0
+    },
+    {
+      "sentence": "It's quite normal for someone to look like that when they are deeply absorbed in music performance.",
+      "start": 35.0,
+      "end": 39.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, he isn't.",
+      "current_time": 32.0
+    },
+    {
+      "text": " He's wearing",
+      "current_time": 33.0
+    },
+    {
+      "text": " glasses and",
+      "current_time": 34.0
+    },
+    {
+      "text": " playing guitar. It's",
+      "current_time": 35.0
+    },
+    {
+      "text": " quite normal for",
+      "current_time": 36.0
+    },
+    {
+      "text": " someone to look like that",
+      "current_time": 37.0
+    },
+    {
+      "text": " when they",
+      "current_time": 38.0
+    },
+    {
+      "text": " are deeply absorbed in music performance.",
+      "current_time": 39.0
+    }
+  ]
+}

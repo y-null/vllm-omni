@@ -1,0 +1,32 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, it's a long curly wig.",
+      "start": 36.0,
+      "end": 37.0
+    },
+    {
+      "sentence": ". The color is actually very bright pink.",
+      "start": 37.0,
+      "end": 39.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, it's a",
+      "current_time": 36.0
+    },
+    {
+      "text": " long curly wig.",
+      "current_time": 37.0
+    },
+    {
+      "text": " The color is actually",
+      "current_time": 38.0
+    },
+    {
+      "text": " very bright pink.",
+      "current_time": 39.0
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, they are playing the violin in perfect harmony.",
+      "start": 31.0,
+      "end": 33.0
+    },
+    {
+      "sentence": ". The sound is very beautiful.",
+      "start": 33.0,
+      "end": 34.227
+    },
+    {
+      "sentence": "I guess it's a duet performance.",
+      "start": 35.227,
+      "end": 36.227
+    },
+    {
+      "sentence": ".",
+      "start": 36.227,
+      "end": 36.227
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, they are playing",
+      "current_time": 31.0
+    },
+    {
+      "text": " the violin in",
+      "current_time": 32.0
+    },
+    {
+      "text": " perfect harmony.",
+      "current_time": 33.0
+    },
+    {
+      "text": " The sound is very beautiful.",
+      "current_time": 34.227
+    },
+    {
+      "text": " I guess it's",
+      "current_time": 35.227
+    },
+    {
+      "text": " a duet performance.",
+      "current_time": 36.227
+    }
+  ]
+}

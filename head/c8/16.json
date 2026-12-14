@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence": "Wait, no.",
+      "start": 27.0,
+      "end": 27.0
+    },
+    {
+      "sentence": ". He actually is wearing glasses throughout the video.",
+      "start": 27.0,
+      "end": 30.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Wait, no. He actually is wearing",
+      "current_time": 27.0
+    },
+    {
+      "text": " glasses",
+      "current_time": 28.0
+    },
+    {
+      "text": " throughout the video.",
+      "current_time": 30.0
+    }
+  ]
+}

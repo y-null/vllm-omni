@@ -1,0 +1,57 @@
+{
+  "sentences": [
+    {
+      "sentence": "I don't think so.",
+      "start": 49.0,
+      "end": 49.0
+    },
+    {
+      "sentence": ". It seems like he's in a garage or storage room, with bicycles hanging on the wall behind him.",
+      "start": 49.0,
+      "end": 55.0
+    },
+    {
+      "sentence": "No cars can be seen here.",
+      "start": 55.0,
+      "end": 57.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " I don't think so. It",
+      "current_time": 49.0
+    },
+    {
+      "text": " seems like he's in",
+      "current_time": 50.0
+    },
+    {
+      "text": " a garage",
+      "current_time": 51.0
+    },
+    {
+      "text": " or storage room,",
+      "current_time": 52.0
+    },
+    {
+      "text": " with bicycles",
+      "current_time": 53.0
+    },
+    {
+      "text": " hanging on the",
+      "current_time": 54.0
+    },
+    {
+      "text": " wall behind him. No",
+      "current_time": 55.0
+    },
+    {
+      "text": " cars can be",
+      "current_time": 56.0
+    },
+    {
+      "text": " seen here.",
+      "current_time": 57.0
+    }
+  ]
+}

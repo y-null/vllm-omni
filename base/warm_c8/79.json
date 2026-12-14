@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, there are four students sitting in front of the teacher listening carefully.",
+      "start": 10.0,
+      "end": 14.0
+    },
+    {
+      "sentence": ". They seem to be fully engaged with the content being presented.",
+      "start": 14.0,
+      "end": 18.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, there are four students sitting",
+      "current_time": 10.0
+    },
+    {
+      "text": " in front of the",
+      "current_time": 11.0
+    },
+    {
+      "text": " teacher listening",
+      "current_time": 12.0
+    },
+    {
+      "text": " carefully. They",
+      "current_time": 14.0
+    },
+    {
+      "text": " seem to be fully engaged",
+      "current_time": 15.0
+    },
+    {
+      "text": " with",
+      "current_time": 16.0
+    },
+    {
+      "text": " the content being presented.",
+      "current_time": 18.0
+    }
+  ]
+}

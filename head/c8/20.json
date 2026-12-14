@@ -1,0 +1,57 @@
+{
+  "sentences": [
+    {
+      "sentence": "That's right.",
+      "start": 10.0,
+      "end": 10.0
+    },
+    {
+      "sentence": ". The man in the suit is wearing a ring on his right hand.",
+      "start": 10.0,
+      "end": 15.0
+    },
+    {
+      "sentence": "He appears to be listening attentively now, with some people behind him holding signs and speaking out loudly.",
+      "start": 15.0,
+      "end": 21.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " That's right. The",
+      "current_time": 10.0
+    },
+    {
+      "text": " man in",
+      "current_time": 11.0
+    },
+    {
+      "text": " the suit is wearing",
+      "current_time": 12.0
+    },
+    {
+      "text": " a ring on",
+      "current_time": 13.0
+    },
+    {
+      "text": " his right hand. He",
+      "current_time": 15.0
+    },
+    {
+      "text": " appears to be",
+      "current_time": 16.0
+    },
+    {
+      "text": " listening attentively",
+      "current_time": 17.0
+    },
+    {
+      "text": " now, with some people behind him holding",
+      "current_time": 19.0
+    },
+    {
+      "text": " signs and speaking out loudly.",
+      "current_time": 21.0
+    }
+  ]
+}

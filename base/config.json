@@ -1,0 +1,115 @@
+[
+  {
+    "test_name": "test_duplexeval_11846",
+    "description": "Single-card Ascend MiniCPM-o 4.5 DuplexEval pinned PR_correction (PR11846).",
+    "mark": [
+      {
+        "hardware_marks": {
+          "res": {
+            "npu": "A3"
+          },
+          "num_cards": 1
+        }
+      },
+      "full_model",
+      "omni"
+    ],
+    "server_params": {
+      "model": "openbmb/MiniCPM-o-4_5",
+      "extra_cli_args": [
+        "--deploy-config",
+        "$REPO/vllm_omni/deploy/minicpmo_4_5.yaml",
+        "--trust-remote-code",
+        "--stage-init-timeout",
+        "1800",
+        "--init-timeout",
+        "2100"
+      ],
+      "update": {
+        "duplex_session.collect_stats": true
+      }
+    },
+    "benchmark_params": [
+      {
+        "dataset_name": "omni-duplex-eval",
+        "dataset_path": "$DATASET",
+        "backend": "openai-realtime-duplex",
+        "endpoint": "/v1/realtime",
+        "num_prompts": [
+          8
+        ],
+        "max_concurrency": [
+          8
+        ],
+        "num_warmups": 0,
+        "save_detailed": true,
+        "ready_check_timeout_sec": 0,
+        "disable_shuffle": true,
+        "trust_remote_code": true,
+        "duplex_eval_split": "PR_correction",
+        "duplex_eval_mix": "question",
+        "duplex_eval_ids": [
+          "74",
+          "76",
+          "77",
+          "78",
+          "79",
+          "80",
+          "81",
+          "82"
+        ],
+        "duplex_eval_response_root": "$RUN/responses/warm_c8",
+        "percentile-metrics": "ttft,audio_ttfp,audio_rtf,e2el,audio_duration",
+        "metric-percentiles": "50,95",
+        "duplex_metric_aggregation": "response",
+        "required_duplex_metrics": [
+          "duplex_client_rtf",
+          "duplex_client_ttfp_ms",
+          "duplex_busy_rtf",
+          "duplex_stall_ratio"
+        ],
+        "name": "warm_c8"
+      },
+      {
+        "dataset_name": "omni-duplex-eval",
+        "dataset_path": "$DATASET",
+        "backend": "openai-realtime-duplex",
+        "endpoint": "/v1/realtime",
+        "num_prompts": [
+          8
+        ],
+        "max_concurrency": [
+          8
+        ],
+        "num_warmups": 0,
+        "save_detailed": true,
+        "ready_check_timeout_sec": 0,
+        "disable_shuffle": true,
+        "trust_remote_code": true,
+        "duplex_eval_split": "PR_correction",
+        "duplex_eval_mix": "question",
+        "duplex_eval_ids": [
+          "7",
+          "8",
+          "11",
+          "12",
+          "13",
+          "16",
+          "20",
+          "22"
+        ],
+        "duplex_eval_response_root": "$RUN/responses/c8",
+        "percentile-metrics": "ttft,audio_ttfp,audio_rtf,e2el,audio_duration",
+        "metric-percentiles": "50,95",
+        "duplex_metric_aggregation": "response",
+        "required_duplex_metrics": [
+          "duplex_client_rtf",
+          "duplex_client_ttfp_ms",
+          "duplex_busy_rtf",
+          "duplex_stall_ratio"
+        ],
+        "name": "c8"
+      }
+    ]
+  }
+]
