@@ -1,0 +1,40 @@
+{
+  "sentences": [
+    {
+      "sentence": "The man on the left is playing a tuba, and he's wearing sunglasses too.",
+      "start": 5.0,
+      "end": 9.0
+    },
+    {
+      "sentence": ". And the man in the middle plays a clarinet.",
+      "start": 9.0,
+      "end": 12.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " The man on the left is playing",
+      "current_time": 5.0
+    },
+    {
+      "text": " a tuba, and",
+      "current_time": 6.0
+    },
+    {
+      "text": " he's wearing sunglasses",
+      "current_time": 7.0
+    },
+    {
+      "text": " too. And",
+      "current_time": 9.0
+    },
+    {
+      "text": " the man in the middle plays",
+      "current_time": 10.0
+    },
+    {
+      "text": " a clarinet.",
+      "current_time": 12.0
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, he isn't.",
+      "start": 31.0,
+      "end": 31.0
+    },
+    {
+      "sentence": ". He's wearing glasses and playing guitar.",
+      "start": 31.0,
+      "end": 34.0
+    },
+    {
+      "sentence": "It's quite common for musicians to sing with a lot of expression.",
+      "start": 34.0,
+      "end": 38.0
+    },
+    {
+      "sentence": "This person is probably very passionate about the music.",
+      "start": 38.0,
+      "end": 41.855
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, he isn't.",
+      "current_time": 31.0
+    },
+    {
+      "text": " He's wearing",
+      "current_time": 32.0
+    },
+    {
+      "text": " glasses and",
+      "current_time": 33.0
+    },
+    {
+      "text": " playing guitar. It's",
+      "current_time": 34.0
+    },
+    {
+      "text": " quite common",
+      "current_time": 35.0
+    },
+    {
+      "text": " for musicians to",
+      "current_time": 36.0
+    },
+    {
+      "text": " sing with a lot of",
+      "current_time": 37.0
+    },
+    {
+      "text": " expression. This",
+      "current_time": 38.0
+    },
+    {
+      "text": " person is",
+      "current_time": 39.0
+    },
+    {
+      "text": " probably very passionate",
+      "current_time": 40.0
+    },
+    {
+      "text": " about the music.",
+      "current_time": 41.855
+    }
+  ]
+}

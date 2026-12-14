@@ -1,0 +1,37 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually it is not straight, but curly.",
+      "start": 36.0,
+      "end": 38.0
+    },
+    {
+      "sentence": ". Look at the curls.",
+      "start": 38.0,
+      "end": 39.0
+    },
+    {
+      "sentence": "It's really nice.",
+      "start": 38.0,
+      "end": 39.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually it",
+      "current_time": 36.0
+    },
+    {
+      "text": " is not straight, but",
+      "current_time": 37.0
+    },
+    {
+      "text": " curly. Look at",
+      "current_time": 38.0
+    },
+    {
+      "text": " the curls. It's really nice.",
+      "current_time": 39.0
+    }
+  ]
+}

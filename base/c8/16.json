@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence": "I remember correctly he was wearing glasses before, but now they are not visible.",
+      "start": 27.0,
+      "end": 31.04
+    },
+    {
+      "sentence": ".",
+      "start": 31.04,
+      "end": 31.04
+    }
+  ],
+  "chunks": [
+    {
+      "text": " I remember correctly",
+      "current_time": 27.0
+    },
+    {
+      "text": " he was wearing",
+      "current_time": 28.0
+    },
+    {
+      "text": " glasses before,",
+      "current_time": 29.0
+    },
+    {
+      "text": " but now",
+      "current_time": 30.0
+    },
+    {
+      "text": " they are not visible.",
+      "current_time": 31.04
+    }
+  ]
+}

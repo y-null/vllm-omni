@@ -1,0 +1,32 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, she's sitting on a chair.",
+      "start": 29.0,
+      "end": 30.0
+    },
+    {
+      "sentence": ". The girl standing behind her is playing the violin.",
+      "start": 30.0,
+      "end": 32.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, she's sitting on",
+      "current_time": 29.0
+    },
+    {
+      "text": " a chair. The girl",
+      "current_time": 30.0
+    },
+    {
+      "text": " standing behind",
+      "current_time": 31.0
+    },
+    {
+      "text": " her is playing the violin.",
+      "current_time": 32.0
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, the plant is green.",
+      "start": 14.0,
+      "end": 15.0
+    },
+    {
+      "sentence": ".",
+      "start": 15.0,
+      "end": 15.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, the plant is",
+      "current_time": 14.0
+    },
+    {
+      "text": " green.",
+      "current_time": 15.0
+    }
+  ]
+}

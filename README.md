@@ -1,0 +1,12 @@
+# MiniCPM-o 4.5 single-card Duplex C8 confirmation
+
+The merge base is 1f880ae6ad052b67db8f9d5e58d3c6d956ade0a1. The candidate is 31bd30efb18c93d74708869df5066411000a391f. These are separate server starts, in that order, under separate reservations on Ascend 910B1 device 5 with vLLM 0.35.0 and the stock openbmb/MiniCPM-o-4_5 checkpoint.
+
+For each checkout, use the matching config.json with tests/dfx/perf/scripts/run_benchmark.py. Substitute $REPO, $RUN, $DATASET and a local checkpoint path. The dataset directory contains the four unmodified PR_correction shards from Hothan/Omni-DuplexEval revision de63329f76daa5e0c604363ef6a2c383dfba45f6 under data/ and names the physical Hugging Face split PR_correction. Enable the supplied sitecustomize.py on PYTHONPATH for both runs. It saves the PCM returned by the benchmark client to WAV in the same call used to measure the output, adding the same filesystem operation to both runs.
+
+Use warm_c8 only for warmup. Each c8 folder contains that arm's timed response texts and chunks by sample ID, corresponding 24 kHz WAVs, audio hashes and durations, and benchmark metrics including per-stage timings. Config and startup excerpts replace machine-specific paths. Tests ran separately on device 4.
+
+Compute mean Busy RTF from duplex_request_metrics with server_stats_final and positive server_audio_ms. Each of the eight IDs has one such response in each arm. The fixed-duration sensitivity check divides each server_generation_ms by the corresponding base server_audio_ms before averaging. A single short run cannot establish the full 66-clip result, quality parity, or concurrent admission at 16 sessions.
+
+The finaltests excerpt covers the encoder NPU and CUDA, Duplex deployment, Code2Wav batching, NPU graphs and cross-reference tests. The original-test-cpu excerpt uses the same new regression with the previous implementation 192bb7194. The merged-cpu excerpt is from a local merge with 6b1b94eb9 and covers CPU-marked Code2Wav batching, CFM graph bucketing, cross-reference batching and deployment cases. Upstream CI is independent.
+Both timed output sets were judged in one Qwen/Qwen2.5-VL-7B-Instruct service on card 5, model revision cc594898137f460bfe9f0759e9844b3ce807cfb5, through bench omni-duplex-eval evaluate with --judge-video-mode video_url --judge-fps 2 --eval-workers 4. The judge.json files give protocol revision and per-ID success. An earlier independent scoring of the same base text on card 4 passed ID 11, unlike the paired scoring here. Treat a one-item difference as inconclusive.
