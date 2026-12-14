@@ -1,0 +1,49 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, he isn't.",
+      "start": 32.0,
+      "end": 32.0
+    },
+    {
+      "sentence": ". He's wearing glasses and singing a song with a guitar in his hands.",
+      "start": 32.0,
+      "end": 36.0
+    },
+    {
+      "sentence": "I think he's really enjoying himself right now.",
+      "start": 36.0,
+      "end": 38.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, he isn't.",
+      "current_time": 32.0
+    },
+    {
+      "text": " He's wearing",
+      "current_time": 33.0
+    },
+    {
+      "text": " glasses and",
+      "current_time": 34.0
+    },
+    {
+      "text": " singing a song with a guitar",
+      "current_time": 35.0
+    },
+    {
+      "text": " in his hands. I",
+      "current_time": 36.0
+    },
+    {
+      "text": " think he's really",
+      "current_time": 37.0
+    },
+    {
+      "text": " enjoying himself right now.",
+      "current_time": 38.0
+    }
+  ]
+}

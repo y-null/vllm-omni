@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence": "The man on the left is playing a tuba.",
+      "start": 7.0,
+      "end": 7.0
+    },
+    {
+      "sentence": ". He wears sunglasses and a black hat, the middle one plays a clarinet with focus while also wearing a hat, and the one on the right strums a string instrument, likely a banjo or mandolin.",
+      "start": 7.0,
+      "end": 19.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " The man on the left is playing a tuba. He wears sunglasses",
+      "current_time": 7.0
+    },
+    {
+      "text": " and a",
+      "current_time": 8.0
+    },
+    {
+      "text": " black hat, the",
+      "current_time": 9.0
+    },
+    {
+      "text": " middle one plays a clarinet with",
+      "current_time": 11.0
+    },
+    {
+      "text": " focus while",
+      "current_time": 12.0
+    },
+    {
+      "text": " also wearing a hat,",
+      "current_time": 13.0
+    },
+    {
+      "text": " and the one",
+      "current_time": 14.0
+    },
+    {
+      "text": " on the right strums a string",
+      "current_time": 16.0
+    },
+    {
+      "text": " instrument, likely",
+      "current_time": 17.0
+    },
+    {
+      "text": " a banjo or",
+      "current_time": 18.0
+    },
+    {
+      "text": " mandolin.",
+      "current_time": 19.0
+    }
+  ]
+}

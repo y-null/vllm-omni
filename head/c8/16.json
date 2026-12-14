@@ -1,0 +1,40 @@
+{
+  "sentences": [
+    {
+      "sentence": "I remember that he was wearing glasses earlier, but now they are not visible.",
+      "start": 26.0,
+      "end": 30.0
+    },
+    {
+      "sentence": ". Maybe he took them off or adjusted his position.",
+      "start": 30.0,
+      "end": 32.04
+    }
+  ],
+  "chunks": [
+    {
+      "text": " I remember that",
+      "current_time": 26.0
+    },
+    {
+      "text": " he was wearing",
+      "current_time": 27.0
+    },
+    {
+      "text": " glasses earlier,",
+      "current_time": 29.0
+    },
+    {
+      "text": " but now they are not visible.",
+      "current_time": 30.0
+    },
+    {
+      "text": " Maybe he took",
+      "current_time": 31.04
+    },
+    {
+      "text": " them off or adjusted his position.",
+      "current_time": 32.04
+    }
+  ]
+}

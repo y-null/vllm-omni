@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, the two men playing the violin are very elegant.",
+      "start": 30.0,
+      "end": 32.0
+    },
+    {
+      "sentence": ". Their movements are very graceful too.",
+      "start": 32.0,
+      "end": 34.227
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, the two men",
+      "current_time": 30.0
+    },
+    {
+      "text": " playing the violin are",
+      "current_time": 31.0
+    },
+    {
+      "text": " very elegant.",
+      "current_time": 32.0
+    },
+    {
+      "text": " Their movements are very",
+      "current_time": 33.227
+    },
+    {
+      "text": " graceful too.",
+      "current_time": 34.227
+    }
+  ]
+}
