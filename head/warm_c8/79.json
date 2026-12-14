@@ -1,0 +1,32 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, there are three students and one teacher in the classroom.",
+      "start": 7.0,
+      "end": 10.0
+    },
+    {
+      "sentence": ".",
+      "start": 10.0,
+      "end": 10.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, there",
+      "current_time": 7.0
+    },
+    {
+      "text": " are three students and",
+      "current_time": 8.0
+    },
+    {
+      "text": " one teacher in the",
+      "current_time": 9.0
+    },
+    {
+      "text": " classroom.",
+      "current_time": 10.0
+    }
+  ]
+}

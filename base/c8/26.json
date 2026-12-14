@@ -1,0 +1,40 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yeah, there are two people in the picture as well.",
+      "start": 39.0,
+      "end": 42.0
+    },
+    {
+      "sentence": ". And look, she's drawing a sentence now.",
+      "start": 42.0,
+      "end": 46.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yeah, there",
+      "current_time": 39.0
+    },
+    {
+      "text": " are two people in",
+      "current_time": 41.0
+    },
+    {
+      "text": " the picture as well.",
+      "current_time": 42.0
+    },
+    {
+      "text": " And look, she's",
+      "current_time": 44.0
+    },
+    {
+      "text": " drawing a",
+      "current_time": 45.0
+    },
+    {
+      "text": " sentence now.",
+      "current_time": 46.0
+    }
+  ]
+}

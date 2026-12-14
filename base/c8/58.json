@@ -1,0 +1,48 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, those are not stars.",
+      "start": 10.0,
+      "end": 11.0
+    },
+    {
+      "sentence": ". Those are Christmas ornaments shaped like balls, used to decorate the tree and add a festive touch.",
+      "start": 11.0,
+      "end": 18.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, those are",
+      "current_time": 10.0
+    },
+    {
+      "text": " not stars. Those",
+      "current_time": 11.0
+    },
+    {
+      "text": " are Christmas",
+      "current_time": 12.0
+    },
+    {
+      "text": " ornaments shaped",
+      "current_time": 13.0
+    },
+    {
+      "text": " like balls, used",
+      "current_time": 14.0
+    },
+    {
+      "text": " to decorate",
+      "current_time": 15.0
+    },
+    {
+      "text": " the tree and",
+      "current_time": 17.0
+    },
+    {
+      "text": " add a festive touch.",
+      "current_time": 18.0
+    }
+  ]
+}

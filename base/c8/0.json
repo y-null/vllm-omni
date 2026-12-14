@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, she's wearing orange dress.",
+      "start": 17.0,
+      "end": 19.0
+    },
+    {
+      "sentence": ".",
+      "start": 19.0,
+      "end": 19.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, she's",
+      "current_time": 17.0
+    },
+    {
+      "text": " wearing orange",
+      "current_time": 18.0
+    },
+    {
+      "text": " dress.",
+      "current_time": 19.0
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, no piano is being played in this video.",
+      "start": 47.0,
+      "end": 49.0
+    },
+    {
+      "sentence": ". The man on the left is playing a saxophone.",
+      "start": 49.0,
+      "end": 53.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, no piano",
+      "current_time": 47.0
+    },
+    {
+      "text": " is being",
+      "current_time": 48.0
+    },
+    {
+      "text": " played in this video.",
+      "current_time": 49.0
+    },
+    {
+      "text": " The man",
+      "current_time": 50.0
+    },
+    {
+      "text": " on the",
+      "current_time": 51.0
+    },
+    {
+      "text": " left is playing a saxophone.",
+      "current_time": 53.0
+    }
+  ]
+}

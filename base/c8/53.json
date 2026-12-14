@@ -1,0 +1,48 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, she's wearing a yellow short-sleeved top.",
+      "start": 6.0,
+      "end": 10.0
+    },
+    {
+      "sentence": ". Her hair is dyed blue and black, which looks super cool too.",
+      "start": 10.0,
+      "end": 17.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, she's",
+      "current_time": 6.0
+    },
+    {
+      "text": " wearing",
+      "current_time": 7.0
+    },
+    {
+      "text": " a yellow short-sleeved",
+      "current_time": 9.0
+    },
+    {
+      "text": " top.",
+      "current_time": 10.0
+    },
+    {
+      "text": " Her hair is",
+      "current_time": 11.0
+    },
+    {
+      "text": " dyed blue and black,",
+      "current_time": 14.0
+    },
+    {
+      "text": " which looks super",
+      "current_time": 15.0
+    },
+    {
+      "text": " cool too.",
+      "current_time": 17.0
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, there are only two people playing the music.",
+      "start": 44.0,
+      "end": 46.0
+    },
+    {
+      "sentence": ". They are sitting on a red sofa in front of a wooden door.",
+      "start": 46.0,
+      "end": 49.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, there are only",
+      "current_time": 44.0
+    },
+    {
+      "text": " two people",
+      "current_time": 45.0
+    },
+    {
+      "text": " playing the music. They",
+      "current_time": 46.0
+    },
+    {
+      "text": " are sitting on a red sofa in",
+      "current_time": 48.0
+    },
+    {
+      "text": " front of a wooden door.",
+      "current_time": 49.0
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, the girl playing the violin is wearing a white short-sleeved shirt paired with a black skirt.",
+      "start": 33.0,
+      "end": 40.0
+    },
+    {
+      "sentence": ".",
+      "start": 40.0,
+      "end": 40.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, the girl playing",
+      "current_time": 33.0
+    },
+    {
+      "text": " the violin is wearing a",
+      "current_time": 35.0
+    },
+    {
+      "text": " white short-sleeved shirt",
+      "current_time": 37.0
+    },
+    {
+      "text": " paired with",
+      "current_time": 38.0
+    },
+    {
+      "text": " a black skirt.",
+      "current_time": 40.0
+    }
+  ]
+}

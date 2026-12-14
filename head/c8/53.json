@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence": "It's yellow, not white.",
+      "start": 5.0,
+      "end": 7.0
+    },
+    {
+      "sentence": ".",
+      "start": 7.0,
+      "end": 7.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " It's yellow,",
+      "current_time": 5.0
+    },
+    {
+      "text": " not",
+      "current_time": 6.0
+    },
+    {
+      "text": " white.",
+      "current_time": 7.0
+    }
+  ]
+}

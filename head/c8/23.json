@@ -1,0 +1,32 @@
+{
+  "sentences": [
+    {
+      "sentence": "I totally agree, the violin music is really soothing.",
+      "start": 49.0,
+      "end": 52.0
+    },
+    {
+      "sentence": ".",
+      "start": 52.0,
+      "end": 52.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " I totally agree,",
+      "current_time": 49.0
+    },
+    {
+      "text": " the",
+      "current_time": 50.0
+    },
+    {
+      "text": " violin music is",
+      "current_time": 51.0
+    },
+    {
+      "text": " really soothing.",
+      "current_time": 52.0
+    }
+  ]
+}

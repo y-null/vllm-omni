@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, the smiley face on his clothing is mostly yellow.",
+      "start": 31.0,
+      "end": 34.0
+    },
+    {
+      "sentence": ".",
+      "start": 34.0,
+      "end": 34.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, the smiley face on",
+      "current_time": 31.0
+    },
+    {
+      "text": " his clothing is",
+      "current_time": 33.0
+    },
+    {
+      "text": " mostly yellow.",
+      "current_time": 34.0
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yeah, they're paddling the boat forward.",
+      "start": 14.0,
+      "end": 15.0
+    },
+    {
+      "sentence": ". Look, there are many people sitting in front of the screen watching the game and listening attentively to someone's speech.",
+      "start": 15.0,
+      "end": 22.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yeah, they're paddling",
+      "current_time": 14.0
+    },
+    {
+      "text": " the boat forward.",
+      "current_time": 15.0
+    },
+    {
+      "text": " Look, there",
+      "current_time": 16.0
+    },
+    {
+      "text": " are many people",
+      "current_time": 17.0
+    },
+    {
+      "text": " sitting in front of the screen watching",
+      "current_time": 18.0
+    },
+    {
+      "text": " the game and listening attentively",
+      "current_time": 20.0
+    },
+    {
+      "text": " to someone's",
+      "current_time": 21.0
+    },
+    {
+      "text": " speech.",
+      "current_time": 22.0
+    }
+  ]
+}

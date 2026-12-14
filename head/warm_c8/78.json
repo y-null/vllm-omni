@@ -1,0 +1,62 @@
+{
+  "sentences": [
+    {
+      "sentence": "The man on the left is playing a tuba.",
+      "start": 5.0,
+      "end": 7.0
+    },
+    {
+      "sentence": ". He wears sunglasses and a black hat.",
+      "start": 7.0,
+      "end": 10.0
+    },
+    {
+      "sentence": "The middle man plays a clarinet, also wearing a hat.",
+      "start": 10.0,
+      "end": 14.0
+    },
+    {
+      "sentence": "And the one on the right is strumming a banjo.",
+      "start": 14.0,
+      "end": 16.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " The man on the left",
+      "current_time": 5.0
+    },
+    {
+      "text": " is playing a tuba. He wears sunglasses",
+      "current_time": 7.0
+    },
+    {
+      "text": " and a",
+      "current_time": 9.0
+    },
+    {
+      "text": " black hat. The",
+      "current_time": 10.0
+    },
+    {
+      "text": " middle man plays a",
+      "current_time": 11.0
+    },
+    {
+      "text": " clarinet, also wearing",
+      "current_time": 12.0
+    },
+    {
+      "text": " a hat. And the one",
+      "current_time": 14.0
+    },
+    {
+      "text": " on the right is strumming",
+      "current_time": 15.0
+    },
+    {
+      "text": " a banjo.",
+      "current_time": 16.0
+    }
+  ]
+}

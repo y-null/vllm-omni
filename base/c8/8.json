@@ -1,0 +1,40 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, she's not.",
+      "start": 11.0,
+      "end": 11.0
+    },
+    {
+      "sentence": ". She applied yellow ochre paint first, then Indian yellow and now she's applying bright red paint on the canvas.",
+      "start": 11.0,
+      "end": 19.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, she's not. She applied yellow",
+      "current_time": 11.0
+    },
+    {
+      "text": " ochre paint first,",
+      "current_time": 13.0
+    },
+    {
+      "text": " then Indian",
+      "current_time": 14.0
+    },
+    {
+      "text": " yellow and now",
+      "current_time": 15.0
+    },
+    {
+      "text": " she's applying bright red paint on",
+      "current_time": 17.0
+    },
+    {
+      "text": " the canvas.",
+      "current_time": 19.0
+    }
+  ]
+}

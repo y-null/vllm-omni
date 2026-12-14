@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, there are four students in the classroom listening to their teacher attentively.",
+      "start": 9.0,
+      "end": 12.0
+    },
+    {
+      "sentence": ".",
+      "start": 12.0,
+      "end": 12.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, there are four students in",
+      "current_time": 9.0
+    },
+    {
+      "text": " the classroom listening to",
+      "current_time": 11.0
+    },
+    {
+      "text": " their teacher attentively.",
+      "current_time": 12.0
+    }
+  ]
+}

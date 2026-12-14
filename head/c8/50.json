@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, the lady in a suit isn't standing by the door.",
+      "start": 27.0,
+      "end": 30.0
+    },
+    {
+      "sentence": ". It seems she's just hugged someone goodbye at the doorway.",
+      "start": 30.0,
+      "end": 31.999
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, the lady",
+      "current_time": 27.0
+    },
+    {
+      "text": " in a suit isn't standing",
+      "current_time": 29.0
+    },
+    {
+      "text": " by the door. It",
+      "current_time": 30.0
+    },
+    {
+      "text": " seems she's just hugged someone",
+      "current_time": 31.0
+    },
+    {
+      "text": " goodbye at the doorway.",
+      "current_time": 31.999
+    }
+  ]
+}

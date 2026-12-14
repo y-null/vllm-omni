@@ -1,0 +1,45 @@
+{
+  "sentences": [
+    {
+      "sentence": "Wait, did you just say glasses?",
+      "start": 27.0,
+      "end": 28.0
+    },
+    {
+      "sentence": "? That man in the frame is clearly wearing glasses.",
+      "start": 28.0,
+      "end": 31.04
+    },
+    {
+      "sentence": "I think there's been a misunderstanding.",
+      "start": 31.04,
+      "end": 32.04
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Wait, did you just say",
+      "current_time": 27.0
+    },
+    {
+      "text": " glasses? That",
+      "current_time": 28.0
+    },
+    {
+      "text": " man in",
+      "current_time": 29.0
+    },
+    {
+      "text": " the frame is clearly",
+      "current_time": 30.0
+    },
+    {
+      "text": " wearing glasses. I",
+      "current_time": 31.04
+    },
+    {
+      "text": " think there's been a misunderstanding.",
+      "current_time": 32.04
+    }
+  ]
+}

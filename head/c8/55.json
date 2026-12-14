@@ -1,0 +1,86 @@
+{
+  "sentences": [
+    {
+      "sentence": "I see three arrows, the downward one is black, and the upward one is blue.",
+      "start": 8.0,
+      "end": 12.0
+    },
+    {
+      "sentence": ". Now, there are two bottles of liquid with tubes sticking out.",
+      "start": 12.0,
+      "end": 16.0
+    },
+    {
+      "sentence": "One is labeled 1.0 M HCl, and the other is labeled 1.0 M NaOH.",
+      "start": 17.0,
+      "end": 21.244
+    },
+    {
+      "sentence": ". The label for both has changed to T initial.",
+      "start": 21.244,
+      "end": 24.244
+    }
+  ],
+  "chunks": [
+    {
+      "text": " I see three arrows,",
+      "current_time": 8.0
+    },
+    {
+      "text": " the",
+      "current_time": 9.0
+    },
+    {
+      "text": " downward one is black, and the upward one",
+      "current_time": 11.0
+    },
+    {
+      "text": " is blue. Now,",
+      "current_time": 12.0
+    },
+    {
+      "text": " there are two",
+      "current_time": 13.0
+    },
+    {
+      "text": " bottles of liquid with",
+      "current_time": 14.0
+    },
+    {
+      "text": " tubes sticking out.",
+      "current_time": 16.0
+    },
+    {
+      "text": " One is",
+      "current_time": 17.0
+    },
+    {
+      "text": " labeled 1.0 M HCl,",
+      "current_time": 18.0
+    },
+    {
+      "text": " and",
+      "current_time": 19.0
+    },
+    {
+      "text": " the other is labeled 1.0 M",
+      "current_time": 20.0
+    },
+    {
+      "text": " NaOH.",
+      "current_time": 21.244
+    },
+    {
+      "text": " The label",
+      "current_time": 22.244
+    },
+    {
+      "text": " for both has",
+      "current_time": 23.244
+    },
+    {
+      "text": " changed to T initial.",
+      "current_time": 24.244
+    }
+  ]
+}

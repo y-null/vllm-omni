@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence": "I totally agree with you.",
+      "start": 50.0,
+      "end": 52.0
+    },
+    {
+      "sentence": ". Her violin skills are really impressive, too.",
+      "start": 52.0,
+      "end": 55.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " I totally agree",
+      "current_time": 50.0
+    },
+    {
+      "text": " with you. Her violin",
+      "current_time": 52.0
+    },
+    {
+      "text": " skills",
+      "current_time": 53.0
+    },
+    {
+      "text": " are really",
+      "current_time": 54.0
+    },
+    {
+      "text": " impressive, too.",
+      "current_time": 55.0
+    }
+  ]
+}

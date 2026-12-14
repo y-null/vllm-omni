@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, it's actually a long curly wig.",
+      "start": 36.0,
+      "end": 37.0
+    },
+    {
+      "sentence": ". She's holding it now and adjusting the curls.",
+      "start": 37.0,
+      "end": 40.575
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, it's actually",
+      "current_time": 36.0
+    },
+    {
+      "text": " a long curly wig.",
+      "current_time": 37.0
+    },
+    {
+      "text": " She's holding",
+      "current_time": 38.0
+    },
+    {
+      "text": " it now and adjusting",
+      "current_time": 39.0
+    },
+    {
+      "text": " the curls.",
+      "current_time": 40.575
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, the two people in the video are sitting on different sofas.",
+      "start": 8.0,
+      "end": 11.0
+    },
+    {
+      "sentence": ". One is sitting on a blue sofa, while the other is sitting on a red one.",
+      "start": 11.0,
+      "end": 18.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, the two",
+      "current_time": 8.0
+    },
+    {
+      "text": " people in the video",
+      "current_time": 9.0
+    },
+    {
+      "text": " are sitting on different",
+      "current_time": 10.0
+    },
+    {
+      "text": " sofas.",
+      "current_time": 11.0
+    },
+    {
+      "text": " One is sitting",
+      "current_time": 13.0
+    },
+    {
+      "text": " on a blue sofa,",
+      "current_time": 14.0
+    },
+    {
+      "text": " while",
+      "current_time": 15.0
+    },
+    {
+      "text": " the other is sitting",
+      "current_time": 16.0
+    },
+    {
+      "text": " on a red one.",
+      "current_time": 18.0
+    }
+  ]
+}

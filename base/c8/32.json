@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, the bear is wearing a black top hat.",
+      "start": 11.0,
+      "end": 13.0
+    },
+    {
+      "sentence": ".",
+      "start": 13.0,
+      "end": 13.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, the bear is wearing",
+      "current_time": 11.0
+    },
+    {
+      "text": " a black top",
+      "current_time": 12.0
+    },
+    {
+      "text": " hat.",
+      "current_time": 13.0
+    }
+  ]
+}

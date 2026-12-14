@@ -1,0 +1,79 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yeah, there are two people.",
+      "start": 39.0,
+      "end": 40.0
+    },
+    {
+      "sentence": ". One of them looks like a doctor.",
+      "start": 40.0,
+      "end": 42.0
+    },
+    {
+      "sentence": "I think she's trying to tell us that psychedelics may be useful in medicine.",
+      "start": 42.0,
+      "end": 47.0
+    },
+    {
+      "sentence": "Look, the drawing has changed again.",
+      "start": 47.0,
+      "end": 49.0
+    },
+    {
+      "sentence": "There's even more color now.",
+      "start": 49.0,
+      "end": 50.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yeah, there",
+      "current_time": 39.0
+    },
+    {
+      "text": " are two people. One",
+      "current_time": 40.0
+    },
+    {
+      "text": " of them looks",
+      "current_time": 41.0
+    },
+    {
+      "text": " like a doctor. I",
+      "current_time": 42.0
+    },
+    {
+      "text": " think she's",
+      "current_time": 43.0
+    },
+    {
+      "text": " trying to tell us that psychedelics",
+      "current_time": 44.0
+    },
+    {
+      "text": " may",
+      "current_time": 45.0
+    },
+    {
+      "text": " be useful in",
+      "current_time": 46.0
+    },
+    {
+      "text": " medicine. Look, the",
+      "current_time": 47.0
+    },
+    {
+      "text": " drawing has changed",
+      "current_time": 48.0
+    },
+    {
+      "text": " again. There's even more color",
+      "current_time": 49.0
+    },
+    {
+      "text": " now.",
+      "current_time": 50.0
+    }
+  ]
+}

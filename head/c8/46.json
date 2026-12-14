@@ -1,0 +1,32 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, the dog is running very fast.",
+      "start": 21.0,
+      "end": 22.0
+    },
+    {
+      "sentence": ". It seems like it's going to win this race.",
+      "start": 22.0,
+      "end": 24.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, the dog is running",
+      "current_time": 21.0
+    },
+    {
+      "text": " very fast. It",
+      "current_time": 22.0
+    },
+    {
+      "text": " seems like it's going",
+      "current_time": 23.0
+    },
+    {
+      "text": " to win this race.",
+      "current_time": 24.0
+    }
+  ]
+}

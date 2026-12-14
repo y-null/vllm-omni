@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yeah, he' s also using a tablet to make videos.",
+      "start": 15.0,
+      "end": 19.0
+    },
+    {
+      "sentence": ". Look, there's a share button on the screen right now.",
+      "start": 19.0,
+      "end": 22.114
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yeah, he'",
+      "current_time": 15.0
+    },
+    {
+      "text": " s also",
+      "current_time": 16.0
+    },
+    {
+      "text": " using a tablet",
+      "current_time": 17.0
+    },
+    {
+      "text": " to make videos.",
+      "current_time": 19.0
+    },
+    {
+      "text": " Look, there's",
+      "current_time": 20.0
+    },
+    {
+      "text": " a share button on",
+      "current_time": 21.114
+    },
+    {
+      "text": " the screen right now.",
+      "current_time": 22.114
+    }
+  ]
+}

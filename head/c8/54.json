@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, it's not a brown dog.",
+      "start": 30.0,
+      "end": 31.0
+    },
+    {
+      "sentence": ". It's actually a black dog lying down.",
+      "start": 31.0,
+      "end": 32.705
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, it's not a",
+      "current_time": 30.0
+    },
+    {
+      "text": " brown dog. It's actually a",
+      "current_time": 31.0
+    },
+    {
+      "text": " black dog lying down.",
+      "current_time": 32.705
+    }
+  ]
+}

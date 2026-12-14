@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, she looks very elegant playing the guzheng.",
+      "start": 22.0,
+      "end": 25.0
+    },
+    {
+      "sentence": ".",
+      "start": 25.0,
+      "end": 25.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, she looks",
+      "current_time": 22.0
+    },
+    {
+      "text": " very elegant playing",
+      "current_time": 23.0
+    },
+    {
+      "text": " the guzheng.",
+      "current_time": 25.0
+    }
+  ]
+}

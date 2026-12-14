@@ -1,0 +1,40 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yeah, they're paddling along a river surrounded by palm trees.",
+      "start": 15.0,
+      "end": 18.0
+    },
+    {
+      "sentence": ". It's like an adventure game scene.",
+      "start": 18.0,
+      "end": 21.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yeah, they're paddling",
+      "current_time": 15.0
+    },
+    {
+      "text": " along a",
+      "current_time": 16.0
+    },
+    {
+      "text": " river surrounded",
+      "current_time": 17.0
+    },
+    {
+      "text": " by palm trees.",
+      "current_time": 18.0
+    },
+    {
+      "text": " It's like an",
+      "current_time": 20.0
+    },
+    {
+      "text": " adventure game scene.",
+      "current_time": 21.0
+    }
+  ]
+}

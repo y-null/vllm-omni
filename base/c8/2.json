@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, the ship is not black.",
+      "start": 8.0,
+      "end": 9.0
+    },
+    {
+      "sentence": ". It's white with some black trim details.",
+      "start": 9.0,
+      "end": 12.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, the ship is",
+      "current_time": 8.0
+    },
+    {
+      "text": " not black.",
+      "current_time": 9.0
+    },
+    {
+      "text": " It's white with",
+      "current_time": 10.0
+    },
+    {
+      "text": " some black",
+      "current_time": 11.0
+    },
+    {
+      "text": " trim details.",
+      "current_time": 12.0
+    }
+  ]
+}

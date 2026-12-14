@@ -1,0 +1,57 @@
+{
+  "sentences": [
+    {
+      "sentence": "That's right.",
+      "start": 9.0,
+      "end": 9.0
+    },
+    {
+      "sentence": ". His expression seems very serious, and there are people behind him holding signs.",
+      "start": 9.0,
+      "end": 14.0
+    },
+    {
+      "sentence": "I guess he might be in the middle of some kind of important discussion.",
+      "start": 14.0,
+      "end": 17.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " That's right. His",
+      "current_time": 9.0
+    },
+    {
+      "text": " expression seems",
+      "current_time": 10.0
+    },
+    {
+      "text": " very serious, and",
+      "current_time": 11.0
+    },
+    {
+      "text": " there are people",
+      "current_time": 12.0
+    },
+    {
+      "text": " behind him holding",
+      "current_time": 13.0
+    },
+    {
+      "text": " signs. I",
+      "current_time": 14.0
+    },
+    {
+      "text": " guess he might",
+      "current_time": 15.0
+    },
+    {
+      "text": " be in the middle of some kind",
+      "current_time": 16.0
+    },
+    {
+      "text": " of important discussion.",
+      "current_time": 17.0
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "total_ids": 66,
+  "total_possible": 66,
+  "base_score": 56,
+  "head_score": 55,
+  "delta": -1,
+  "gained_ids": [
+    "7"
+  ],
+  "lost_ids": [
+    "12",
+    "22"
+  ],
+  "gained_count": 1,
+  "lost_count": 2,
+  "both_pass_count": 54,
+  "both_fail_count": 9,
+  "cohort": {
+    "count": 66,
+    "excluded_ids": [],
+    "base": {
+      "busy_rtf": 3.1202883923365228,
+      "fixed_base_rtf": 3.1202883923365228,
+      "generation_ms": 12591.131196969696,
+      "audio_ms": 4559.393939393939
+    },
+    "head": {
+      "busy_rtf": 1.8726906282317604,
+      "fixed_base_rtf": 1.9347219140505558,
+      "generation_ms": 7805.487227272727,
+      "audio_ms": 4592.121212121212
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yeah, he' s also using a tablet right now.",
+      "start": 16.0,
+      "end": 20.0
+    },
+    {
+      "sentence": ". I think it's iPad Pro.",
+      "start": 20.0,
+      "end": 22.114
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yeah, he'",
+      "current_time": 16.0
+    },
+    {
+      "text": " s also",
+      "current_time": 17.0
+    },
+    {
+      "text": " using a tablet",
+      "current_time": 18.0
+    },
+    {
+      "text": " right now. I",
+      "current_time": 20.0
+    },
+    {
+      "text": " think it's iPad",
+      "current_time": 21.114
+    },
+    {
+      "text": " Pro.",
+      "current_time": 22.114
+    }
+  ]
+}

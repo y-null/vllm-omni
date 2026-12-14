@@ -1,0 +1,41 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, they are not on the street.",
+      "start": 32.0,
+      "end": 34.0
+    },
+    {
+      "sentence": "They're in a room together.",
+      "start": 32.0,
+      "end": 34.0
+    },
+    {
+      "sentence": ". The three women seem to be getting ready for something.",
+      "start": 34.0,
+      "end": 37.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, they are not on",
+      "current_time": 32.0
+    },
+    {
+      "text": " the street. They're in a room together. The",
+      "current_time": 34.0
+    },
+    {
+      "text": " three women seem to be",
+      "current_time": 35.0
+    },
+    {
+      "text": " getting ready for",
+      "current_time": 36.0
+    },
+    {
+      "text": " something.",
+      "current_time": 37.0
+    }
+  ]
+}

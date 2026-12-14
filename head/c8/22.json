@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence": "I don't think so.",
+      "start": 50.0,
+      "end": 50.0
+    },
+    {
+      "sentence": ". The person seems to be quite focused on his movements, and there are no obvious signs of external distractions.",
+      "start": 50.0,
+      "end": 56.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " I don't think so. The",
+      "current_time": 50.0
+    },
+    {
+      "text": " person seems to be quite",
+      "current_time": 51.0
+    },
+    {
+      "text": " focused on",
+      "current_time": 52.0
+    },
+    {
+      "text": " his movements, and",
+      "current_time": 53.0
+    },
+    {
+      "text": " there are no",
+      "current_time": 54.0
+    },
+    {
+      "text": " obvious signs of",
+      "current_time": 55.0
+    },
+    {
+      "text": " external distractions.",
+      "current_time": 56.0
+    }
+  ]
+}
