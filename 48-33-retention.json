@@ -1,0 +1,130 @@
+{
+  "note": "Separate instrumented replay, not the original run. Same question and 6eea9219c. Input ranges are inclusive. Gap offsets are half-open token intervals.",
+  "case": "sovbench/48-33",
+  "question_start_s": 246,
+  "question_sha256": "c465ff95158ce63935c3de646c55a216d5f3e30fd8596d552141a32aae3032b2",
+  "gold": "B",
+  "answer": "B",
+  "outputs": {
+    "response.output_audio_transcript.delta": " B",
+    "response.output_text.delta": ""
+  },
+  "trims": [
+    {
+      "seq": 101,
+      "dropped_token_intervals": [
+        [
+          479,
+          558
+        ],
+        [
+          953,
+          4034
+        ]
+      ],
+      "kept_input_ranges": [
+        [
+          1,
+          5
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          51,
+          100
+        ]
+      ]
+    },
+    {
+      "seq": 141,
+      "dropped_token_intervals": [
+        [
+          84,
+          1348
+        ],
+        [
+          1743,
+          2849
+        ],
+        [
+          3244,
+          4034
+        ]
+      ],
+      "kept_input_ranges": [
+        [
+          57,
+          61
+        ],
+        [
+          76,
+          80
+        ],
+        [
+          91,
+          140
+        ]
+      ]
+    },
+    {
+      "seq": 181,
+      "dropped_token_intervals": [
+        [
+          84,
+          321
+        ],
+        [
+          479,
+          716
+        ],
+        [
+          874,
+          4034
+        ]
+      ],
+      "kept_input_ranges": [
+        [
+          60,
+          61
+        ],
+        [
+          79,
+          80
+        ],
+        [
+          131,
+          180
+        ]
+      ]
+    },
+    {
+      "seq": 227,
+      "dropped_token_intervals": [
+        [
+          242,
+          2612
+        ],
+        [
+          3244,
+          4034
+        ]
+      ],
+      "kept_input_ranges": [
+        [
+          60,
+          61
+        ],
+        [
+          159,
+          166
+        ],
+        [
+          177,
+          226
+        ]
+      ]
+    }
+  ]
+}

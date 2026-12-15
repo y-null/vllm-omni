@@ -1,0 +1,104 @@
+[
+  {
+    "revision": "3d743f5d5",
+    "case": "meminstream-holdout-438",
+    "extra_frame_at_ms": 801.4174941927195,
+    "extra_frame_sha256": "f5590ce217879145fe788f30d24a96811d6e12a82b676c7d176f3c2fe6559894",
+    "received_time_and_duration_ms": [
+      [
+        217.0,
+        40.0
+      ],
+      [
+        1026.8,
+        760.0
+      ]
+    ],
+    "first_gap_ms": 769.8
+  },
+  {
+    "revision": "3d743f5d5",
+    "case": "meminstream-compare-1239",
+    "extra_frame_at_ms": 802.2764883935452,
+    "extra_frame_sha256": "b87b9545646d3299df1a0873fea986ca88cd80c31ad8bd04613654bb06ddd32a",
+    "received_time_and_duration_ms": [
+      [
+        225.4,
+        480.0
+      ],
+      [
+        1038.4,
+        400.0
+      ]
+    ],
+    "first_gap_ms": 333.0
+  },
+  {
+    "revision": "3d743f5d5",
+    "case": "meminstream-holdout-164",
+    "extra_frame_at_ms": 801.8859606236219,
+    "extra_frame_sha256": "29fe1b2c5c077d9a90b5136cf98fff6435156929179013396a425488a7076c45",
+    "received_time_and_duration_ms": [
+      [
+        228.2,
+        120.0
+      ],
+      [
+        1046.6,
+        800.0
+      ]
+    ],
+    "first_gap_ms": 698.4
+  },
+  {
+    "revision": "6eea9219c",
+    "case": "meminstream-holdout-438",
+    "extra_frame_at_ms": 800.3967218101025,
+    "extra_frame_sha256": "f5590ce217879145fe788f30d24a96811d6e12a82b676c7d176f3c2fe6559894",
+    "received_time_and_duration_ms": [
+      [
+        202.8,
+        40.0
+      ],
+      [
+        416.1,
+        840.0
+      ]
+    ],
+    "first_gap_ms": 173.3
+  },
+  {
+    "revision": "6eea9219c",
+    "case": "meminstream-compare-1239",
+    "extra_frame_at_ms": 800.8607309311628,
+    "extra_frame_sha256": "b87b9545646d3299df1a0873fea986ca88cd80c31ad8bd04613654bb06ddd32a",
+    "received_time_and_duration_ms": [
+      [
+        220.8,
+        480.0
+      ],
+      [
+        685.8,
+        400.0
+      ]
+    ],
+    "first_gap_ms": 0
+  },
+  {
+    "revision": "6eea9219c",
+    "case": "meminstream-holdout-164",
+    "extra_frame_at_ms": 801.1015150696039,
+    "extra_frame_sha256": "29fe1b2c5c077d9a90b5136cf98fff6435156929179013396a425488a7076c45",
+    "received_time_and_duration_ms": [
+      [
+        219.5,
+        120.0
+      ],
+      [
+        443.7,
+        800.0
+      ]
+    ],
+    "first_gap_ms": 104.2
+  }
+]
