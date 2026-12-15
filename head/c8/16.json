@@ -1,0 +1,40 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, he is wearing glasses now.",
+      "start": 27.0,
+      "end": 29.0
+    },
+    {
+      "sentence": ". But maybe you didn't notice because his glasses are thin and subtle?",
+      "start": 29.0,
+      "end": 32.04
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, he",
+      "current_time": 27.0
+    },
+    {
+      "text": " is wearing glasses",
+      "current_time": 28.0
+    },
+    {
+      "text": " now. But maybe you didn't",
+      "current_time": 29.0
+    },
+    {
+      "text": " notice because his glasses",
+      "current_time": 30.0
+    },
+    {
+      "text": " are thin",
+      "current_time": 31.04
+    },
+    {
+      "text": " and subtle?",
+      "current_time": 32.04
+    }
+  ]
+}

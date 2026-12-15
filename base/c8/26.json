@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yeah, there are two people in the drawing.",
+      "start": 39.0,
+      "end": 41.0
+    },
+    {
+      "sentence": ". I think one is a doctor, and another looks like a nurse.",
+      "start": 41.0,
+      "end": 45.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yeah, there",
+      "current_time": 39.0
+    },
+    {
+      "text": " are two people in",
+      "current_time": 40.0
+    },
+    {
+      "text": " the drawing. I",
+      "current_time": 41.0
+    },
+    {
+      "text": " think one is a doctor,",
+      "current_time": 42.0
+    },
+    {
+      "text": " and another",
+      "current_time": 43.0
+    },
+    {
+      "text": " looks like",
+      "current_time": 44.0
+    },
+    {
+      "text": " a nurse.",
+      "current_time": 45.0
+    }
+  ]
+}

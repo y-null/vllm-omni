@@ -1,0 +1,78 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, there are only two people playing the music.",
+      "start": 45.0,
+      "end": 47.0
+    },
+    {
+      "sentence": ". They are sitting on a red sofa in this video, and they both play ukuleles.",
+      "start": 47.0,
+      "end": 51.0
+    },
+    {
+      "sentence": "The person on the left is wearing a white top with blue jeans while the one on the right is dressed in a light blue top paired with gray pants.",
+      "start": 51.0,
+      "end": 58.0
+    },
+    {
+      "sentence": "Their playing appears very skilled.",
+      "start": 58.0,
+      "end": 59.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, there are only two people",
+      "current_time": 45.0
+    },
+    {
+      "text": " playing the music. They",
+      "current_time": 47.0
+    },
+    {
+      "text": " are sitting on",
+      "current_time": 48.0
+    },
+    {
+      "text": " a red sofa in",
+      "current_time": 49.0
+    },
+    {
+      "text": " this video, and they",
+      "current_time": 50.0
+    },
+    {
+      "text": " both play ukuleles. The",
+      "current_time": 51.0
+    },
+    {
+      "text": " person on the left is",
+      "current_time": 52.0
+    },
+    {
+      "text": " wearing a white top with blue jeans while",
+      "current_time": 53.0
+    },
+    {
+      "text": " the one on the right is",
+      "current_time": 55.0
+    },
+    {
+      "text": " dressed in a light blue",
+      "current_time": 56.0
+    },
+    {
+      "text": " top paired with gray",
+      "current_time": 57.0
+    },
+    {
+      "text": " pants. Their",
+      "current_time": 58.0
+    },
+    {
+      "text": " playing appears very skilled.",
+      "current_time": 59.0
+    }
+  ]
+}

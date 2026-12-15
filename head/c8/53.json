@@ -1,0 +1,53 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, she's wearing a yellow short-sleeved.",
+      "start": 5.0,
+      "end": 7.0
+    },
+    {
+      "sentence": ". t-shirt and her hair is half black and half blue.",
+      "start": 7.0,
+      "end": 12.0
+    },
+    {
+      "sentence": "She looks really pretty.",
+      "start": 12.0,
+      "end": 13.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, she's wearing",
+      "current_time": 5.0
+    },
+    {
+      "text": " a yellow short-sleeved.",
+      "current_time": 7.0
+    },
+    {
+      "text": " t-shirt",
+      "current_time": 8.0
+    },
+    {
+      "text": " and her",
+      "current_time": 9.0
+    },
+    {
+      "text": " hair is half",
+      "current_time": 10.0
+    },
+    {
+      "text": " black and half",
+      "current_time": 11.0
+    },
+    {
+      "text": " blue. She looks",
+      "current_time": 12.0
+    },
+    {
+      "text": " really pretty.",
+      "current_time": 13.0
+    }
+  ]
+}

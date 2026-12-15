@@ -1,0 +1,32 @@
+{
+  "sentences": [
+    {
+      "sentence": "She's not wearing a purple dress though.",
+      "start": 16.0,
+      "end": 17.0
+    },
+    {
+      "sentence": ". It's blue, and she looks really graceful playing the violin.",
+      "start": 17.0,
+      "end": 19.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " She's not wearing a purple dress",
+      "current_time": 16.0
+    },
+    {
+      "text": " though. It's blue, and she looks really",
+      "current_time": 17.0
+    },
+    {
+      "text": " graceful playing",
+      "current_time": 18.0
+    },
+    {
+      "text": " the violin.",
+      "current_time": 19.0
+    }
+  ]
+}

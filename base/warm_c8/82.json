@@ -1,0 +1,32 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, it's actually a long curly wig.",
+      "start": 36.0,
+      "end": 37.0
+    },
+    {
+      "sentence": ". It looks really beautiful too.",
+      "start": 37.0,
+      "end": 39.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, it's actually",
+      "current_time": 36.0
+    },
+    {
+      "text": " a long curly wig.",
+      "current_time": 37.0
+    },
+    {
+      "text": " It looks really",
+      "current_time": 38.0
+    },
+    {
+      "text": " beautiful too.",
+      "current_time": 39.0
+    }
+  ]
+}

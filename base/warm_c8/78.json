@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence": "The man in the middle is playing a clarinet.",
+      "start": 6.0,
+      "end": 6.0
+    },
+    {
+      "sentence": ". He also wears sunglasses, too.",
+      "start": 6.0,
+      "end": 9.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " The man in the middle is playing a clarinet. He",
+      "current_time": 6.0
+    },
+    {
+      "text": " also wears",
+      "current_time": 7.0
+    },
+    {
+      "text": " sunglasses, too.",
+      "current_time": 9.0
+    }
+  ]
+}

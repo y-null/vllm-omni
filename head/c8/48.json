@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, it's not moving.",
+      "start": 26.0,
+      "end": 26.0
+    },
+    {
+      "sentence": ". It's just parked on the ground right now.",
+      "start": 26.0,
+      "end": 28.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, it's not moving.",
+      "current_time": 26.0
+    },
+    {
+      "text": " It's just parked on",
+      "current_time": 27.0
+    },
+    {
+      "text": " the ground right now.",
+      "current_time": 28.0
+    }
+  ]
+}

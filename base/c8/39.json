@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, it's not.",
+      "start": 30.0,
+      "end": 30.0
+    },
+    {
+      "sentence": ". The smiley face on the hat wearing child's clothing is mostly yellow.",
+      "start": 30.0,
+      "end": 34.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, it's not. The",
+      "current_time": 30.0
+    },
+    {
+      "text": " smiley face",
+      "current_time": 31.0
+    },
+    {
+      "text": " on the hat wearing child's",
+      "current_time": 32.0
+    },
+    {
+      "text": " clothing is",
+      "current_time": 33.0
+    },
+    {
+      "text": " mostly yellow.",
+      "current_time": 34.0
+    }
+  ]
+}

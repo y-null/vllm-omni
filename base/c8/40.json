@@ -1,0 +1,58 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, they are not on the street.",
+      "start": 32.0,
+      "end": 34.0
+    },
+    {
+      "sentence": "They're in a room together.",
+      "start": 32.0,
+      "end": 34.0
+    },
+    {
+      "sentence": ". The first two women were dancing happily and then another woman walked into the room.",
+      "start": 34.0,
+      "end": 38.0
+    },
+    {
+      "sentence": "They seem to be friends talking about going to a party later.",
+      "start": 38.0,
+      "end": 41.713
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, they are not on",
+      "current_time": 32.0
+    },
+    {
+      "text": " the street. They're in a room together. The",
+      "current_time": 34.0
+    },
+    {
+      "text": " first two women were dancing",
+      "current_time": 35.0
+    },
+    {
+      "text": " happily",
+      "current_time": 36.0
+    },
+    {
+      "text": " and then another woman",
+      "current_time": 37.0
+    },
+    {
+      "text": " walked into the room. They",
+      "current_time": 38.0
+    },
+    {
+      "text": " seem to be friends talking about going",
+      "current_time": 40.713
+    },
+    {
+      "text": " to a party later.",
+      "current_time": 41.713
+    }
+  ]
+}

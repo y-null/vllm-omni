@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yeah, there are two people in a doctor's outfit.",
+      "start": 39.0,
+      "end": 41.0
+    },
+    {
+      "sentence": ". And she's also drawn some flowers beside the frog and mushroom.",
+      "start": 41.0,
+      "end": 45.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yeah, there",
+      "current_time": 39.0
+    },
+    {
+      "text": " are two people in",
+      "current_time": 40.0
+    },
+    {
+      "text": " a doctor's outfit.",
+      "current_time": 41.0
+    },
+    {
+      "text": " And she's also",
+      "current_time": 42.0
+    },
+    {
+      "text": " drawn some flowers",
+      "current_time": 43.0
+    },
+    {
+      "text": " beside the",
+      "current_time": 44.0
+    },
+    {
+      "text": " frog and mushroom.",
+      "current_time": 45.0
+    }
+  ]
+}

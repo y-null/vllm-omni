@@ -1,0 +1,32 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yeah, her music really goes well with the scenery and makes people feel calm.",
+      "start": 49.0,
+      "end": 53.0
+    },
+    {
+      "sentence": ".",
+      "start": 53.0,
+      "end": 53.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yeah, her music",
+      "current_time": 49.0
+    },
+    {
+      "text": " really goes well",
+      "current_time": 50.0
+    },
+    {
+      "text": " with the scenery and makes",
+      "current_time": 51.0
+    },
+    {
+      "text": " people feel calm.",
+      "current_time": 53.0
+    }
+  ]
+}

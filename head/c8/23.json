@@ -1,0 +1,40 @@
+{
+  "sentences": [
+    {
+      "sentence": "I see you are really fond of her violin music.",
+      "start": 50.0,
+      "end": 51.0
+    },
+    {
+      "sentence": ". She is indeed very skilled, and the sound of the violin resonates with nature.",
+      "start": 51.0,
+      "end": 56.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " I see you are really fond",
+      "current_time": 50.0
+    },
+    {
+      "text": " of her violin music. She",
+      "current_time": 51.0
+    },
+    {
+      "text": " is indeed very skilled,",
+      "current_time": 53.0
+    },
+    {
+      "text": " and the",
+      "current_time": 54.0
+    },
+    {
+      "text": " sound of the violin",
+      "current_time": 55.0
+    },
+    {
+      "text": " resonates with nature.",
+      "current_time": 56.0
+    }
+  ]
+}

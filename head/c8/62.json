@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, the color of the background behind her is purple.",
+      "start": 50.0,
+      "end": 54.0
+    },
+    {
+      "sentence": ".",
+      "start": 54.0,
+      "end": 54.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, the",
+      "current_time": 50.0
+    },
+    {
+      "text": " color of the background",
+      "current_time": 51.0
+    },
+    {
+      "text": " behind",
+      "current_time": 52.0
+    },
+    {
+      "text": " her is",
+      "current_time": 53.0
+    },
+    {
+      "text": " purple.",
+      "current_time": 54.0
+    }
+  ]
+}

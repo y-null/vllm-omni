@@ -1,0 +1,62 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, she is wearing a pair of yellow shoes.",
+      "start": 7.0,
+      "end": 9.0
+    },
+    {
+      "sentence": ". Look, the girl's hair is red and her dress is blue.",
+      "start": 9.0,
+      "end": 12.0
+    },
+    {
+      "sentence": "She is holding a black sword above her head.",
+      "start": 13.0,
+      "end": 15.0
+    },
+    {
+      "sentence": ".",
+      "start": 15.0,
+      "end": 15.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, she is",
+      "current_time": 7.0
+    },
+    {
+      "text": " wearing a pair of",
+      "current_time": 8.0
+    },
+    {
+      "text": " yellow shoes. Look, the",
+      "current_time": 9.0
+    },
+    {
+      "text": " girl's hair",
+      "current_time": 10.0
+    },
+    {
+      "text": " is red and her",
+      "current_time": 11.0
+    },
+    {
+      "text": " dress is blue.",
+      "current_time": 12.0
+    },
+    {
+      "text": " She is holding",
+      "current_time": 13.0
+    },
+    {
+      "text": " a black sword above",
+      "current_time": 14.0
+    },
+    {
+      "text": " her head.",
+      "current_time": 15.0
+    }
+  ]
+}

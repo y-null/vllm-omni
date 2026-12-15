@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, there are three sixes printed on her clothes.",
+      "start": 20.0,
+      "end": 22.0
+    },
+    {
+      "sentence": ".",
+      "start": 22.0,
+      "end": 22.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, there are three",
+      "current_time": 20.0
+    },
+    {
+      "text": " sixes printed",
+      "current_time": 21.0
+    },
+    {
+      "text": " on her clothes.",
+      "current_time": 22.0
+    }
+  ]
+}

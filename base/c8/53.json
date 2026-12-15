@@ -1,0 +1,32 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, she's wearing a yellow short-sleeve.",
+      "start": 5.0,
+      "end": 7.0
+    },
+    {
+      "sentence": ". The color is very bright and eye-catching.",
+      "start": 7.0,
+      "end": 10.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, she's wearing",
+      "current_time": 5.0
+    },
+    {
+      "text": " a yellow short-sleeve. The",
+      "current_time": 7.0
+    },
+    {
+      "text": " color is very",
+      "current_time": 8.0
+    },
+    {
+      "text": " bright and eye-catching.",
+      "current_time": 10.0
+    }
+  ]
+}

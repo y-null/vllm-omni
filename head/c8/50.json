@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, the lady in a suit isn't standing by the door.",
+      "start": 28.0,
+      "end": 30.0
+    },
+    {
+      "sentence": ". The woman who's hugging the boy is wearing white top.",
+      "start": 30.0,
+      "end": 31.999
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, the lady",
+      "current_time": 28.0
+    },
+    {
+      "text": " in a suit isn't standing",
+      "current_time": 29.0
+    },
+    {
+      "text": " by the door. The",
+      "current_time": 30.0
+    },
+    {
+      "text": " woman who's hugging the",
+      "current_time": 31.0
+    },
+    {
+      "text": " boy is wearing white top.",
+      "current_time": 31.999
+    }
+  ]
+}

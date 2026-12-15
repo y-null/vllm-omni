@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence": "I see three arrows, one pointing down, one pointing up and another pointing right.",
+      "start": 8.0,
+      "end": 13.0
+    },
+    {
+      "sentence": ". They are black, blue and black respectively.",
+      "start": 13.0,
+      "end": 17.0
+    },
+    {
+      "sentence": "Now the video switches to a scene with two bottles.",
+      "start": 18.0,
+      "end": 19.0
+    },
+    {
+      "sentence": ". The labels on them indicate that they contain HCl and NaOH solutions.",
+      "start": 19.0,
+      "end": 23.244
+    },
+    {
+      "sentence": "There is also an object next to the two bottles.",
+      "start": 23.244,
+      "end": 25.244
+    },
+    {
+      "sentence": ".",
+      "start": 25.244,
+      "end": 25.244
+    }
+  ],
+  "chunks": [
+    {
+      "text": " I see three arrows,",
+      "current_time": 8.0
+    },
+    {
+      "text": " one",
+      "current_time": 9.0
+    },
+    {
+      "text": " pointing down, one",
+      "current_time": 10.0
+    },
+    {
+      "text": " pointing up",
+      "current_time": 11.0
+    },
+    {
+      "text": " and another pointing",
+      "current_time": 12.0
+    },
+    {
+      "text": " right. They",
+      "current_time": 13.0
+    },
+    {
+      "text": " are black, blue and",
+      "current_time": 15.0
+    },
+    {
+      "text": " black respectively.",
+      "current_time": 17.0
+    },
+    {
+      "text": " Now the video switches to",
+      "current_time": 18.0
+    },
+    {
+      "text": " a scene with two bottles.",
+      "current_time": 19.0
+    },
+    {
+      "text": " The labels on",
+      "current_time": 20.0
+    },
+    {
+      "text": " them indicate that",
+      "current_time": 21.244
+    },
+    {
+      "text": " they contain HCl",
+      "current_time": 22.244
+    },
+    {
+      "text": " and NaOH solutions. There is",
+      "current_time": 23.244
+    },
+    {
+      "text": " also an object",
+      "current_time": 24.244
+    },
+    {
+      "text": " next to the two bottles.",
+      "current_time": 25.244
+    }
+  ]
+}

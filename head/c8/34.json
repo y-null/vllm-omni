@@ -1,0 +1,54 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, they are paddling in a small boat on the screen.",
+      "start": 14.0,
+      "end": 17.0
+    },
+    {
+      "sentence": ". The background is blue and there are some trees around.",
+      "start": 17.0,
+      "end": 19.0
+    },
+    {
+      "sentence": "It's quite lovely.",
+      "start": 20.0,
+      "end": 20.0
+    },
+    {
+      "sentence": ".",
+      "start": 20.0,
+      "end": 20.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, they are paddling",
+      "current_time": 14.0
+    },
+    {
+      "text": " in a",
+      "current_time": 15.0
+    },
+    {
+      "text": " small boat on",
+      "current_time": 16.0
+    },
+    {
+      "text": " the screen. The",
+      "current_time": 17.0
+    },
+    {
+      "text": " background is blue and",
+      "current_time": 18.0
+    },
+    {
+      "text": " there are some trees around.",
+      "current_time": 19.0
+    },
+    {
+      "text": " It's quite lovely.",
+      "current_time": 20.0
+    }
+  ]
+}

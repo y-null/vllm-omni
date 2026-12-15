@@ -1,0 +1,37 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, it's pink.",
+      "start": 36.0,
+      "end": 36.0
+    },
+    {
+      "sentence": ". It's not straight.",
+      "start": 36.0,
+      "end": 37.0
+    },
+    {
+      "sentence": "It's wavy and she's still working on her wig right now.",
+      "start": 37.0,
+      "end": 39.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, it's pink.",
+      "current_time": 36.0
+    },
+    {
+      "text": " It's not straight. It's wavy",
+      "current_time": 37.0
+    },
+    {
+      "text": " and she's still working on",
+      "current_time": 38.0
+    },
+    {
+      "text": " her wig right now.",
+      "current_time": 39.0
+    }
+  ]
+}

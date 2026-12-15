@@ -1,0 +1,24 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, it's not.",
+      "start": 48.0,
+      "end": 48.0
+    },
+    {
+      "sentence": ". The wall behind her is white.",
+      "start": 48.0,
+      "end": 49.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, it's not. The wall behind her",
+      "current_time": 48.0
+    },
+    {
+      "text": " is white.",
+      "current_time": 49.0
+    }
+  ]
+}

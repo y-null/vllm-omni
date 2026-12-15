@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yeah, it' s very bright and comfortable looking.",
+      "start": 15.0,
+      "end": 18.0
+    },
+    {
+      "sentence": ".",
+      "start": 18.0,
+      "end": 18.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yeah, it'",
+      "current_time": 15.0
+    },
+    {
+      "text": " s very",
+      "current_time": 17.0
+    },
+    {
+      "text": " bright and comfortable looking.",
+      "current_time": 18.0
+    }
+  ]
+}

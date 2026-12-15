@@ -1,0 +1,40 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, the girl is not talking right now.",
+      "start": 12.0,
+      "end": 14.0
+    },
+    {
+      "sentence": ". It's a man speaking in front of the camera and he's wearing a gray vest.",
+      "start": 14.0,
+      "end": 17.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, the girl",
+      "current_time": 12.0
+    },
+    {
+      "text": " is not talking right",
+      "current_time": 13.0
+    },
+    {
+      "text": " now. It's",
+      "current_time": 14.0
+    },
+    {
+      "text": " a man speaking in",
+      "current_time": 15.0
+    },
+    {
+      "text": " front of the camera and",
+      "current_time": 16.0
+    },
+    {
+      "text": " he's wearing a gray vest.",
+      "current_time": 17.0
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, no she has straight hair.",
+      "start": 46.0,
+      "end": 48.0
+    },
+    {
+      "sentence": ".",
+      "start": 48.0,
+      "end": 48.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, no she",
+      "current_time": 46.0
+    },
+    {
+      "text": " has straight",
+      "current_time": 47.0
+    },
+    {
+      "text": " hair.",
+      "current_time": 48.0
+    }
+  ]
+}
