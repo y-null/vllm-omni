@@ -1,0 +1,32 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, he is not wearing sunglasses.",
+      "start": 32.0,
+      "end": 33.0
+    },
+    {
+      "sentence": ". He wears eyeglasses, but I don't think he's intoxicated.",
+      "start": 33.0,
+      "end": 37.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, he is not wearing",
+      "current_time": 32.0
+    },
+    {
+      "text": " sunglasses. He",
+      "current_time": 33.0
+    },
+    {
+      "text": " wears eyeglasses, but",
+      "current_time": 35.0
+    },
+    {
+      "text": " I don't think he's intoxicated.",
+      "current_time": 37.0
+    }
+  ]
+}

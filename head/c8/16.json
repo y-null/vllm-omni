@@ -1,0 +1,40 @@
+{
+  "sentences": [
+    {
+      "sentence": "I remember that the man wearing glasses was talking at first.",
+      "start": 27.0,
+      "end": 29.0
+    },
+    {
+      "sentence": ". But now it's someone else who isn't wearing glasses.",
+      "start": 29.0,
+      "end": 32.04
+    }
+  ],
+  "chunks": [
+    {
+      "text": " I remember that",
+      "current_time": 27.0
+    },
+    {
+      "text": " the man wearing glasses was talking",
+      "current_time": 28.0
+    },
+    {
+      "text": " at first. But",
+      "current_time": 29.0
+    },
+    {
+      "text": " now it's someone",
+      "current_time": 30.0
+    },
+    {
+      "text": " else who",
+      "current_time": 31.04
+    },
+    {
+      "text": " isn't wearing glasses.",
+      "current_time": 32.04
+    }
+  ]
+}

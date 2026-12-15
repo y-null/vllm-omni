@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, she looks very graceful.",
+      "start": 22.0,
+      "end": 23.0
+    },
+    {
+      "sentence": ". The music must be beautiful too.",
+      "start": 23.0,
+      "end": 26.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, she looks",
+      "current_time": 22.0
+    },
+    {
+      "text": " very graceful.",
+      "current_time": 23.0
+    },
+    {
+      "text": " The music",
+      "current_time": 24.0
+    },
+    {
+      "text": " must be beautiful",
+      "current_time": 25.0
+    },
+    {
+      "text": " too.",
+      "current_time": 26.0
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "sentences": [
+    {
+      "sentence": "I totally agree with you.",
+      "start": 50.0,
+      "end": 51.0
+    },
+    {
+      "sentence": ". The girl's violin playing is really great and her movements are so smooth, it seems like she's been practicing for a long time.",
+      "start": 51.0,
+      "end": 59.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " I totally agree",
+      "current_time": 50.0
+    },
+    {
+      "text": " with you. The girl's violin playing",
+      "current_time": 51.0
+    },
+    {
+      "text": " is really",
+      "current_time": 53.0
+    },
+    {
+      "text": " great and her movements are so",
+      "current_time": 54.0
+    },
+    {
+      "text": " smooth, it",
+      "current_time": 56.0
+    },
+    {
+      "text": " seems like",
+      "current_time": 57.0
+    },
+    {
+      "text": " she's been practicing for",
+      "current_time": 58.0
+    },
+    {
+      "text": " a long time.",
+      "current_time": 59.0
+    }
+  ]
+}

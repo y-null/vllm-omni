@@ -1,0 +1,58 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, the two men playing the violin are indeed very elegant.",
+      "start": 30.0,
+      "end": 33.227
+    },
+    {
+      "sentence": ". One of them is wearing glasses.",
+      "start": 33.227,
+      "end": 34.227
+    },
+    {
+      "sentence": "They're both dressed in black suits and their movements are graceful.",
+      "start": 35.227,
+      "end": 37.227
+    },
+    {
+      "sentence": ".",
+      "start": 37.227,
+      "end": 37.227
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, the two men",
+      "current_time": 30.0
+    },
+    {
+      "text": " playing the violin are",
+      "current_time": 31.0
+    },
+    {
+      "text": " indeed very",
+      "current_time": 32.0
+    },
+    {
+      "text": " elegant. One of them is wearing",
+      "current_time": 33.227
+    },
+    {
+      "text": " glasses.",
+      "current_time": 34.227
+    },
+    {
+      "text": " They're both dressed in black suits",
+      "current_time": 35.227
+    },
+    {
+      "text": " and their movements",
+      "current_time": 36.227
+    },
+    {
+      "text": " are graceful.",
+      "current_time": 37.227
+    }
+  ]
+}

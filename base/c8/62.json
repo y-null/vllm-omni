@@ -1,0 +1,64 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, the color of the background behind the girl who is speaking in the video is not black.",
+      "start": 52.0,
+      "end": 59.0
+    },
+    {
+      "sentence": ". It appears to be a purplish-pink wall with a slightly textured surface.",
+      "start": 59.0,
+      "end": 65.029
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, the",
+      "current_time": 52.0
+    },
+    {
+      "text": " color of the background",
+      "current_time": 53.0
+    },
+    {
+      "text": " behind",
+      "current_time": 54.0
+    },
+    {
+      "text": " the girl who is",
+      "current_time": 55.0
+    },
+    {
+      "text": " speaking in the video",
+      "current_time": 57.0
+    },
+    {
+      "text": " is not",
+      "current_time": 58.0
+    },
+    {
+      "text": " black. It",
+      "current_time": 59.0
+    },
+    {
+      "text": " appears to",
+      "current_time": 60.0
+    },
+    {
+      "text": " be a purplish-pink",
+      "current_time": 62.029
+    },
+    {
+      "text": " wall with",
+      "current_time": 63.029
+    },
+    {
+      "text": " a slightly textured",
+      "current_time": 64.029
+    },
+    {
+      "text": " surface.",
+      "current_time": 65.029
+    }
+  ]
+}

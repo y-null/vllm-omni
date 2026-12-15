@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, they are in the room now.",
+      "start": 33.0,
+      "end": 34.0
+    },
+    {
+      "sentence": ". They're dancing and talking to each other.",
+      "start": 34.0,
+      "end": 35.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, they are in the",
+      "current_time": 33.0
+    },
+    {
+      "text": " room now. They're dancing",
+      "current_time": 34.0
+    },
+    {
+      "text": " and talking to each other.",
+      "current_time": 35.0
+    }
+  ]
+}

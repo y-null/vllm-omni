@@ -1,0 +1,40 @@
+{
+  "sentences": [
+    {
+      "sentence": "I see three arrows, the downward one is black, and the upward one is blue.",
+      "start": 10.0,
+      "end": 16.0
+    },
+    {
+      "sentence": ".",
+      "start": 16.0,
+      "end": 16.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " I see three arrows,",
+      "current_time": 10.0
+    },
+    {
+      "text": " the",
+      "current_time": 11.0
+    },
+    {
+      "text": " downward one is black,",
+      "current_time": 12.0
+    },
+    {
+      "text": " and",
+      "current_time": 13.0
+    },
+    {
+      "text": " the upward one",
+      "current_time": 14.0
+    },
+    {
+      "text": " is blue.",
+      "current_time": 16.0
+    }
+  ]
+}

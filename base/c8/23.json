@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence": "I know, the music sounds really sweet and soothing.",
+      "start": 50.0,
+      "end": 53.0
+    },
+    {
+      "sentence": ". It feels like a gentle breeze.",
+      "start": 53.0,
+      "end": 56.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " I know, the",
+      "current_time": 50.0
+    },
+    {
+      "text": " music sounds really",
+      "current_time": 51.0
+    },
+    {
+      "text": " sweet and soothing. It",
+      "current_time": 53.0
+    },
+    {
+      "text": " feels like",
+      "current_time": 55.0
+    },
+    {
+      "text": " a gentle breeze.",
+      "current_time": 56.0
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "sentences": [
+    {
+      "sentence": "The man in the middle is playing a clarinet.",
+      "start": 6.0,
+      "end": 6.0
+    },
+    {
+      "sentence": ". He also has on a hat and a vest.",
+      "start": 6.0,
+      "end": 10.0
+    },
+    {
+      "sentence": "Now we can see more people around them, they're probably enjoying the music as well.",
+      "start": 10.0,
+      "end": 14.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " The man in the middle is playing a clarinet. He",
+      "current_time": 6.0
+    },
+    {
+      "text": " also has",
+      "current_time": 8.0
+    },
+    {
+      "text": " on a hat and a",
+      "current_time": 9.0
+    },
+    {
+      "text": " vest. Now",
+      "current_time": 10.0
+    },
+    {
+      "text": " we can see",
+      "current_time": 11.0
+    },
+    {
+      "text": " more people around them,",
+      "current_time": 12.0
+    },
+    {
+      "text": " they're probably enjoying the",
+      "current_time": 13.0
+    },
+    {
+      "text": " music as well.",
+      "current_time": 14.0
+    }
+  ]
+}

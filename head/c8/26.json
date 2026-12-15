@@ -1,0 +1,40 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, there is a green frog and two people beside the frog.",
+      "start": 39.0,
+      "end": 42.0
+    },
+    {
+      "sentence": ". And there are also some flowers around them.",
+      "start": 42.0,
+      "end": 44.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, there",
+      "current_time": 39.0
+    },
+    {
+      "text": " is a green frog and",
+      "current_time": 40.0
+    },
+    {
+      "text": " two people beside",
+      "current_time": 41.0
+    },
+    {
+      "text": " the frog. And there",
+      "current_time": 42.0
+    },
+    {
+      "text": " are also some",
+      "current_time": 43.0
+    },
+    {
+      "text": " flowers around them.",
+      "current_time": 44.0
+    }
+  ]
+}

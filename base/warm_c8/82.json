@@ -1,0 +1,66 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, it's actually a long curly wig.",
+      "start": 36.0,
+      "end": 37.0
+    },
+    {
+      "sentence": ". She's fixing her hair now.",
+      "start": 37.0,
+      "end": 39.0
+    },
+    {
+      "sentence": "She's holding something black in her hand and putting it on the front of her head.",
+      "start": 39.0,
+      "end": 42.575
+    },
+    {
+      "sentence": "It seems like she is applying some product to her wig.",
+      "start": 42.575,
+      "end": 45.575
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, it's actually",
+      "current_time": 36.0
+    },
+    {
+      "text": " a long curly wig.",
+      "current_time": 37.0
+    },
+    {
+      "text": " She's fixing",
+      "current_time": 38.0
+    },
+    {
+      "text": " her hair now. She's",
+      "current_time": 39.0
+    },
+    {
+      "text": " holding something",
+      "current_time": 40.575
+    },
+    {
+      "text": " black in her hand and putting it on the front",
+      "current_time": 41.575
+    },
+    {
+      "text": " of her head. It seems",
+      "current_time": 42.575
+    },
+    {
+      "text": " like she is applying",
+      "current_time": 43.575
+    },
+    {
+      "text": " some product to",
+      "current_time": 44.575
+    },
+    {
+      "text": " her wig.",
+      "current_time": 45.575
+    }
+  ]
+}

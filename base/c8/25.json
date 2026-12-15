@@ -1,0 +1,40 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, no piano piece was played by that black man.",
+      "start": 47.0,
+      "end": 50.0
+    },
+    {
+      "sentence": ". He is playing a saxophone at the moment.",
+      "start": 50.0,
+      "end": 54.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, no piano",
+      "current_time": 47.0
+    },
+    {
+      "text": " piece was",
+      "current_time": 48.0
+    },
+    {
+      "text": " played by that black man.",
+      "current_time": 50.0
+    },
+    {
+      "text": " He is playing",
+      "current_time": 51.0
+    },
+    {
+      "text": " a saxophone at",
+      "current_time": 52.0
+    },
+    {
+      "text": " the moment.",
+      "current_time": 54.0
+    }
+  ]
+}

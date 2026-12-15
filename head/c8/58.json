@@ -1,0 +1,32 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, those are round baubles.",
+      "start": 9.0,
+      "end": 10.0
+    },
+    {
+      "sentence": ". They're not star-shaped at all.",
+      "start": 10.0,
+      "end": 12.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, those are",
+      "current_time": 9.0
+    },
+    {
+      "text": " round baubles.",
+      "current_time": 10.0
+    },
+    {
+      "text": " They're not",
+      "current_time": 11.0
+    },
+    {
+      "text": " star-shaped at all.",
+      "current_time": 12.0
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, there are only two people playing the music.",
+      "start": 45.0,
+      "end": 47.0
+    },
+    {
+      "sentence": ". They are sitting on a red sofa in this video, and they seem to be enjoying their performance very much.",
+      "start": 47.0,
+      "end": 53.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, there are only",
+      "current_time": 45.0
+    },
+    {
+      "text": " two people",
+      "current_time": 46.0
+    },
+    {
+      "text": " playing the music. They",
+      "current_time": 47.0
+    },
+    {
+      "text": " are sitting on",
+      "current_time": 48.0
+    },
+    {
+      "text": " a red sofa in",
+      "current_time": 49.0
+    },
+    {
+      "text": " this video, and they",
+      "current_time": 50.0
+    },
+    {
+      "text": " seem to be enjoying",
+      "current_time": 51.0
+    },
+    {
+      "text": " their performance very",
+      "current_time": 52.0
+    },
+    {
+      "text": " much.",
+      "current_time": 53.0
+    }
+  ]
+}

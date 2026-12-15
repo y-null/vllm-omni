@@ -1,0 +1,2 @@
+(APIServer pid=1031312) INFO 12-15 03:21:46 [startup.py:38] vLLM server version 0.35.0, serving model openbmb/MiniCPM-o-4_5
+(StageEngineCoreProc_stage0_replica0 pid=1031941) INFO 12-15 03:26:20 [minicpmo_4_5_omni.py:2551] MiniCPM-o Ascend vision prepared 2 encoder graphs in 0.11s (13.9 MiB allocated, -66.0 MiB reserved)

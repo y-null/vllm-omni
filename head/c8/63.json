@@ -1,0 +1,48 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, the girl wearing grey clothes in the video is not wearing a black hat.",
+      "start": 49.0,
+      "end": 54.0
+    },
+    {
+      "sentence": ". She is wearing a blue hat.",
+      "start": 54.0,
+      "end": 56.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, the girl",
+      "current_time": 49.0
+    },
+    {
+      "text": " wearing grey clothes",
+      "current_time": 50.0
+    },
+    {
+      "text": " in the video",
+      "current_time": 51.0
+    },
+    {
+      "text": " is not",
+      "current_time": 52.0
+    },
+    {
+      "text": " wearing a",
+      "current_time": 53.0
+    },
+    {
+      "text": " black hat. She",
+      "current_time": 54.0
+    },
+    {
+      "text": " is wearing a",
+      "current_time": 55.0
+    },
+    {
+      "text": " blue hat.",
+      "current_time": 56.0
+    }
+  ]
+}

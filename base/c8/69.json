@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, he's not.",
+      "start": 10.0,
+      "end": 10.0
+    },
+    {
+      "sentence": ". He' s playing a saxophone right now.",
+      "start": 10.0,
+      "end": 13.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, he's not. He'",
+      "current_time": 10.0
+    },
+    {
+      "text": " s playing a saxophone",
+      "current_time": 12.0
+    },
+    {
+      "text": " right now.",
+      "current_time": 13.0
+    }
+  ]
+}

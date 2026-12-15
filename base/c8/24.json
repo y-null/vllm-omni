@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, he is standing in front of a wall making gestures and movements throughout the video.",
+      "start": 26.0,
+      "end": 32.0
+    },
+    {
+      "sentence": ".",
+      "start": 32.0,
+      "end": 32.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, he is",
+      "current_time": 26.0
+    },
+    {
+      "text": " standing in front",
+      "current_time": 28.0
+    },
+    {
+      "text": " of a wall",
+      "current_time": 29.0
+    },
+    {
+      "text": " making gestures and movements",
+      "current_time": 30.0
+    },
+    {
+      "text": " throughout the video.",
+      "current_time": 32.0
+    }
+  ]
+}

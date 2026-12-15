@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, she's wearing a smart watch on her left wrist.",
+      "start": 26.0,
+      "end": 29.0
+    },
+    {
+      "sentence": ".",
+      "start": 29.0,
+      "end": 29.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, she's wearing a smart",
+      "current_time": 26.0
+    },
+    {
+      "text": " watch on her",
+      "current_time": 28.0
+    },
+    {
+      "text": " left wrist.",
+      "current_time": 29.0
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, he plays the guitar.",
+      "start": 7.0,
+      "end": 9.0
+    },
+    {
+      "sentence": ". And the man on the left plays a trumpet.",
+      "start": 9.0,
+      "end": 12.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, he plays",
+      "current_time": 7.0
+    },
+    {
+      "text": " the guitar. And",
+      "current_time": 9.0
+    },
+    {
+      "text": " the man on the",
+      "current_time": 10.0
+    },
+    {
+      "text": " left plays",
+      "current_time": 11.0
+    },
+    {
+      "text": " a trumpet.",
+      "current_time": 12.0
+    }
+  ]
+}

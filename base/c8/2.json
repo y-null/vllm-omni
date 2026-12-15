@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, it's not.",
+      "start": 8.0,
+      "end": 8.0
+    },
+    {
+      "sentence": ". The color of the cruise ship is white.",
+      "start": 8.0,
+      "end": 11.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, it's not.",
+      "current_time": 8.0
+    },
+    {
+      "text": " The color",
+      "current_time": 9.0
+    },
+    {
+      "text": " of the cruise ship is white.",
+      "current_time": 11.0
+    }
+  ]
+}

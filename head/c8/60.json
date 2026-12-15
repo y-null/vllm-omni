@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, the girl playing the violin is wearing a white short-sleeved shirt and black shorts.",
+      "start": 33.0,
+      "end": 37.0
+    },
+    {
+      "sentence": ".",
+      "start": 37.0,
+      "end": 37.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, the girl playing the violin is",
+      "current_time": 33.0
+    },
+    {
+      "text": " wearing a",
+      "current_time": 34.0
+    },
+    {
+      "text": " white short-sleeved shirt",
+      "current_time": 35.0
+    },
+    {
+      "text": " and black",
+      "current_time": 36.0
+    },
+    {
+      "text": " shorts.",
+      "current_time": 37.0
+    }
+  ]
+}

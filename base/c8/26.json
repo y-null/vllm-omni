@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, the green frog is next to a mushroom and flowers.",
+      "start": 39.0,
+      "end": 44.0
+    },
+    {
+      "sentence": ". There's also an L S D card nearby.",
+      "start": 44.0,
+      "end": 48.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, the",
+      "current_time": 39.0
+    },
+    {
+      "text": " green frog is next",
+      "current_time": 41.0
+    },
+    {
+      "text": " to a mushroom and",
+      "current_time": 43.0
+    },
+    {
+      "text": " flowers. There's",
+      "current_time": 44.0
+    },
+    {
+      "text": " also an",
+      "current_time": 45.0
+    },
+    {
+      "text": " L S",
+      "current_time": 46.0
+    },
+    {
+      "text": " D card nearby.",
+      "current_time": 48.0
+    }
+  ]
+}

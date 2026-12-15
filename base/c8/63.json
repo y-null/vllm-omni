@@ -1,0 +1,32 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, no.",
+      "start": 50.0,
+      "end": 50.0
+    },
+    {
+      "sentence": ". The girl wearing gray clothes is wearing a blue hat.",
+      "start": 50.0,
+      "end": 54.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, no. The",
+      "current_time": 50.0
+    },
+    {
+      "text": " girl wearing gray clothes",
+      "current_time": 51.0
+    },
+    {
+      "text": " is wearing a",
+      "current_time": 53.0
+    },
+    {
+      "text": " blue hat.",
+      "current_time": 54.0
+    }
+  ]
+}
