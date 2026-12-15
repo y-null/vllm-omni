@@ -1,0 +1,15 @@
+{
+  "case": "sovbench/48-33",
+  "pcm_sha256": "c465ff95158ce63935c3de646c55a216d5f3e30fd8596d552141a32aae3032b2",
+  "samples": 608614,
+  "gold": "B",
+  "answer": "B",
+  "generation_ms": 386.336,
+  "audio_duration_ms": 640.0,
+  "audio_rtf": 0.60365,
+  "outputs": {
+    "response.output_audio_transcript.delta": " B",
+    "response.output_text.delta": ""
+  },
+  "pcm16_output_sha256": "ca7f491a0a0d240556474363a5db8800039dfb63c272822250c9dda80b2e13b4"
+}
