@@ -1,0 +1,72 @@
+{
+  "text": "The first train of the morning crossed the river just as the sun came up. A few people waited on the platform with notebooks and cups of coffee. By the time the doors opened, a flock of birds had settled on the roof of the old station. A child near the window waved to the driver and counted the boats below the bridge. It was a quiet start to a long journey through the hills.",
+  "audio_duration": 22.72,
+  "ttft": 0.027622394263744354,
+  "audio_ttfp": 0.12488548643887043,
+  "e2el": 0.9480179660022259,
+  "rtf": 0.04172614286981628,
+  "chunk_times": [
+    0.12488548643887043,
+    0.15303142368793488,
+    0.18297790549695492,
+    0.21354088559746742,
+    0.24603981338441372,
+    0.27692476473748684,
+    0.30965887755155563,
+    0.3400206472724676,
+    0.3712457139045,
+    0.403055714443326,
+    0.4345312789082527,
+    0.46622414141893387,
+    0.49823166988790035,
+    0.5302689410746098,
+    0.5606514383107424,
+    0.5926152169704437,
+    0.622887022793293,
+    0.6721085328608751,
+    0.7202135790139437,
+    0.771457439288497,
+    0.8201184328645468,
+    0.8682829849421978,
+    0.9211922734975815
+  ],
+  "chunk_sizes": [
+    40320,
+    48000,
+    48000,
+    48000,
+    48000,
+    48000,
+    48000,
+    48000,
+    48000,
+    48000,
+    48000,
+    48000,
+    48000,
+    48000,
+    48000,
+    48000,
+    48000,
+    48000,
+    48000,
+    48000,
+    48000,
+    48000,
+    42240
+  ],
+  "format": [
+    1,
+    2,
+    24000
+  ],
+  "finish": [
+    "stop"
+  ],
+  "done": true,
+  "continuity": {
+    "max_underrun_s": 0.0,
+    "underrun_event_count": 0,
+    "is_continuous": true
+  }
+}
