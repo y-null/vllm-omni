@@ -1,0 +1,47 @@
+[
+  {
+    "completed": 32,
+    "failed": 0,
+    "mean_audio_rtf": 0.04760425873637526,
+    "mean_audio_ttfp_ms": 92.36435452476144,
+    "p99_audio_ttfp_ms": 103.26726408675313,
+    "mean_e2el_ms": 193.13179183518514,
+    "audio_throughput": 21.401337611233345
+  },
+  {
+    "completed": 256,
+    "failed": 0,
+    "mean_audio_rtf": 0.11850241848148103,
+    "mean_audio_ttfp_ms": 265.02531876030844,
+    "p99_audio_ttfp_ms": 377.92001310735935,
+    "mean_e2el_ms": 493.3101910792175,
+    "audio_throughput": 136.22962853637588
+  },
+  {
+    "completed": 512,
+    "failed": 0,
+    "mean_audio_rtf": 0.16587888121927263,
+    "mean_audio_ttfp_ms": 368.2004685579159,
+    "p99_audio_ttfp_ms": 936.3494254462421,
+    "mean_e2el_ms": 710.7146215930698,
+    "audio_throughput": 199.05681397957193
+  },
+  {
+    "completed": 1088,
+    "failed": 0,
+    "mean_audio_rtf": 0.2500576922441602,
+    "mean_audio_ttfp_ms": 550.780971051769,
+    "p99_audio_ttfp_ms": 909.8064916208383,
+    "mean_e2el_ms": 1082.0056531468736,
+    "audio_throughput": 260.81454970000436
+  },
+  {
+    "completed": 1088,
+    "failed": 0,
+    "mean_audio_rtf": 0.24717033909970876,
+    "mean_audio_ttfp_ms": 554.488094879643,
+    "p99_audio_ttfp_ms": 960.0274112075564,
+    "mean_e2el_ms": 1069.4178952972459,
+    "audio_throughput": 263.42544711866134
+  }
+]
