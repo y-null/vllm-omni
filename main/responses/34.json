@@ -1,0 +1,32 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, they are paddling in a small boat on the screen.",
+      "start": 14.0,
+      "end": 17.0
+    },
+    {
+      "sentence": ". They look like they're playing a game.",
+      "start": 17.0,
+      "end": 19.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, they are paddling in a",
+      "current_time": 14.0
+    },
+    {
+      "text": " small boat on",
+      "current_time": 15.0
+    },
+    {
+      "text": " the screen. They look like they're",
+      "current_time": 17.0
+    },
+    {
+      "text": " playing a game.",
+      "current_time": 19.0
+    }
+  ]
+}

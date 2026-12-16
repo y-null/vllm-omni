@@ -1,0 +1,32 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yeah, they are paddling in the boat.",
+      "start": 13.0,
+      "end": 15.0
+    },
+    {
+      "sentence": ". They're trying to get somewhere.",
+      "start": 15.0,
+      "end": 16.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yeah, they are paddling",
+      "current_time": 13.0
+    },
+    {
+      "text": " in the",
+      "current_time": 14.0
+    },
+    {
+      "text": " boat. They're trying",
+      "current_time": 15.0
+    },
+    {
+      "text": " to get somewhere.",
+      "current_time": 16.0
+    }
+  ]
+}

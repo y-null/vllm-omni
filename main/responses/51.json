@@ -1,0 +1,24 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, it is a motorcycle.",
+      "start": 35.0,
+      "end": 36.0
+    },
+    {
+      "sentence": ".",
+      "start": 36.0,
+      "end": 36.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, it",
+      "current_time": 35.0
+    },
+    {
+      "text": " is a motorcycle.",
+      "current_time": 36.0
+    }
+  ]
+}

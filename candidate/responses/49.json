@@ -1,0 +1,37 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, it's not seven.",
+      "start": 18.0,
+      "end": 19.0
+    },
+    {
+      "sentence": "It's six.",
+      "start": 18.0,
+      "end": 19.0
+    },
+    {
+      "sentence": ". Six, six, and six.",
+      "start": 19.0,
+      "end": 21.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, it's not",
+      "current_time": 18.0
+    },
+    {
+      "text": " seven. It's six.",
+      "current_time": 19.0
+    },
+    {
+      "text": " Six, six, and",
+      "current_time": 20.0
+    },
+    {
+      "text": " six.",
+      "current_time": 21.0
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, the girl speaking now is wearing a black leather jacket with purple hair.",
+      "start": 12.0,
+      "end": 17.0
+    },
+    {
+      "sentence": ". The person you mentioned earlier was talking before she appeared.",
+      "start": 17.0,
+      "end": 19.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, the girl",
+      "current_time": 12.0
+    },
+    {
+      "text": " speaking now is wearing a",
+      "current_time": 13.0
+    },
+    {
+      "text": " black leather jacket",
+      "current_time": 15.0
+    },
+    {
+      "text": " with purple",
+      "current_time": 16.0
+    },
+    {
+      "text": " hair. The person you",
+      "current_time": 17.0
+    },
+    {
+      "text": " mentioned earlier was",
+      "current_time": 18.0
+    },
+    {
+      "text": " talking before she appeared.",
+      "current_time": 19.0
+    }
+  ]
+}

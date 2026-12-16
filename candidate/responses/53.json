@@ -1,0 +1,32 @@
+{
+  "sentences": [
+    {
+      "sentence": "I think you're mistaken.",
+      "start": 4.0,
+      "end": 5.0
+    },
+    {
+      "sentence": ". She is wearing a yellow short sleeve.",
+      "start": 5.0,
+      "end": 7.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " I think you're",
+      "current_time": 4.0
+    },
+    {
+      "text": " mistaken. She",
+      "current_time": 5.0
+    },
+    {
+      "text": " is wearing a yellow short",
+      "current_time": 6.0
+    },
+    {
+      "text": " sleeve.",
+      "current_time": 7.0
+    }
+  ]
+}

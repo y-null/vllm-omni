@@ -1,0 +1,32 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, he's not.",
+      "start": 30.0,
+      "end": 30.0
+    },
+    {
+      "sentence": ". He is sitting on a blue vehicle while talking.",
+      "start": 30.0,
+      "end": 33.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, he's not.",
+      "current_time": 30.0
+    },
+    {
+      "text": " He is",
+      "current_time": 31.0
+    },
+    {
+      "text": " sitting on a",
+      "current_time": 32.0
+    },
+    {
+      "text": " blue vehicle while talking.",
+      "current_time": 33.0
+    }
+  ]
+}

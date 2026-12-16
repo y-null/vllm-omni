@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, he's sitting on a green sofa.",
+      "start": 8.0,
+      "end": 10.0
+    },
+    {
+      "sentence": ".",
+      "start": 10.0,
+      "end": 10.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, he's",
+      "current_time": 8.0
+    },
+    {
+      "text": " sitting on",
+      "current_time": 9.0
+    },
+    {
+      "text": " a green sofa.",
+      "current_time": 10.0
+    }
+  ]
+}

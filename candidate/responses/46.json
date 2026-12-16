@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yeah, it looks like the dog wearing red is leading right now.",
+      "start": 20.0,
+      "end": 22.0
+    },
+    {
+      "sentence": ".",
+      "start": 22.0,
+      "end": 22.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yeah, it looks like the",
+      "current_time": 20.0
+    },
+    {
+      "text": " dog wearing red is",
+      "current_time": 21.0
+    },
+    {
+      "text": " leading right now.",
+      "current_time": 22.0
+    }
+  ]
+}

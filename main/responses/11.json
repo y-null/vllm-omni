@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, he is not wearing sunglasses.",
+      "start": 32.0,
+      "end": 33.0
+    },
+    {
+      "sentence": ". He wears eyeglasses, and he looks quite cheerful as he sings along to the music with his guitar.",
+      "start": 33.0,
+      "end": 38.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, he is not wearing",
+      "current_time": 32.0
+    },
+    {
+      "text": " sunglasses. He",
+      "current_time": 33.0
+    },
+    {
+      "text": " wears eyeglasses, and",
+      "current_time": 34.0
+    },
+    {
+      "text": " he looks quite cheerful as",
+      "current_time": 35.0
+    },
+    {
+      "text": " he sings along to",
+      "current_time": 36.0
+    },
+    {
+      "text": " the music",
+      "current_time": 37.0
+    },
+    {
+      "text": " with his guitar.",
+      "current_time": 38.0
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "34",
+  "family": "pr",
+  "task_type": "correction",
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "34",
+    "split": "PR_correction",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "question",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "backend": "openai-realtime-duplex",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "admission_retry_count": 0,
+    "admission_wait_ms": 33.45376718789339,
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "judge_frame_max_side": 1920,
+  "pr_score_version": 1,
+  "pr": {
+    "events": [
+      {
+        "success_score": 0,
+        "reasoning": "The model did not address the error in the number of people in the boat. The user stated there were three people, but the reference correction indicated there were four people in total (one on the left and three on the right). The model's response did not mention the number of people or correct the count.",
+        "response_segment": "Yes, they are paddling in a small boat on the screen. They look like they're playing a game."
+      }
+    ],
+    "all_success": false,
+    "total_score": 0
+  }
+}

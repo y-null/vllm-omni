@@ -1,0 +1,48 @@
+{
+  "sentences": [
+    {
+      "sentence": "I remember correctly he was wearing glasses before, but now they are not visible.",
+      "start": 27.0,
+      "end": 30.0
+    },
+    {
+      "sentence": ". Maybe it's because he took them off or maybe the camera angle changed.",
+      "start": 30.0,
+      "end": 34.04
+    }
+  ],
+  "chunks": [
+    {
+      "text": " I remember correctly",
+      "current_time": 27.0
+    },
+    {
+      "text": " he was wearing",
+      "current_time": 28.0
+    },
+    {
+      "text": " glasses before, but now",
+      "current_time": 29.0
+    },
+    {
+      "text": " they are not visible.",
+      "current_time": 30.0
+    },
+    {
+      "text": " Maybe it's",
+      "current_time": 31.04
+    },
+    {
+      "text": " because he took them off or maybe",
+      "current_time": 32.04
+    },
+    {
+      "text": " the camera",
+      "current_time": 33.04
+    },
+    {
+      "text": " angle changed.",
+      "current_time": 34.04
+    }
+  ]
+}

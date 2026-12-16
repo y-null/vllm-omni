@@ -1,0 +1,71 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yeah, there are two people.",
+      "start": 39.0,
+      "end": 39.0
+    },
+    {
+      "sentence": ". One of them looks like a doctor.",
+      "start": 39.0,
+      "end": 41.0
+    },
+    {
+      "sentence": "She drew a lot of things on the whiteboard.",
+      "start": 41.0,
+      "end": 44.0
+    },
+    {
+      "sentence": "Look, she's drawing something new now.",
+      "start": 44.0,
+      "end": 46.0
+    },
+    {
+      "sentence": "I wonder what it is.",
+      "start": 46.0,
+      "end": 48.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yeah, there are two people. One",
+      "current_time": 39.0
+    },
+    {
+      "text": " of them looks",
+      "current_time": 40.0
+    },
+    {
+      "text": " like a doctor. She",
+      "current_time": 41.0
+    },
+    {
+      "text": " drew",
+      "current_time": 42.0
+    },
+    {
+      "text": " a lot of things on",
+      "current_time": 43.0
+    },
+    {
+      "text": " the whiteboard. Look,",
+      "current_time": 44.0
+    },
+    {
+      "text": " she's drawing",
+      "current_time": 45.0
+    },
+    {
+      "text": " something new now. I",
+      "current_time": 46.0
+    },
+    {
+      "text": " wonder what it",
+      "current_time": 47.0
+    },
+    {
+      "text": " is.",
+      "current_time": 48.0
+    }
+  ]
+}

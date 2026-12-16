@@ -1,0 +1,78 @@
+{
+  "sentences": [
+    {
+      "sentence": "I agree with you.",
+      "start": 8.0,
+      "end": 8.0
+    },
+    {
+      "sentence": ". There are indeed three arrows, and now the scene switches to a lab table with two bottles containing clear liquid labeled as HCl and NaOH, respectively.",
+      "start": 8.0,
+      "end": 16.0
+    },
+    {
+      "sentence": "Next to them is another container filled with black material.",
+      "start": 17.0,
+      "end": 20.0
+    },
+    {
+      "sentence": ".",
+      "start": 20.0,
+      "end": 20.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " I agree with you. There",
+      "current_time": 8.0
+    },
+    {
+      "text": " are indeed three",
+      "current_time": 9.0
+    },
+    {
+      "text": " arrows, and",
+      "current_time": 10.0
+    },
+    {
+      "text": " now the scene",
+      "current_time": 11.0
+    },
+    {
+      "text": " switches to a",
+      "current_time": 12.0
+    },
+    {
+      "text": " lab table with two bottles",
+      "current_time": 13.0
+    },
+    {
+      "text": " containing clear",
+      "current_time": 14.0
+    },
+    {
+      "text": " liquid labeled as",
+      "current_time": 15.0
+    },
+    {
+      "text": " HCl and NaOH, respectively.",
+      "current_time": 16.0
+    },
+    {
+      "text": " Next",
+      "current_time": 17.0
+    },
+    {
+      "text": " to them is",
+      "current_time": 18.0
+    },
+    {
+      "text": " another container filled",
+      "current_time": 19.0
+    },
+    {
+      "text": " with black material.",
+      "current_time": 20.0
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, he is wearing glasses now.",
+      "start": 26.0,
+      "end": 28.0
+    },
+    {
+      "sentence": ". The man speaking in the frame wears glasses.",
+      "start": 28.0,
+      "end": 31.04
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, he",
+      "current_time": 26.0
+    },
+    {
+      "text": " is wearing glasses",
+      "current_time": 27.0
+    },
+    {
+      "text": " now. The",
+      "current_time": 28.0
+    },
+    {
+      "text": " man speaking",
+      "current_time": 29.0
+    },
+    {
+      "text": " in the",
+      "current_time": 30.0
+    },
+    {
+      "text": " frame wears glasses.",
+      "current_time": 31.04
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "sentences": [
+    {
+      "sentence": "That's right.",
+      "start": 10.0,
+      "end": 10.0
+    },
+    {
+      "sentence": ". His ring looks like it's made of silver, and he wears it on the ring finger of his right hand.",
+      "start": 10.0,
+      "end": 15.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " That's right. His ring looks",
+      "current_time": 10.0
+    },
+    {
+      "text": " like it's made",
+      "current_time": 11.0
+    },
+    {
+      "text": " of silver, and",
+      "current_time": 12.0
+    },
+    {
+      "text": " he wears it on",
+      "current_time": 13.0
+    },
+    {
+      "text": " the ring finger of",
+      "current_time": 14.0
+    },
+    {
+      "text": " his right hand.",
+      "current_time": 15.0
+    }
+  ]
+}

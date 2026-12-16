@@ -1,0 +1,40 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, they are in the room now.",
+      "start": 32.0,
+      "end": 33.0
+    },
+    {
+      "sentence": ". They were dancing happily before, and now another woman comes into the room.",
+      "start": 33.0,
+      "end": 37.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, they are in the",
+      "current_time": 32.0
+    },
+    {
+      "text": " room now. They were dancing",
+      "current_time": 33.0
+    },
+    {
+      "text": " happily before,",
+      "current_time": 34.0
+    },
+    {
+      "text": " and",
+      "current_time": 35.0
+    },
+    {
+      "text": " now another woman",
+      "current_time": 36.0
+    },
+    {
+      "text": " comes into the room.",
+      "current_time": 37.0
+    }
+  ]
+}

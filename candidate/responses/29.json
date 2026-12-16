@@ -1,0 +1,57 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, she's playing the pipa.",
+      "start": 13.0,
+      "end": 14.0
+    },
+    {
+      "sentence": ". She looks very focused and skilled at it.",
+      "start": 14.0,
+      "end": 17.0
+    },
+    {
+      "sentence": "The music is soothing and melodic, filling the room with a tranquil atmosphere.",
+      "start": 17.0,
+      "end": 21.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, she's playing the",
+      "current_time": 13.0
+    },
+    {
+      "text": " pipa. She",
+      "current_time": 14.0
+    },
+    {
+      "text": " looks very focused",
+      "current_time": 15.0
+    },
+    {
+      "text": " and skilled at",
+      "current_time": 16.0
+    },
+    {
+      "text": " it. The",
+      "current_time": 17.0
+    },
+    {
+      "text": " music is soothing",
+      "current_time": 18.0
+    },
+    {
+      "text": " and melodic, filling",
+      "current_time": 19.0
+    },
+    {
+      "text": " the room",
+      "current_time": 20.0
+    },
+    {
+      "text": " with a tranquil atmosphere.",
+      "current_time": 21.0
+    }
+  ]
+}

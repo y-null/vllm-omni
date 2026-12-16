@@ -1,0 +1,57 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, there are only two people playing the music.",
+      "start": 45.0,
+      "end": 47.0
+    },
+    {
+      "sentence": ". They are sitting on a red sofa in this video, and they both play ukuleles.",
+      "start": 47.0,
+      "end": 51.0
+    },
+    {
+      "sentence": "The person on the left is wearing a white top, while the one on the right wears blue.",
+      "start": 51.0,
+      "end": 55.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, there are only two people",
+      "current_time": 45.0
+    },
+    {
+      "text": " playing the music. They",
+      "current_time": 47.0
+    },
+    {
+      "text": " are sitting on",
+      "current_time": 48.0
+    },
+    {
+      "text": " a red sofa in",
+      "current_time": 49.0
+    },
+    {
+      "text": " this video, and they",
+      "current_time": 50.0
+    },
+    {
+      "text": " both play ukuleles. The person on the",
+      "current_time": 51.0
+    },
+    {
+      "text": " left is wearing a",
+      "current_time": 52.0
+    },
+    {
+      "text": " white top, while",
+      "current_time": 53.0
+    },
+    {
+      "text": " the one on the right wears blue.",
+      "current_time": 55.0
+    }
+  ]
+}

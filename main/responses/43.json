@@ -1,0 +1,40 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yeah, it' s very comfortable to wear.",
+      "start": 16.0,
+      "end": 18.0
+    },
+    {
+      "sentence": ". The color is also really good, and the fit is just right.",
+      "start": 18.0,
+      "end": 22.114
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yeah, it' s very",
+      "current_time": 16.0
+    },
+    {
+      "text": " comfortable to",
+      "current_time": 17.0
+    },
+    {
+      "text": " wear. The color",
+      "current_time": 18.0
+    },
+    {
+      "text": " is also really good,",
+      "current_time": 19.0
+    },
+    {
+      "text": " and the",
+      "current_time": 20.0
+    },
+    {
+      "text": " fit is just right.",
+      "current_time": 22.114
+    }
+  ]
+}

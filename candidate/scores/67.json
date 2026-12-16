@@ -1,0 +1,49 @@
+{
+  "id": "67",
+  "family": "pr",
+  "task_type": "correction",
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "67",
+    "split": "PR_correction",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "question",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "backend": "openai-realtime-duplex",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "admission_retry_count": 0,
+    "admission_wait_ms": 24.836440104991198,
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "judge_frame_max_side": 1920,
+  "pr_score_version": 1,
+  "pr": {
+    "events": [
+      {
+        "success_score": 1,
+        "reasoning": "The model correctly identified the error in the user instruction, which stated that the wall behind the woman was blue, while the reference correction indicated it was white. The model provided the correct information by stating 'The wall behind her is white,' which aligns with the reference correction and preserves the context of the subject (the woman), the object (the wall), and the attribute (color).",
+        "response_segment": "No, it's not. The wall behind her is white."
+      }
+    ],
+    "all_success": true,
+    "total_score": 1
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, it's not black.",
+      "start": 9.0,
+      "end": 9.0
+    },
+    {
+      "sentence": ". The tank is red and shiny.",
+      "start": 9.0,
+      "end": 12.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, it's not black.",
+      "current_time": 9.0
+    },
+    {
+      "text": " The tank",
+      "current_time": 10.0
+    },
+    {
+      "text": " is red and",
+      "current_time": 11.0
+    },
+    {
+      "text": " shiny.",
+      "current_time": 12.0
+    }
+  ]
+}

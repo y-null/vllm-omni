@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, she's wearing a yellow short-sleeved.",
+      "start": 4.0,
+      "end": 7.0
+    },
+    {
+      "sentence": ". It matches her blue hair perfectly and looks really cool.",
+      "start": 7.0,
+      "end": 11.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, she's",
+      "current_time": 4.0
+    },
+    {
+      "text": " wearing",
+      "current_time": 5.0
+    },
+    {
+      "text": " a yellow short-sleeved.",
+      "current_time": 7.0
+    },
+    {
+      "text": " It matches",
+      "current_time": 8.0
+    },
+    {
+      "text": " her blue",
+      "current_time": 9.0
+    },
+    {
+      "text": " hair perfectly and",
+      "current_time": 10.0
+    },
+    {
+      "text": " looks really cool.",
+      "current_time": 11.0
+    }
+  ]
+}

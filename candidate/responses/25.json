@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, no, no, that man isn't playing a piano.",
+      "start": 45.0,
+      "end": 47.0
+    },
+    {
+      "sentence": ". He's actually holding a saxophone in his hand.",
+      "start": 47.0,
+      "end": 49.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, no, no, that",
+      "current_time": 45.0
+    },
+    {
+      "text": " man isn't playing a",
+      "current_time": 46.0
+    },
+    {
+      "text": " piano. He's actually holding",
+      "current_time": 47.0
+    },
+    {
+      "text": " a saxophone in",
+      "current_time": 48.0
+    },
+    {
+      "text": " his hand.",
+      "current_time": 49.0
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, those are round baubles, not stars.",
+      "start": 8.0,
+      "end": 10.0
+    },
+    {
+      "sentence": ". Look at the gifts they just opened.",
+      "start": 10.0,
+      "end": 13.0
+    },
+    {
+      "sentence": "It's so exciting to see what's inside each one.",
+      "start": 13.0,
+      "end": 15.0
+    },
+    {
+      "sentence": ".",
+      "start": 15.0,
+      "end": 15.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, those are",
+      "current_time": 8.0
+    },
+    {
+      "text": " round baubles,",
+      "current_time": 9.0
+    },
+    {
+      "text": " not stars.",
+      "current_time": 10.0
+    },
+    {
+      "text": " Look at the",
+      "current_time": 11.0
+    },
+    {
+      "text": " gifts they just opened. It's so",
+      "current_time": 13.0
+    },
+    {
+      "text": " exciting to see",
+      "current_time": 14.0
+    },
+    {
+      "text": " what's inside each one.",
+      "current_time": 15.0
+    }
+  ]
+}

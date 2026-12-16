@@ -1,0 +1,24 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, the girl in the video is playing a string instrument.",
+      "start": 48.0,
+      "end": 49.0
+    },
+    {
+      "sentence": ".",
+      "start": 49.0,
+      "end": 49.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, the girl in the video is playing a",
+      "current_time": 48.0
+    },
+    {
+      "text": " string instrument.",
+      "current_time": 49.0
+    }
+  ]
+}

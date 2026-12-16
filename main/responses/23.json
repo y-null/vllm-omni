@@ -1,0 +1,70 @@
+{
+  "sentences": [
+    {
+      "sentence": "I totally agree with you.",
+      "start": 50.0,
+      "end": 51.0
+    },
+    {
+      "sentence": ". Her music sounds so smooth and beautiful, too.",
+      "start": 51.0,
+      "end": 54.0
+    },
+    {
+      "sentence": "And her smile makes the music even more heart warming.",
+      "start": 54.0,
+      "end": 59.0
+    },
+    {
+      "sentence": ". She really looks like she's enjoying herself while playing.",
+      "start": 59.0,
+      "end": 62.029
+    }
+  ],
+  "chunks": [
+    {
+      "text": " I totally agree",
+      "current_time": 50.0
+    },
+    {
+      "text": " with you. Her music sounds",
+      "current_time": 51.0
+    },
+    {
+      "text": " so smooth",
+      "current_time": 53.0
+    },
+    {
+      "text": " and beautiful, too. And",
+      "current_time": 54.0
+    },
+    {
+      "text": " her smile makes",
+      "current_time": 56.0
+    },
+    {
+      "text": " the music even",
+      "current_time": 57.0
+    },
+    {
+      "text": " more heart",
+      "current_time": 58.0
+    },
+    {
+      "text": " warming. She",
+      "current_time": 59.0
+    },
+    {
+      "text": " really looks like",
+      "current_time": 60.0
+    },
+    {
+      "text": " she's enjoying herself",
+      "current_time": 61.029
+    },
+    {
+      "text": " while playing.",
+      "current_time": 62.029
+    }
+  ]
+}

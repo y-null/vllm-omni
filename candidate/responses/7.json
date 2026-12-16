@@ -1,0 +1,40 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, the girl in blue is not talking right now.",
+      "start": 11.0,
+      "end": 13.0
+    },
+    {
+      "sentence": ". The one with purple hair just spoke.",
+      "start": 13.0,
+      "end": 16.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, the girl",
+      "current_time": 11.0
+    },
+    {
+      "text": " in blue is not",
+      "current_time": 12.0
+    },
+    {
+      "text": " talking right now.",
+      "current_time": 13.0
+    },
+    {
+      "text": " The one with",
+      "current_time": 14.0
+    },
+    {
+      "text": " purple hair just",
+      "current_time": 15.0
+    },
+    {
+      "text": " spoke.",
+      "current_time": 16.0
+    }
+  ]
+}

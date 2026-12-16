@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, the color of the yacht's exterior is white with black stripes.",
+      "start": 6.0,
+      "end": 10.0
+    },
+    {
+      "sentence": ".",
+      "start": 10.0,
+      "end": 10.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, the color",
+      "current_time": 6.0
+    },
+    {
+      "text": " of the yacht's",
+      "current_time": 7.0
+    },
+    {
+      "text": " exterior is",
+      "current_time": 8.0
+    },
+    {
+      "text": " white with",
+      "current_time": 9.0
+    },
+    {
+      "text": " black stripes.",
+      "current_time": 10.0
+    }
+  ]
+}
