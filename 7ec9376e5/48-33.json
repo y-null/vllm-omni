@@ -1,0 +1,216 @@
+{
+  "revision": "7ec9376e5de7a83c67af2214a955f3a73a28b750",
+  "case": "48-33",
+  "method": "1-based inclusive unit IDs. Replay the actual half-open cuts over 246 x 79 rows starting at 84. Basic IDs inferred from offsets. Dual cross-checked with recorded input_seq before each trim. Partial units excluded from full ranges.",
+  "basic": {
+    "answer": "B",
+    "gold": "B",
+    "question_sha256": "c465ff95158ce63935c3de646c55a216d5f3e30fd8596d552141a32aae3032b2",
+    "trims": [
+      {
+        "seq": 101,
+        "gaps": [
+          [
+            128,
+            4032
+          ]
+        ],
+        "full": [
+          [
+            51,
+            100
+          ]
+        ],
+        "partial_rows": {
+          "1": 44,
+          "50": 2
+        }
+      },
+      {
+        "seq": 150,
+        "gaps": [
+          [
+            128,
+            5184
+          ]
+        ],
+        "full": [
+          [
+            115,
+            149
+          ]
+        ],
+        "partial_rows": {
+          "1": 44,
+          "114": 2
+        }
+      },
+      {
+        "seq": 214,
+        "gaps": [
+          [
+            128,
+            5184
+          ]
+        ],
+        "full": [
+          [
+            179,
+            213
+          ]
+        ],
+        "partial_rows": {
+          "1": 44,
+          "178": 2
+        }
+      }
+    ],
+    "full_at_question": [
+      [
+        179,
+        246
+      ]
+    ]
+  },
+  "dual": {
+    "answer": "B",
+    "gold": "B",
+    "question_sha256": "c465ff95158ce63935c3de646c55a216d5f3e30fd8596d552141a32aae3032b2",
+    "trims": [
+      {
+        "seq": 101,
+        "gaps": [
+          [
+            479,
+            558
+          ],
+          [
+            953,
+            4034
+          ]
+        ],
+        "full": [
+          [
+            1,
+            5
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            51,
+            100
+          ]
+        ],
+        "partial_rows": {}
+      },
+      {
+        "seq": 141,
+        "gaps": [
+          [
+            84,
+            1348
+          ],
+          [
+            1743,
+            2849
+          ],
+          [
+            3244,
+            4034
+          ]
+        ],
+        "full": [
+          [
+            57,
+            61
+          ],
+          [
+            76,
+            80
+          ],
+          [
+            91,
+            140
+          ]
+        ],
+        "partial_rows": {}
+      },
+      {
+        "seq": 181,
+        "gaps": [
+          [
+            84,
+            479
+          ],
+          [
+            874,
+            953
+          ],
+          [
+            1348,
+            4034
+          ]
+        ],
+        "full": [
+          [
+            76,
+            80
+          ],
+          [
+            92,
+            96
+          ],
+          [
+            131,
+            180
+          ]
+        ],
+        "partial_rows": {}
+      },
+      {
+        "seq": 221,
+        "gaps": [
+          [
+            479,
+            1111
+          ],
+          [
+            1506,
+            4034
+          ]
+        ],
+        "full": [
+          [
+            76,
+            80
+          ],
+          [
+            134,
+            138
+          ],
+          [
+            171,
+            220
+          ]
+        ],
+        "partial_rows": {}
+      }
+    ],
+    "full_at_question": [
+      [
+        76,
+        80
+      ],
+      [
+        134,
+        138
+      ],
+      [
+        171,
+        246
+      ]
+    ]
+  }
+}
