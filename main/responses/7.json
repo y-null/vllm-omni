@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, it's a guy talking right now.",
+      "start": 12.0,
+      "end": 14.0
+    },
+    {
+      "sentence": ". The girl with blue hair is listening attentively.",
+      "start": 14.0,
+      "end": 15.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, it's a guy talking right",
+      "current_time": 12.0
+    },
+    {
+      "text": " now. The girl with blue hair is",
+      "current_time": 14.0
+    },
+    {
+      "text": " listening attentively.",
+      "current_time": 15.0
+    }
+  ]
+}

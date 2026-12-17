@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, she's not.",
+      "start": 9.0,
+      "end": 9.0
+    },
+    {
+      "sentence": ". She applied yellow paint first, then added brown paint on top of the yellow area.",
+      "start": 9.0,
+      "end": 13.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, she's not. She",
+      "current_time": 9.0
+    },
+    {
+      "text": " applied yellow",
+      "current_time": 10.0
+    },
+    {
+      "text": " paint first, then",
+      "current_time": 11.0
+    },
+    {
+      "text": " added brown paint on",
+      "current_time": 12.0
+    },
+    {
+      "text": " top of the yellow area.",
+      "current_time": 13.0
+    }
+  ]
+}

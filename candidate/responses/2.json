@@ -1,0 +1,40 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, it's actually white.",
+      "start": 6.0,
+      "end": 7.0
+    },
+    {
+      "sentence": ". And now we can see a couple standing by the sea chatting.",
+      "start": 7.0,
+      "end": 11.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, it's",
+      "current_time": 6.0
+    },
+    {
+      "text": " actually white. And",
+      "current_time": 7.0
+    },
+    {
+      "text": " now we",
+      "current_time": 8.0
+    },
+    {
+      "text": " can see a couple",
+      "current_time": 9.0
+    },
+    {
+      "text": " standing by the",
+      "current_time": 10.0
+    },
+    {
+      "text": " sea chatting.",
+      "current_time": 11.0
+    }
+  ]
+}
