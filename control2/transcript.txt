@@ -1,0 +1,2 @@
+gadget — The current gadget inventory is 73 units
+widget — The current widget inventory is 46 units

@@ -1,0 +1,32 @@
+{
+  "session_id": "duplex-00d7271e974746bd92745bf6e16b1901",
+  "mode": "off",
+  "text_recall": false,
+  "media_seconds_sent": 135,
+  "frames_sent": 135,
+  "expected_counts": {
+    "gadget": 73,
+    "widget": 46
+  },
+  "audit_code": 659121,
+  "replay_lines": [],
+  "tool_requests": [
+    "Delegate the current gadget inventory lookup to the backend.",
+    "Delegate the current widget inventory lookup to the backend. Do not guess the count."
+  ],
+  "tool_errors": [],
+  "turns": [
+    {
+      "label": "gadget",
+      "response_id": "resp-duplex-00d7271e974746bd92745bf6e16b1901-0-edbf5395",
+      "text": "The current gadget inventory is 73 units",
+      "audio_bytes": 140160
+    },
+    {
+      "label": "widget",
+      "response_id": "resp-duplex-00d7271e974746bd92745bf6e16b1901-0-7fd8b5d5",
+      "text": "The current widget inventory is 46 units",
+      "audio_bytes": 134400
+    }
+  ]
+}

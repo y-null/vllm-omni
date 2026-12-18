@@ -1,0 +1,25 @@
+{
+  "session_id": "duplex-b4421a50be5a4fa493888414a55165a6",
+  "mode": "basic",
+  "text_recall": false,
+  "media_seconds_sent": 0,
+  "frames_sent": 0,
+  "expected_counts": {
+    "gadget": 73,
+    "widget": 46
+  },
+  "audit_code": 735188,
+  "replay_lines": [],
+  "tool_requests": [
+    "Delegate the current gadget inventory lookup to the backend."
+  ],
+  "tool_errors": [],
+  "turns": [
+    {
+      "label": "gadget",
+      "response_id": "resp-duplex-b4421a50be5a4fa493888414a55165a6-0-e10cc9d6",
+      "text": "The current gadget inventory is 73 units",
+      "audio_bytes": 184320
+    }
+  ]
+}

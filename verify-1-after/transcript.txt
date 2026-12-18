@@ -1,0 +1,3 @@
+gadget — The current gadget inventory is 73 units
+widget — The current widget inventory is 46 units
+recall — The six-digit audit code from the first gadget lookup was 787593.

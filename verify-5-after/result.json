@@ -1,0 +1,46 @@
+{
+  "session_id": "duplex-04793d2152e7409fb2c8ac49f20bb74d",
+  "mode": "basic",
+  "text_recall": false,
+  "media_seconds_sent": 135,
+  "frames_sent": 135,
+  "expected_counts": {
+    "gadget": 73,
+    "widget": 46
+  },
+  "audit_code": 164224,
+  "replay_lines": [
+    "Duplex window replay session=duplex-04793d2152e7409fb2c8ac49f20bb74d dropped_units=40 tool_frames=2 tool_tokens=51",
+    "Duplex window replay session=duplex-04793d2152e7409fb2c8ac49f20bb74d dropped_units=14 tool_frames=2 tool_tokens=51",
+    "Duplex window replay session=duplex-04793d2152e7409fb2c8ac49f20bb74d dropped_units=14 tool_frames=2 tool_tokens=51",
+    "Duplex window replay session=duplex-04793d2152e7409fb2c8ac49f20bb74d dropped_units=14 tool_frames=2 tool_tokens=51",
+    "Duplex window replay session=duplex-04793d2152e7409fb2c8ac49f20bb74d dropped_units=14 tool_frames=2 tool_tokens=51",
+    "Duplex window replay session=duplex-04793d2152e7409fb2c8ac49f20bb74d dropped_units=14 tool_frames=2 tool_tokens=51",
+    "Duplex window replay session=duplex-04793d2152e7409fb2c8ac49f20bb74d dropped_units=14 tool_frames=2 tool_tokens=51"
+  ],
+  "tool_requests": [
+    "Delegate the current gadget inventory lookup to the backend.",
+    "Delegate the current widget inventory lookup to the backend. Do not guess the count."
+  ],
+  "tool_errors": [],
+  "turns": [
+    {
+      "label": "gadget",
+      "response_id": "resp-duplex-04793d2152e7409fb2c8ac49f20bb74d-0-444ffa9a",
+      "text": "The current gadget inventory is 73 units",
+      "audio_bytes": 140160
+    },
+    {
+      "label": "widget",
+      "response_id": "resp-duplex-04793d2152e7409fb2c8ac49f20bb74d-0-d15d1001",
+      "text": "The current widget inventory is 46 units",
+      "audio_bytes": 151680
+    },
+    {
+      "label": "recall",
+      "response_id": "resp-duplex-04793d2152e7409fb2c8ac49f20bb74d-0-041bc8c2",
+      "text": "The six-digit audit code from the first gadget lookup was 164224.",
+      "audio_bytes": 307200
+    }
+  ]
+}

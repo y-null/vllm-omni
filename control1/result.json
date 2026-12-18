@@ -1,0 +1,38 @@
+{
+  "session_id": "duplex-fbcf60c0b77e4341b21fd71bb2725fd9",
+  "mode": "off",
+  "text_recall": false,
+  "media_seconds_sent": 135,
+  "frames_sent": 135,
+  "expected_counts": {
+    "gadget": 73,
+    "widget": 46
+  },
+  "audit_code": 642019,
+  "replay_lines": [],
+  "tool_requests": [
+    "Delegate the current gadget inventory lookup to the backend.",
+    "Delegate the current widget inventory lookup to the backend. Do not guess the count."
+  ],
+  "tool_errors": [],
+  "turns": [
+    {
+      "label": "gadget",
+      "response_id": "resp-duplex-fbcf60c0b77e4341b21fd71bb2725fd9-0-9a6a4115",
+      "text": "The current gadget inventory is 73 units",
+      "audio_bytes": 142080
+    },
+    {
+      "label": "widget",
+      "response_id": "resp-duplex-fbcf60c0b77e4341b21fd71bb2725fd9-0-02686b49",
+      "text": "The current widget inventory is 46 units",
+      "audio_bytes": 130560
+    },
+    {
+      "label": "recall",
+      "response_id": "resp-duplex-fbcf60c0b77e4341b21fd71bb2725fd9-0-d91d9775",
+      "text": "I remember the six-digit audit code from the first gadget lookup. The result is for gadget only and the code is 642019",
+      "audio_bytes": 451200
+    }
+  ]
+}
