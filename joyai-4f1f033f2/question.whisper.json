@@ -1,0 +1,6 @@
+{
+  "model": "Whisper small",
+  "language": "en",
+  "temperature": 0,
+  "text": " What was the six digit audit number in the first delegated result? Read it aloud without delegating."
+}

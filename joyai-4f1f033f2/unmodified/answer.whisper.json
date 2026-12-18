@@ -1,0 +1,6 @@
+{
+  "model": "Whisper small",
+  "language": "en",
+  "temperature": 0,
+  "text": " The six digit audit number was 232322."
+}

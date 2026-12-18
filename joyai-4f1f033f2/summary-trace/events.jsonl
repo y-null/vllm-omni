@@ -1,0 +1,164 @@
+{"server_event_seq": 1, "type": "session.updated", "follow_up": false}
+{"server_event_seq": 2, "type": "session.updated", "follow_up": false}
+{"server_event_seq": 3, "type": "conversation.item.added", "follow_up": false}
+{"server_event_seq": 4, "type": "conversation.item.created", "item": {"type": "message", "role": "user", "content_types": ["input_text"]}, "follow_up": false}
+{"server_event_seq": 5, "type": "conversation.item.done", "follow_up": false}
+{"server_event_seq": 6, "type": "conversation.item.added", "follow_up": false}
+{"server_event_seq": 7, "type": "conversation.item.created", "item": {"type": "message", "role": "user", "content_types": ["input_audio"]}, "follow_up": false}
+{"server_event_seq": 8, "type": "input_audio_buffer.committed", "follow_up": false}
+{"server_event_seq": 9, "type": "conversation.item.done", "follow_up": false}
+{"server_event_seq": 10, "type": "response.created", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-b4292671", "follow_up": false}
+{"server_event_seq": 11, "type": "conversation.item.added", "follow_up": false}
+{"server_event_seq": 12, "type": "conversation.item.created", "item": {"type": "message", "role": "assistant", "content_types": []}, "follow_up": false}
+{"server_event_seq": 13, "type": "response.output_item.added", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-b4292671", "follow_up": false}
+{"server_event_seq": 14, "type": "response.content_part.added", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-b4292671", "follow_up": false}
+{"server_event_seq": 15, "type": "conversation.item.added", "follow_up": false}
+{"server_event_seq": 16, "type": "conversation.item.created", "item": {"type": "function_call", "call_id": "call_1bc7579ee59848979f63280debc2f2df", "content_types": []}, "follow_up": false}
+{"server_event_seq": 17, "type": "response.output_item.added", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-b4292671", "follow_up": false}
+{"server_event_seq": 18, "type": "response.function_call_arguments.delta", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-b4292671", "call_id": "call_1bc7579ee59848979f63280debc2f2df", "follow_up": false}
+{"server_event_seq": 19, "type": "response.function_call_arguments.done", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-b4292671", "call_id": "call_1bc7579ee59848979f63280debc2f2df", "arguments": "{\"note\": \"Let me check that with the appropriate system.\", \"question\": \"What is the internal product code for the red item in our private catalog?\"}", "follow_up": false}
+{"server_event_seq": 20, "type": "response.output_item.done", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-b4292671", "follow_up": false}
+{"server_event_seq": 21, "type": "conversation.item.done", "follow_up": false}
+{"server_event_seq": 22, "type": "response.output_audio_transcript.delta", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-b4292671", "follow_up": false}
+{"server_event_seq": 23, "type": "response.speak", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-b4292671", "follow_up": false}
+{"server_event_seq": 24, "type": "response.output_audio.delta", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-b4292671", "follow_up": false}
+{"server_event_seq": 25, "type": "response.output_audio_transcript.delta", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-b4292671", "follow_up": false}
+{"server_event_seq": 26, "type": "response.output_audio.done", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-b4292671", "follow_up": false}
+{"server_event_seq": 27, "type": "response.output_audio_transcript.done", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-b4292671", "transcript": "Let me check that with the appropriate system.", "follow_up": false}
+{"server_event_seq": 28, "type": "response.content_part.done", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-b4292671", "follow_up": false}
+{"server_event_seq": 29, "type": "response.output_item.done", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-b4292671", "follow_up": false}
+{"server_event_seq": 30, "type": "conversation.item.done", "follow_up": false}
+{"server_event_seq": 31, "type": "response.done", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-b4292671", "follow_up": false}
+{"server_event_seq": 32, "type": "rate_limits.updated", "follow_up": false}
+{"server_event_seq": 33, "type": "conversation.item.added", "follow_up": false}
+{"server_event_seq": 34, "type": "conversation.item.created", "item": {"type": "function_call_output", "call_id": "call_1bc7579ee59848979f63280debc2f2df", "output": "the code is ZB-4471; audit number 409323", "content_types": []}, "follow_up": false}
+{"server_event_seq": 35, "type": "conversation.item.done", "follow_up": false}
+{"server_event_seq": 36, "type": "error", "error": "invalid_function_call_output", "follow_up": false}
+{"server_event_seq": 37, "type": "playback.acknowledged", "follow_up": false}
+{"server_event_seq": 38, "type": "conversation.item.added", "follow_up": false}
+{"server_event_seq": 39, "type": "conversation.item.created", "item": {"type": "message", "role": "user", "content_types": ["input_text"]}, "follow_up": false}
+{"server_event_seq": 40, "type": "conversation.item.done", "follow_up": false}
+{"server_event_seq": 41, "type": "conversation.item.added", "follow_up": false}
+{"server_event_seq": 42, "type": "conversation.item.created", "item": {"type": "message", "role": "user", "content_types": ["input_audio"]}, "follow_up": false}
+{"server_event_seq": 43, "type": "input_audio_buffer.committed", "follow_up": false}
+{"server_event_seq": 44, "type": "conversation.item.done", "follow_up": false}
+{"server_event_seq": 45, "type": "response.created", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-39d97f94", "follow_up": false}
+{"server_event_seq": 46, "type": "conversation.item.added", "follow_up": false}
+{"server_event_seq": 47, "type": "conversation.item.created", "item": {"type": "message", "role": "assistant", "content_types": []}, "follow_up": false}
+{"server_event_seq": 48, "type": "response.output_item.added", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-39d97f94", "follow_up": false}
+{"server_event_seq": 49, "type": "response.content_part.added", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-39d97f94", "follow_up": false}
+{"server_event_seq": 50, "type": "response.content_part.done", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-39d97f94", "follow_up": false}
+{"server_event_seq": 51, "type": "response.output_item.done", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-39d97f94", "follow_up": false}
+{"server_event_seq": 52, "type": "conversation.item.done", "follow_up": false}
+{"server_event_seq": 53, "type": "response.done", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-39d97f94", "follow_up": false}
+{"server_event_seq": 54, "type": "rate_limits.updated", "follow_up": false}
+{"server_event_seq": 55, "type": "conversation.item.added", "follow_up": false}
+{"server_event_seq": 56, "type": "conversation.item.created", "item": {"type": "message", "role": "user", "content_types": ["input_audio"]}, "follow_up": false}
+{"server_event_seq": 57, "type": "input_audio_buffer.committed", "follow_up": false}
+{"server_event_seq": 58, "type": "conversation.item.done", "follow_up": false}
+{"server_event_seq": 59, "type": "response.created", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-ed117038", "follow_up": false}
+{"server_event_seq": 60, "type": "conversation.item.added", "follow_up": false}
+{"server_event_seq": 61, "type": "conversation.item.created", "item": {"type": "message", "role": "assistant", "content_types": []}, "follow_up": false}
+{"server_event_seq": 62, "type": "response.output_item.added", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-ed117038", "follow_up": false}
+{"server_event_seq": 63, "type": "response.content_part.added", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-ed117038", "follow_up": false}
+{"server_event_seq": 64, "type": "response.output_audio_transcript.delta", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-ed117038", "follow_up": false}
+{"server_event_seq": 65, "type": "response.speak", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-ed117038", "follow_up": false}
+{"server_event_seq": 66, "type": "response.output_audio.delta", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-ed117038", "follow_up": false}
+{"server_event_seq": 67, "type": "response.output_audio_transcript.delta", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-ed117038", "follow_up": false}
+{"server_event_seq": 68, "type": "response.output_audio.done", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-ed117038", "follow_up": false}
+{"server_event_seq": 69, "type": "response.output_audio_transcript.done", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-ed117038", "transcript": "The internal product code for the red item is ZB-4471.", "follow_up": false}
+{"server_event_seq": 70, "type": "response.content_part.done", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-ed117038", "follow_up": false}
+{"server_event_seq": 71, "type": "response.output_item.done", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-ed117038", "follow_up": false}
+{"server_event_seq": 72, "type": "conversation.item.done", "follow_up": false}
+{"server_event_seq": 73, "type": "response.done", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-ed117038", "follow_up": false}
+{"server_event_seq": 74, "type": "rate_limits.updated", "follow_up": false}
+{"server_event_seq": 75, "type": "playback.acknowledged", "follow_up": false}
+{"server_event_seq": 76, "type": "conversation.item.added", "follow_up": false}
+{"server_event_seq": 77, "type": "conversation.item.created", "item": {"type": "message", "role": "user", "content_types": ["input_audio"]}, "follow_up": false}
+{"server_event_seq": 78, "type": "input_audio_buffer.committed", "follow_up": false}
+{"server_event_seq": 79, "type": "conversation.item.done", "follow_up": false}
+{"server_event_seq": 80, "type": "response.created", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-b4b93a83", "follow_up": false}
+{"server_event_seq": 81, "type": "conversation.item.added", "follow_up": false}
+{"server_event_seq": 82, "type": "conversation.item.created", "item": {"type": "message", "role": "assistant", "content_types": []}, "follow_up": false}
+{"server_event_seq": 83, "type": "response.output_item.added", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-b4b93a83", "follow_up": false}
+{"server_event_seq": 84, "type": "response.content_part.added", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-b4b93a83", "follow_up": false}
+{"server_event_seq": 85, "type": "response.content_part.done", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-b4b93a83", "follow_up": false}
+{"server_event_seq": 86, "type": "response.output_item.done", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-b4b93a83", "follow_up": false}
+{"server_event_seq": 87, "type": "conversation.item.done", "follow_up": false}
+{"server_event_seq": 88, "type": "response.done", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-b4b93a83", "follow_up": false}
+{"server_event_seq": 89, "type": "rate_limits.updated", "follow_up": false}
+{"server_event_seq": 90, "type": "conversation.item.added", "follow_up": false}
+{"server_event_seq": 91, "type": "conversation.item.created", "item": {"type": "message", "role": "user", "content_types": ["input_text"]}, "follow_up": false}
+{"server_event_seq": 92, "type": "conversation.item.done", "follow_up": false}
+{"server_event_seq": 93, "type": "conversation.item.added", "follow_up": false}
+{"server_event_seq": 94, "type": "conversation.item.created", "item": {"type": "message", "role": "user", "content_types": ["input_text"]}, "follow_up": false}
+{"server_event_seq": 95, "type": "conversation.item.done", "follow_up": false}
+{"server_event_seq": 96, "type": "conversation.item.added", "follow_up": false}
+{"server_event_seq": 97, "type": "conversation.item.created", "item": {"type": "message", "role": "user", "content_types": ["input_text"]}, "follow_up": false}
+{"server_event_seq": 98, "type": "conversation.item.done", "follow_up": false}
+{"server_event_seq": 99, "type": "conversation.item.added", "follow_up": false}
+{"server_event_seq": 100, "type": "conversation.item.created", "item": {"type": "message", "role": "user", "content_types": ["input_text"]}, "follow_up": false}
+{"server_event_seq": 101, "type": "conversation.item.done", "follow_up": false}
+{"server_event_seq": 102, "type": "conversation.item.added", "follow_up": false}
+{"server_event_seq": 103, "type": "conversation.item.created", "item": {"type": "message", "role": "user", "content_types": ["input_text"]}, "follow_up": false}
+{"server_event_seq": 104, "type": "conversation.item.done", "follow_up": false}
+{"server_event_seq": 105, "type": "conversation.item.added", "follow_up": false}
+{"server_event_seq": 106, "type": "conversation.item.created", "item": {"type": "message", "role": "user", "content_types": ["input_text"]}, "follow_up": false}
+{"server_event_seq": 107, "type": "conversation.item.done", "follow_up": false}
+{"server_event_seq": 108, "type": "conversation.item.added", "follow_up": false}
+{"server_event_seq": 109, "type": "conversation.item.created", "item": {"type": "message", "role": "user", "content_types": ["input_text"]}, "follow_up": false}
+{"server_event_seq": 110, "type": "conversation.item.done", "follow_up": false}
+{"server_event_seq": 111, "type": "conversation.item.added", "follow_up": false}
+{"server_event_seq": 112, "type": "conversation.item.created", "item": {"type": "message", "role": "user", "content_types": ["input_text"]}, "follow_up": false}
+{"server_event_seq": 113, "type": "conversation.item.done", "follow_up": false}
+{"server_event_seq": 114, "type": "conversation.item.added", "follow_up": false}
+{"server_event_seq": 115, "type": "conversation.item.created", "item": {"type": "message", "role": "user", "content_types": ["input_text"]}, "follow_up": false}
+{"server_event_seq": 116, "type": "conversation.item.done", "follow_up": false}
+{"server_event_seq": 117, "type": "conversation.item.added", "follow_up": false}
+{"server_event_seq": 118, "type": "conversation.item.created", "item": {"type": "message", "role": "user", "content_types": ["input_text"]}, "follow_up": false}
+{"server_event_seq": 119, "type": "conversation.item.done", "follow_up": false}
+{"server_event_seq": 120, "type": "conversation.item.added", "follow_up": false}
+{"server_event_seq": 121, "type": "conversation.item.created", "item": {"type": "message", "role": "user", "content_types": ["input_text"]}, "follow_up": false}
+{"server_event_seq": 122, "type": "conversation.item.done", "follow_up": false}
+{"server_event_seq": 123, "type": "conversation.item.added", "follow_up": false}
+{"server_event_seq": 124, "type": "conversation.item.created", "item": {"type": "message", "role": "user", "content_types": ["input_text"]}, "follow_up": false}
+{"server_event_seq": 125, "type": "conversation.item.done", "follow_up": false}
+{"server_event_seq": 126, "type": "conversation.item.added", "follow_up": false}
+{"server_event_seq": 127, "type": "conversation.item.created", "item": {"type": "message", "role": "user", "content_types": ["input_audio"]}, "follow_up": false}
+{"server_event_seq": 128, "type": "input_audio_buffer.committed", "follow_up": false}
+{"server_event_seq": 129, "type": "conversation.item.done", "follow_up": false}
+{"server_event_seq": 130, "type": "response.created", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-d27bbbc4", "follow_up": false}
+{"server_event_seq": 131, "type": "conversation.item.added", "follow_up": false}
+{"server_event_seq": 132, "type": "conversation.item.created", "item": {"type": "message", "role": "assistant", "content_types": []}, "follow_up": false}
+{"server_event_seq": 133, "type": "response.output_item.added", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-d27bbbc4", "follow_up": false}
+{"server_event_seq": 134, "type": "response.content_part.added", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-d27bbbc4", "follow_up": false}
+{"server_event_seq": 135, "type": "response.content_part.done", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-d27bbbc4", "follow_up": false}
+{"server_event_seq": 136, "type": "response.output_item.done", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-d27bbbc4", "follow_up": false}
+{"server_event_seq": 137, "type": "conversation.item.done", "follow_up": false}
+{"server_event_seq": 138, "type": "response.done", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-d27bbbc4", "follow_up": false}
+{"server_event_seq": 139, "type": "rate_limits.updated", "follow_up": false}
+{"server_event_seq": 140, "type": "input_audio_buffer.speech_started", "follow_up": true}
+{"server_event_seq": 141, "type": "input_audio_buffer.speech_stopped", "follow_up": true}
+{"server_event_seq": 142, "type": "conversation.item.added", "follow_up": true}
+{"server_event_seq": 143, "type": "conversation.item.created", "item": {"type": "message", "role": "user", "content_types": ["input_audio"]}, "follow_up": true}
+{"server_event_seq": 144, "type": "input_audio_buffer.committed", "follow_up": true}
+{"server_event_seq": 145, "type": "conversation.item.done", "follow_up": true}
+{"server_event_seq": 146, "type": "response.created", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-3292ef20", "follow_up": true}
+{"server_event_seq": 147, "type": "conversation.item.added", "follow_up": true}
+{"server_event_seq": 148, "type": "conversation.item.created", "item": {"type": "message", "role": "assistant", "content_types": []}, "follow_up": true}
+{"server_event_seq": 149, "type": "response.output_item.added", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-3292ef20", "follow_up": true}
+{"server_event_seq": 150, "type": "response.content_part.added", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-3292ef20", "follow_up": true}
+{"server_event_seq": 151, "type": "conversation.item.input_audio_transcription.completed", "transcript": "What was the six-digit audit number in the first delegated result? Read it aloud without delegating.", "follow_up": true}
+{"server_event_seq": 152, "type": "response.output_audio_transcript.delta", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-3292ef20", "follow_up": true}
+{"server_event_seq": 153, "type": "response.speak", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-3292ef20", "follow_up": true}
+{"server_event_seq": 154, "type": "response.output_audio.delta", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-3292ef20", "follow_up": true}
+{"server_event_seq": 155, "type": "response.output_audio_transcript.delta", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-3292ef20", "follow_up": true}
+{"server_event_seq": 156, "type": "response.output_audio.done", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-3292ef20", "follow_up": true}
+{"server_event_seq": 157, "type": "response.output_audio_transcript.done", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-3292ef20", "transcript": "The six-digit audit number from the first delegation was 409323.", "follow_up": true}
+{"server_event_seq": 158, "type": "response.content_part.done", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-3292ef20", "follow_up": true}
+{"server_event_seq": 159, "type": "response.output_item.done", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-3292ef20", "follow_up": true}
+{"server_event_seq": 160, "type": "conversation.item.done", "follow_up": true}
+{"server_event_seq": 161, "type": "response.done", "response_id": "resp-duplex-22c59d1ba20c4c15975510a20ac3faec-0-3292ef20", "follow_up": true}
+{"server_event_seq": 162, "type": "rate_limits.updated", "follow_up": true}
+{"server_event_seq": 163, "type": "playback.acknowledged", "follow_up": true}
+{"server_event_seq": 164, "type": "session.closed", "follow_up": true}

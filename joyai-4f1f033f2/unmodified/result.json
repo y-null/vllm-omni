@@ -1,0 +1,23 @@
+{
+  "expected": "232322",
+  "prior": [
+    "Let me check that with the appropriate system.",
+    "",
+    "The internal product code for the red item is ZB-4471.",
+    "",
+    ""
+  ],
+  "input_bytes": 234720,
+  "asr": [
+    "What was the six-digit audit number in the first delegated result? Read it aloud without delegating."
+  ],
+  "answer": "The six-digit audit number was 232322.",
+  "output_bytes": 226560,
+  "calls": 1,
+  "log": [
+    "(APIServer pid=130005) INFO 12-18 16:34:29 [plugin.py:876] JoyAI history committed summary covered=7",
+    "(APIServer pid=130005) INFO 12-18 16:34:29 [plugin.py:1754] JoyAI historical tool records=1",
+    "(APIServer pid=130005) INFO 12-18 16:34:34 [plugin.py:876] JoyAI history committed summary covered=13"
+  ],
+  "event_offset": 138
+}
