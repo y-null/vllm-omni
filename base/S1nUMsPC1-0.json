@@ -1,0 +1,15 @@
+{
+  "commit": "21e847b75a8c1ec4969920f6e0d20e495b93270d",
+  "id": "S1nUMsPC1-0",
+  "request_id": "chatcmpl-9f28c566638f3883",
+  "thinker": "The video opens with a close-up of two vibrant sun conure parrots, their feathers a brilliant mix of orange, yellow, and green, perched on a person's hand as they eagerly eat corn kernels. The scene then shifts to a white wire cage where three colorful Gouldian finches are perched on a wooden stick. These small birds display striking plumage, with one having a black head and white chest, another a red head and purple chest, and the third a black head and yellow chest. Next, a large white cockatoo is shown being gently petted on the head by a person's hand, its crest feathers raised. The final scene features a single light blue budgerigar, also known as a parakeet, perched on a red plastic perch inside a cage with a blue, perforated background. Throughout the video, a narrator speaks in a friendly, educational tone, explaining that people keep birds as companions because they enjoy their songs and amusing behaviors. The narrator lists various birds kept as pets, including parrots, canary birds, and pigeons, while soft, gentle background music plays, creating a calm and pleasant atmosphere.",
+  "normalized_thinker": "the video opens with a close up of 2 vibrant sun conure parrots their feathers a brilliant mix of orange yellow and green perched on a person is hand as they eagerly eat corn kernels the scene then shifts to a white wire cage where 3 colorful gouldian finches are perched on a wooden stick these small birds display striking plumage with one having a black head and white chest another a red head and purple chest and the 3rd a black head and yellow chest next a large white cockatoo is shown being gently petted on the head by a person is hand its crest feathers raised the final scene features a single light blue budgerigar also known as a parakeet perched on a red plastic perch inside a cage with a blue perforated background throughout the video a narrator speaks in a friendly educational tone explaining that people keep birds as companions because they enjoy their songs and amusing behaviors the narrator lists various birds kept as pets including parrots canary birds and pigeons while soft gentle background music plays creating a calm and pleasant atmosphere",
+  "normalized_whisper": "the video opens vibrant sun calling your par there feathers a brilliant per person the scene white 3 colorful gulian finches are these display striking plumage one black head and white another a purple yellow cocket shown being gently petted head its crest feathers raised final scene single also parric red plastic perch cage blue aided a narrator speaks in a friendly people companions because amusing narrator lists various birds while soft gentle background .",
+  "pcm_sha256": "bd68a97fd2e42f8d741c3b8e82d418fdf8efd06021d9ce2652fc79ed199fe2ac",
+  "wav_sha256": "66ee090e56645899c5d0939fc3af15836969cc8022b36bb1cf896bb64f4c6850",
+  "wer": 0.6595744680851063,
+  "hits": 65,
+  "substitutions": 9,
+  "deletions": 114,
+  "insertions": 1
+}

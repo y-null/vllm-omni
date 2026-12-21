@@ -1,0 +1,15 @@
+{
+  "commit": "21e847b75a8c1ec4969920f6e0d20e495b93270d",
+  "id": "OCTekmo_szs",
+  "request_id": "chatcmpl-b73599041313abcb",
+  "thinker": "The video opens with a close-up of a hand gently shaking a clear, spherical snow globe. Inside, a small figurine of Ariel from The Little Mermaid is visible, surrounded by shimmering blue glitter that swirls around her. The scene then transitions to a display of three different snow globes arranged side-by-side. The first is the Ariel globe, the second features a figurine of Belle from Beauty and the Beast, adorned with golden glitter, and the third contains a figurine of Elsa from Frozen, with white glitter. The hand reappears, shaking the Elsa snow globe, causing the white glitter to dance around the figure. The video concludes with a final shot of the Elsa snow globe being gently shaken, the glitter creating a magical, sparkling effect around the character. Throughout the video, an upbeat, instrumental rock track plays, featuring a prominent electric guitar melody, a steady drum beat, and a bassline, creating a cheerful and energetic atmosphere.",
+  "normalized_thinker": "the video opens with a close up of a hand gently shaking a clear spherical snow globe inside a small figurine of ariel from the little mermaid is visible surrounded by shimmering blue glitter that swirls around her the scene then transitions to a display of 3 different snow globes arranged side by side the 1st is the ariel globe the 2nd features a figurine of belle from beauty and the beast adorned with golden glitter and the 3rd contains a figurine of elsa from frozen with white glitter the hand reappears shaking the elsa snow globe causing the white glitter to dance around the figure the video concludes with a final shot of the elsa snow globe being gently shaken the glitter creating a magical sparkling effect around the character throughout the video an upbeat instrumental rock track plays featuring a prominent electric guitar melody a steady drum beat and a bassline creating a cheerful and energetic atmosphere",
+  "normalized_whisper": "the video opens closed gently clear a small of ariel from the little mur that around scene then globes arranged side by 1st ariel the 2nd from beauty frozen with and andrea paye elsa white dance video elsa being gently glitter magical instrumental rock prominent electric guitar steady drum baseline cheerful",
+  "pcm_sha256": "3d035090878d95d3646a8af074a3b1ac16fcdf94e0a24caab0ac413d717e1abf",
+  "wav_sha256": "2196bcf85d9bce5d974dd04c59c084285bb5c10dfafcdfa8cbd862e3b921f0ec",
+  "wer": 0.7169811320754716,
+  "hits": 45,
+  "substitutions": 6,
+  "deletions": 108,
+  "insertions": 0
+}

@@ -1,0 +1,15 @@
+{
+  "commit": "21e847b75a8c1ec4969920f6e0d20e495b93270d",
+  "id": "3m29MQ-qPfg",
+  "request_id": "chatcmpl-8a41d4574dc2f7da",
+  "thinker": "The video opens with a close-up of a white bathroom sink. A person wearing a black hooded sweatshirt with orange accents and a backpack is seen from the side, reaching for the faucet. They turn on the water and begin washing their hands. The camera then pans up, revealing the person's reflection in a mirror above the sink, which is illuminated by a light fixture. The person continues to wash their hands, then turns and walks away from the sink, moving towards a doorway in the background. The camera follows them as they walk down a dimly lit hallway, their figure receding into the darkness. The scene is quiet except for the sound of the running water and the person's footsteps.",
+  "normalized_thinker": "the video opens with a close up of a white bathroom sink a person wearing a black hooded sweatshirt with orange accents and a backpack is seen from the side reaching for the faucet they turn on the water and begin washing their hands the camera then pans up revealing the person is reflection in a mirror above the sink which is illuminated by a light fixture the person continues to wash their hands then turns and walks away from the sink moving towards a doorway in the background the camera follows them as they walk down a dimly lit hallway their figure receding into the darkness the scene is quiet except for the sound of the running water and the person is footsteps",
+  "normalized_whisper": "the video opens close whited sweatshirt with orange accents backpack as seen side reaching they turn and begin washing camera then pans his reflection in sync a light person then turns and walks away sink moving towards a doorway camera follows them walk downly their figure wreck quiet except the running water",
+  "pcm_sha256": "e1f70683150ac67f6f2a459482733c4ffdf414f14c875bd4257866fe44c4c76c",
+  "wav_sha256": "02220b9046dd4abc8dea2859616f305d6496c379d374b56986b53f3a70645ab6",
+  "wer": 0.6290322580645161,
+  "hits": 46,
+  "substitutions": 6,
+  "deletions": 72,
+  "insertions": 0
+}

@@ -1,0 +1,15 @@
+{
+  "commit": "21e847b75a8c1ec4969920f6e0d20e495b93270d",
+  "id": "3RZlNwEv3XI",
+  "request_id": "chatcmpl-8697e39e4afedf7a",
+  "thinker": "The video opens on a wide, calm river with murky, greyish-brown water. The far bank is lined with dense, lush green trees and vegetation under an overcast sky. In the middle of the river, a dark, elongated shape is partially submerged, its head and back just breaking the surface. This shape, which appears to be a large reptile like a crocodile or alligator, remains mostly still, creating gentle ripples as it floats. The camera is positioned low, close to the water level, and is slightly shaky, suggesting it is handheld. The focus is on the animal in the water, with the background slightly blurred. The ambient sound is dominated by the gentle lapping of water against the bank or a boat. A man's voice is heard speaking in English, explaining that people catch river shrimps and use them for fishing. He then says, \"Look, here he comes,\" as the animal begins to move slowly forward, its head and back continuing to glide through the water.",
+  "normalized_thinker": "the video opens on a wide calm river with murky grayish brown water the far bank is lined with dense lush green trees and vegetation under an overcast sky in the middle of the river a dark elongated shape is partially submerged its head and back just breaking the surface this shape which appears to be a large reptile like a crocodile or alligator remains mostly still creating gentle ripples as it floats the camera is positioned low close to the water level and is slightly shaky suggesting it is handheld the focus is on the animal in the water with the background slightly blurred the ambient sound is dominated by the gentle lapping of water against the bank or a boat a man is voice is heard speaking in english explaining that people catch river shrimps and use them for fishing he then says look here he comes as the animal begins to move slowly forward its head and back continuing to glide through the water",
+  "normalized_whisper": "the video opens with murky grayish bee is trees under and is partially its back just this shape which a large reptile could dial or remains mostly creating uphols as it floats position water suggesting handheld animal background slightly ambient sound is gentle water bank or a man heard speaking in that river shrimp use them he animal slowly its head and back glide",
+  "pcm_sha256": "3086cdefb8b6f0a444092a61ec7cf276ba3fb7d0a7231751f7c9d134509e6ade",
+  "wav_sha256": "4a99a9467800a45be90f976a5e3c46c41ff62703d2348c901962e2ebc2c0a7da",
+  "wer": 0.6586826347305389,
+  "hits": 57,
+  "substitutions": 7,
+  "deletions": 103,
+  "insertions": 0
+}

@@ -1,0 +1,15 @@
+{
+  "commit": "b58c78becd6212cf10e36980fd37dddfee93345d",
+  "id": "0AkRWunFZPk",
+  "request_id": "chatcmpl-8e76f85ba0471ab6",
+  "thinker": "The video provides a close-up view of a person's hands as they distress a pair of blue jeans. The person, whose face is not visible, is wearing a black shirt and has pink nail polish. On their left hand, they wear a silver ring. They are holding a piece of denim fabric, likely a patch or a section of the jeans, and are vigorously rubbing it with a yellow and green sanding block. The motion is back and forth, creating a worn, faded effect on the fabric. The sound of the sanding block scraping against the denim is prominent throughout the clip. A female voice narrates the process, explaining that the sanding can be done \"upwards or downwards to make it look more vintage, more like an older pair of jeans.\" The focus remains tightly on the hands and the fabric, emphasizing the technique used to create a distressed, aged appearance on the denim.",
+  "normalized_thinker": "the video provides a close up view of a person is hands as they distress a pair of blue jeans the person whose face is not visible is wearing a black shirt and has pink nail polish on their left hand they wear a silver ring they are holding a piece of denim fabric likely a patch or a section of the jeans and are vigorously rubbing it with a yellow and green sanding block the motion is back and forth creating a worn faded effect on the fabric the sound of the sanding block scraping against the denim is prominent throughout the clip a female voice narrates the process explaining that the sanding can be done upwards or downwards to make it look more vintage more like an older pair of jeans the focus remains tightly on the hands and the fabric emphasizing the technique used to create a distressed aged appearance on the denim",
+  "normalized_whisper": "the video provides a close up view of a person is hands as they distress a pair of blue jeans the person whose face is not visible is wearing a black shirt and has pink nail polish on their left hand they wear a silver ring they are holding a piece of denim fabric likely a patch or a section of the jeans and are vigorously rubbing it with a yellow and green sanding block the motion is back and forth creating a worn faded effect on the fabric the sound of the sanding block scraping against the denim is prominent throughout the clip a female voice narrates the process explaining that the sanding can be done upwards or downwards to make it look more vintage more like an older pair of jeans the focus remains tightly on the hands and the fabric emphasizing the technique used to create a distressed aged appearance on the denim",
+  "pcm_sha256": "4cc19fd2e37ac8b2f85b3bddc060452856def9333851743c2dbd31a07bcd7445",
+  "wav_sha256": "16d34c920a49e491b1e349aed5e3af5a093a14114e55c4eea8d6a4c9fc89041b",
+  "wer": 0.0,
+  "hits": 156,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0
+}

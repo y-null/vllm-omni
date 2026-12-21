@@ -1,0 +1,15 @@
+{
+  "commit": "21e847b75a8c1ec4969920f6e0d20e495b93270d",
+  "id": "ZIptSTddEco",
+  "request_id": "chatcmpl-a037887ec3e83814",
+  "thinker": "The video opens on a cartoon depiction of a political debate stage. Five caricatured men in suits stand behind podiums, facing an unseen audience. The man on the far right, with a large nose and a wide, open-mouthed smile, gestures expansively with both hands as he speaks. The camera then cuts to a close-up of the man second from the right, who has a stern expression, furrowed brows, and a slight frown. He appears to be listening intently or preparing to respond. The background is a simple, stylized blue, suggesting a stage setting. The logo \"Cartoon Network\" is visible in the bottom left corner. A male voice asks, \"Tell us how you would handle the crisis in Libya.\" The man in the close-up then begins to speak, responding with a humorous and absurd answer: \"What about nine shots of tequila, nine cruise missiles, and nine orders of godfathers?\" The audio is clear and the speaker's tone is comedic, matching the cartoonish and satirical nature of the visuals.",
+  "normalized_thinker": "the video opens on a cartoon depiction of a political debate stage 5 caricatured men in suits stand behind podiums facing an unseen audience the man on the far right with a large nose and a wide open mouthed smile gestures expansively with both hands as he speaks the camera then cuts to a close up of the man 2nd from the right who has a stern expression furrowed brows and a slight frown he appears to be listening intently or preparing to respond the background is a simple stylized blue suggesting a stage setting the logo cartoon network is visible in the bottom left corner a male voice asks tell us how you would handle the crisis in libya the man in the close up then begins to speak responding with a humorous and absurd answer what about 9 shots of tequila 9 cruise missiles and 9 orders of godfathers the audio is clear and the speaker is tone is comedic matching the cartoonish and satirical nature of the visuals",
+  "normalized_whisper": "the opens cartoon 5 caricature in facing a man wide open mouth gestures expansively with the camera then cuts 2nd stern expression furrowed slight fb listening or a simple style stage logo cartoon bottom a asks man close up then begins to humorous and absurd 9 clear and the speaker cartoonish ann",
+  "pcm_sha256": "a2b6eb2bf840dea995aea79df3b0de59411898662e57c8491c7d8a24caa454be",
+  "wav_sha256": "09f40da393a658df29ccc41057ab2c94e312988f09ba044c704854d037f8b436",
+  "wer": 0.7309941520467836,
+  "hits": 46,
+  "substitutions": 6,
+  "deletions": 119,
+  "insertions": 0
+}

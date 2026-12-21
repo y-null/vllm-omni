@@ -1,0 +1,15 @@
+{
+  "commit": "21e847b75a8c1ec4969920f6e0d20e495b93270d",
+  "id": "SB4NLADmT_k",
+  "request_id": "chatcmpl-8bc3a0b68d4d6a59",
+  "thinker": "The scene opens on a large, curved digital scoreboard in a dimly lit indoor arena, its bright yellow letters spelling out \"TRIPLE JUMP MEN.\" The camera pulls back, revealing the full context of the event. A male athlete, wearing a red and yellow uniform, emerges from a tunnel beneath the scoreboard, illuminated by a dramatic purple spotlight. He raises his arms in a celebratory gesture as he steps onto the track. The crowd, visible in the background, watches intently. The athlete begins to run down the track, preparing for his jump. The atmosphere is electric, with the anticipation of the competition palpable. The camera follows his movement, capturing the focus and determination on his face as he approaches the take-off point. The sound of the crowd's murmurs and the commentator's voice provide a backdrop to the unfolding action. The commentator, speaking with excitement, mentions the event and the number of participants, adding to the sense of occasion. The athlete's powerful stride and the crowd's attention highlight the significance of this moment in the competition.",
+  "normalized_thinker": "the scene opens on a large curved digital scoreboard in a dimly lit indoor arena its bright yellow letters spelling out triple jump men the camera pulls back revealing the full context of the event a male athlete wearing a red and yellow uniform emerges from a tunnel beneath the scoreboard illuminated by a dramatic purple spotlight he raises his arms in a celebratory gesture as he steps onto the track the crowd visible in the background watches intently the athlete begins to run down the track preparing for his jump the atmosphere is electric with the anticipation of the competition palpable the camera follows his movement capturing the focus and determination on his face as he approaches the take off point the sound of the crowd is murmurs and the commentator is voice provide a backdrop to the unfolding action the commentator speaking with excitement mentions the event and the number of participants adding to the sense of occasion the athlete is powerful stride and the crowd is attention highlight the significance of this moment in the competition",
+  "normalized_whisper": "the scene opens large curved digital scoreboard in it is bright yellow letters spelling umpy camera full event a male red and yellow emerges tunnel scoreboard dramatic purple he raises celebratory gesture steps track the watch is int athlete run preparing for his the competition pop camera follows his focus and determination takeoff crowds murm commentators voice unfolding commentator event adding athletes powerful crowds attention this moment",
+  "pcm_sha256": "9302d26f2cca7e3ed161890e5f71403fb38b5c50e1a90fe201ebc02a4a3c7352",
+  "wav_sha256": "5056db79666e4cd11f9efdbdfe32967de14f0938b0941c34ce6720012f66188d",
+  "wer": 0.6983240223463687,
+  "hits": 54,
+  "substitutions": 13,
+  "deletions": 112,
+  "insertions": 0
+}

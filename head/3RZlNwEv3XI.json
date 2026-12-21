@@ -1,0 +1,15 @@
+{
+  "commit": "b58c78becd6212cf10e36980fd37dddfee93345d",
+  "id": "3RZlNwEv3XI",
+  "request_id": "chatcmpl-841d4865955b8cbf",
+  "thinker": "The video opens on a wide, murky river under an overcast sky. The water is calm, with gentle ripples, and the far bank is lined with dense green trees and vegetation. In the middle of the river, a dark, elongated shape is partially submerged, its head and back just breaking the surface. This shape is a crocodile, slowly and deliberately swimming towards the right side of the frame. Its movement is smooth and unhurried, creating small ripples as it propels itself forward. The crocodile continues its steady swim, its dark form contrasting with the lighter, greyish water. The camera remains relatively still, keeping the crocodile centered in the shot as it moves across the river. The surrounding environment is quiet and natural, with the only sounds being the gentle lapping of water and the crocodile's own movement through it.",
+  "normalized_thinker": "the video opens on a wide murky river under an overcast sky the water is calm with gentle ripples and the far bank is lined with dense green trees and vegetation in the middle of the river a dark elongated shape is partially submerged its head and back just breaking the surface this shape is a crocodile slowly and deliberately swimming towards the right side of the frame its movement is smooth and unhurried creating small ripples as it propels itself forward the crocodile continues its steady swim its dark form contrasting with the lighter grayish water the camera remains relatively still keeping the crocodile centered in the shot as it moves across the river the surrounding environment is quiet and natural with the only sounds being the gentle lapping of water and the crocodile is own movement through it",
+  "normalized_whisper": "the video opens on a wide murky river under an overcast sky the water is calm with gentle ripples and the far bank is lined with dense green trees and vegetation in the middle of the river a dark elongated shape is partially submerged its head and back just breaking the surface this shape is a crocodile slowly and deliberately swimming towards the right side of the frame its movement is smooth and unhurried creating small ripples as it propels itself forward the crocodile continues its steady swim its dark form contrasting with the lighter grayish water the camera remains relatively still keeping the crocodile centered in the shot as it moves across the river the surrounding environment is quiet and natural with the only sounds being the gentle lapping of water and the crocodile is own movement through it",
+  "pcm_sha256": "b891918ac208fff540b34087944494c87332fa05998e2255bdbbc53735df4b97",
+  "wav_sha256": "2528be2b26255332b28ff1e1873da5981ae41c7a14b522d8a49926fe9653cb62",
+  "wer": 0.0,
+  "hits": 140,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0
+}

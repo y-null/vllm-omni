@@ -1,0 +1,15 @@
+{
+  "commit": "b58c78becd6212cf10e36980fd37dddfee93345d",
+  "id": "Fibq4aA-GVc",
+  "request_id": "chatcmpl-9f6556d4ed3828a0",
+  "thinker": "The video begins with a man in a grey hoodie and black shorts climbing a narrow, red-rail staircase inside a vehicle. He reaches the top and turns around, revealing a red baseball cap worn backward. He is visibly excited, raising his arms and shouting with a wide smile. The interior of the vehicle is revealed to be a compact living space, featuring a small kitchenette with a microwave and a counter. The man continues to express his enthusiasm, gesturing around the space. The scene then shifts to another man, also in a grey hoodie and black shorts, who is jumping up and down on a bed in a different section of the vehicle. This area has a blue mattress and a foosball table. The man jumps with his arms raised, clearly thrilled by the space. The video captures the excitement and joy of exploring the unique and compact living quarters of what appears to be a converted bus or RV.",
+  "normalized_thinker": "the video begins with a man in a gray hoodie and black shorts climbing a narrow red rail staircase inside a vehicle he reaches the top and turns around revealing a red baseball cap worn backward he is visibly excited raising his arms and shouting with a wide smile the interior of the vehicle is revealed to be a compact living space featuring a small kitchenette with a microwave and a counter the man continues to express his enthusiasm gesturing around the space the scene then shifts to another man also in a gray hoodie and black shorts who is jumping up and down on a bed in a different section of the vehicle this area has a blue mattress and a foosball table the man jumps with his arms raised clearly thrilled by the space the video captures the excitement and joy of exploring the unique and compact living quarters of what appears to be a converted bus or rv",
+  "normalized_whisper": "the video begins with a man in a gray hoodie and black shorts climbing a narrow red rail staircase inside a vehicle he reaches the top and turns around revealing a red baseball cap worn backward he is visibly excited raising his arms and shouting with a wide smile the interior of the vehicle is revealed to be a compact living space featuring a small kitchenette with a microwave and a counter the man continues to express his enthusiasm gesturing around the space the scene then shifts to another man also in a gray hoodie and black shorts who is jumping up and down on a bed in a different section of the vehicle this area has a blue mattress and a foosball table the man jumps with his arms raised clearly thrilled by the space the video captures the excitement and joy of exploring the unique and compact living quarters of what appears to be a converted bus or rv",
+  "pcm_sha256": "e7b7b59da9f224053d36fd599b150eb199c8496ac4a743c97fceee80a919b05b",
+  "wav_sha256": "f3c58be764cea2bd8ce9ca66f03af1f750c19d6bbc52bf5855cbd3bc9a0d199f",
+  "wer": 0.0,
+  "hits": 161,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0
+}

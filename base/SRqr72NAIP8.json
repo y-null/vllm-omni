@@ -1,0 +1,15 @@
+{
+  "commit": "21e847b75a8c1ec4969920f6e0d20e495b93270d",
+  "id": "SRqr72NAIP8",
+  "request_id": "chatcmpl-a2087673945ce6c5",
+  "thinker": "The video opens with a view of a large, white recreational vehicle (RV) parked beside a wooden fence in a wooded area. The camera pans along the side of the RV, revealing its length and a bicycle mounted on the back. The scene then shifts to a first-person perspective from inside the RV, looking out the windshield as it drives down a narrow, tree-lined road. The RV's windshield wipers are visible at the bottom of the frame. The camera then turns to show an older woman with long, white hair sitting in the driver's seat. She is wearing a pink shirt and is looking towards the camera, speaking. The background seen through the windows is filled with green trees and foliage. The audio features a man asking, \"Where we going today?\" followed by the woman replying, \"Jekyll Island in Georgia.\"",
+  "normalized_thinker": "the video opens with a view of a large white recreational vehicle parked beside a wooden fence in a wooded area the camera pans along the side of the rv revealing its length and a bicycle mounted on the back the scene then shifts to a 1st person perspective from inside the rv looking out the windshield as it drives down a narrow tree lined road the rv is windshield wipers are visible at the bottom of the frame the camera then turns to show an older woman with long white hair sitting in the driver is seat she is wearing a pink shirt and is looking towards the camera speaking the background seen through the windows is filled with green trees and foliage the audio features a man asking where we going today followed by the woman replying jekyll island in georgia",
+  "normalized_whisper": "the opens large recreational wooded camera revealing it is a bicycle scene then shifts to a 1st from looking windshield as it drives tree rv visible bottom camera show woman with long sitting is looking scene and audio man repj",
+  "pcm_sha256": "fc7686a909a609be03f4f3cd5875578d0de3a0957ae1e906b24201b04b093868",
+  "wav_sha256": "33c792f4460ae45d2e93c759d6ee1a0305ccf8db1b9dd2d97f9960c42d434985",
+  "wer": 0.7482517482517482,
+  "hits": 36,
+  "substitutions": 4,
+  "deletions": 103,
+  "insertions": 0
+}

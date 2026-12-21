@@ -1,0 +1,15 @@
+{
+  "commit": "21e847b75a8c1ec4969920f6e0d20e495b93270d",
+  "id": "0crG6jzAUpE",
+  "request_id": "chatcmpl-a4e308f004968e05",
+  "thinker": "The video opens on a toy diorama depicting a snowy, icy landscape. A Batman action figure stands in the foreground, facing away from the camera. The scene then shifts to reveal a villainous figure, Mr. Freeze, standing in the entrance of a large, blue and white ice fortress. A translucent blue toy figure, presumably a frozen victim, lies on the ground in front of the fortress. The camera pulls back to show the full scale of the diorama, which includes the \"MR. FREEZE\" sign, the ice fortress, and a large, blue mechanical device to the right. The setting appears to be a child's playroom, with a carpeted floor and other toys visible in the background. The scene then cuts to a close-up of a yellow and blue toy console with a screen, which is part of the diorama's playset. The video concludes with a series of electronic beeps and a final, loud, distorted sound effect.",
+  "normalized_thinker": "the video opens on a toy diorama depicting a snowy icy landscape a batman action figure stands in the foreground facing away from the camera the scene then shifts to reveal a villainous figure mister freeze standing in the entrance of a large blue and white ice fortress a translucent blue toy figure presumably a frozen victim lies on the ground in front of the fortress the camera pulls back to show the full scale of the diorama which includes the mister freeze sign the ice fortress and a large blue mechanical device to the right the setting appears to be a child is playroom with a carpeted floor and other toys visible in the background the scene then cuts to a close up of a yellow and blue toy console with a screen which is part of the diorama is playset the video concludes with a series of electronic beeps and a final loud distorted sound effect",
+  "normalized_whisper": "the video opens toy diorama snowy i see a batman facing away scene then villain large blue and a translucent blue presumably lies ground and camera to show the full scale die the mister free a large blue mechanical device setting child is play with a carpeted floor and scene then close yellow and console screen which is the diorama is play video electronic beeps and a loud",
+  "pcm_sha256": "ed97b9552cf7ae30852424592d9a59d2081accee2ea26e089a05f3bce18a0b20",
+  "wav_sha256": "1704e9ae3e111861c8bccbaf64900016e5c166a5091f03a4f84d9176b7680429",
+  "wer": 0.620253164556962,
+  "hits": 60,
+  "substitutions": 8,
+  "deletions": 90,
+  "insertions": 0
+}

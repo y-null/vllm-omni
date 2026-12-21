@@ -1,0 +1,15 @@
+{
+  "commit": "21e847b75a8c1ec4969920f6e0d20e495b93270d",
+  "id": "Fibq4aA-GVc",
+  "request_id": "chatcmpl-96d8936dfa7a90ff",
+  "thinker": "The video begins with a man in a grey hoodie and black shorts climbing a narrow, red-rail staircase inside a vehicle. He reaches the top and turns around, revealing a red baseball cap worn backward. He is visibly excited, raising his arms and shouting with a wide smile. The interior of the vehicle is revealed to be a compact living space, with a small kitchenette featuring a microwave and a sink. The man continues to express his enthusiasm, gesturing around the space. The scene then shifts to another area of the vehicle, where the man is now standing on a bed, jumping up and down with excitement. The room is equipped with a foosball table, and the man continues to shout and gesture animatedly. The background shows windows with a view of the outside, indicating that the vehicle is likely a converted bus or RV. The man's energy and excitement are palpable throughout the video, as he showcases the various features of the vehicle's interior.",
+  "normalized_thinker": "the video begins with a man in a gray hoodie and black shorts climbing a narrow red rail staircase inside a vehicle he reaches the top and turns around revealing a red baseball cap worn backward he is visibly excited raising his arms and shouting with a wide smile the interior of the vehicle is revealed to be a compact living space with a small kitchenette featuring a microwave and a sink the man continues to express his enthusiasm gesturing around the space the scene then shifts to another area of the vehicle where the man is now standing on a bed jumping up and down with excitement the room is equipped with a foosball table and the man continues to shout and gesture animatedly the background shows windows with a view of the outside indicating that the vehicle is likely a converted bus or rv the man is energy and excitement are palpable throughout the video as he showcases the various features of the vehicle is interior",
+  "normalized_whisper": "the video gray climbing a narrow red rail staircase inside a heatop red worn is shouting with the eating tear revealed to compact small kitchenette microwave the man expresses gesturing scene to another area now jumping up foos man shout and gesture background shows windows with the indicating likely a converted energy palp various vehicles",
+  "pcm_sha256": "1a4611e69d0cac0b0a90fdca7ee51741db1e384e4310598d878d90dd1d2fa8c3",
+  "wav_sha256": "2d1b264922149158ea28a14e28ced8a50ba3e6992dbb646a790452238d0666af",
+  "wer": 0.7142857142857143,
+  "hits": 48,
+  "substitutions": 7,
+  "deletions": 113,
+  "insertions": 0
+}

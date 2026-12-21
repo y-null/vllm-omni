@@ -1,0 +1,15 @@
+{
+  "commit": "21e847b75a8c1ec4969920f6e0d20e495b93270d",
+  "id": "Pf1hNFndi60",
+  "request_id": "chatcmpl-b15dc1d63a9f2372",
+  "thinker": "The video opens with a close-up of a person's hands working on a white off-road vehicle, which has \"GB\" stenciled on its side. The scene then widens to show two men in a vast, sandy desert landscape. One man, wearing a light blue shirt and a black-and-white keffiyeh, is focused on the vehicle's engine, while the other, in a grey t-shirt and a yellow and purple striped headband, stands beside him. They appear to be collaborating on a repair. The man in the keffiyeh looks up and speaks, his expression serious. The camera returns to the engine bay, where a small, intense fire suddenly erupts from the engine components, sending up bright orange flames and thick black smoke. The two men react with surprise and concern, looking at the blaze. The man in the keffiyeh exclaims, \"Oh no, is it?\" before deciding to deal with the issue later. The scene concludes with a loud, dramatic musical sting as the camera focuses on the burning engine.",
+  "normalized_thinker": "the video opens with a close up of a person is hands working on a white off road vehicle which has gb stenciled on its side the scene then widens to show 2 men in a vast sandy desert landscape one man wearing a light blue shirt and a black and white keffiyeh is focused on the vehicle is engine while the other in a gray t shirt and a yellow and purple striped headband stands beside him they appear to be collaborating on a repair the man in the keffiyeh looks up and speaks his expression serious the camera returns to the engine bay where a small intense fire suddenly erupts from the engine components sending up bright orange flames and thick black smoke the 2 men react with surprise and concern looking at the blaze the man in the keffiyeh exclaims 0 no is it before deciding to deal with the issue later the scene concludes with a loud dramatic musical sting as the camera focuses on the burning engine",
+  "normalized_whisper": "the video opens his hands working white off which has stented scene then widens to men vast light blue black and white keffy gray yellow and purple striped head stands beside they be collaborating on a the manna looks up and his expression the camera returns engine a small intense fire suddenly erupts engine components sending up bright and thick black react with looking a xo before deal scene dramatic musical sting camera burning",
+  "pcm_sha256": "64e397be6cc5c03e33f1a99158aa9245739201bde6d79789dc88ce05d0fd787f",
+  "wav_sha256": "2a081e5bed5dd0a3a7ad7723a3f504395a25d817b8f0c3514098ded36e24c19f",
+  "wer": 0.6104651162790697,
+  "hits": 67,
+  "substitutions": 7,
+  "deletions": 98,
+  "insertions": 0
+}

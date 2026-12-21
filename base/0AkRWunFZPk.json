@@ -1,0 +1,15 @@
+{
+  "commit": "21e847b75a8c1ec4969920f6e0d20e495b93270d",
+  "id": "0AkRWunFZPk",
+  "request_id": "chatcmpl-b434c2f22aff2b1c",
+  "thinker": "The video provides a close-up view of a person's hands as they distress a pair of blue jeans. The person, whose face is not visible, is wearing a black shirt and has pink nail polish. On their left hand, they wear a silver ring. They are holding a piece of denim fabric, likely a patch or a section of the jeans, and are vigorously rubbing it with a yellow and green sanding block. The motion is back and forth, creating a worn, faded effect on the fabric. The sound of the sanding block scraping against the denim is prominent throughout the clip. A female voice narrates the process, explaining that the sanding can be done \"upwards or downwards to make it look more vintage, more like an older pair of jeans.\" The focus remains tightly on the hands and the fabric, emphasizing the technique used to create a distressed, aged appearance on the denim.",
+  "normalized_thinker": "the video provides a close up view of a person is hands as they distress a pair of blue jeans the person whose face is not visible is wearing a black shirt and has pink nail polish on their left hand they wear a silver ring they are holding a piece of denim fabric likely a patch or a section of the jeans and are vigorously rubbing it with a yellow and green sanding block the motion is back and forth creating a worn faded effect on the fabric the sound of the sanding block scraping against the denim is prominent throughout the clip a female voice narrates the process explaining that the sanding can be done upwards or downwards to make it look more vintage more like an older pair of jeans the focus remains tightly on the hands and the fabric emphasizing the technique used to create a distressed aged appearance on the denim",
+  "normalized_whisper": "the video up a as they distress a person whose has pink nail ring they patch or a vigorously rubbing yellow and green sanding worn the block scraping prominent a female voice narrates they ting done like the focus remains technique distressed aged appearance",
+  "pcm_sha256": "c36758a6c6e0211a51b10bd982e3c054e7bcfe8bf807a93fb7f08cda92534a33",
+  "wav_sha256": "c8a30dcd4f741f722934085a7706c887a673612e76d9c254197ed6b0fbc1d2c4",
+  "wer": 0.7307692307692307,
+  "hits": 42,
+  "substitutions": 2,
+  "deletions": 112,
+  "insertions": 0
+}

@@ -1,0 +1,15 @@
+{
+  "commit": "21e847b75a8c1ec4969920f6e0d20e495b93270d",
+  "id": "3Ev_k__U3Io",
+  "request_id": "chatcmpl-a876263bf184b4fb",
+  "thinker": "The video opens with a close-up of a hand holding a large, inflated pink balloon. The balloon is positioned to the right of the frame, partially obscuring the view. In the background, a dark, vertical surface, possibly a blackboard or a large sheet of paper, is visible. A thin, clear tube extends vertically from the top of this surface, and a steady stream of water is flowing down from it. The hand holding the balloon slowly moves it closer to the stream of water. As the balloon approaches, the stream visibly bends or deflects away from the balloon, demonstrating the effect of the balloon's presence on the water flow. The speaker in the audio explains this phenomenon, noting the \"nice big deflection at the top\" and observing that as the balloon is moved down, the deflection lessens. The hand continues to manipulate the balloon, moving it up and down and side to side, causing the water stream to react dynamically. The background remains static, with a green object, possibly a ruler or a toy, visible in the lower-left corner. The focus remains on the interaction between the balloon and the water stream, highlighting the physical principles at play.",
+  "normalized_thinker": "the video opens with a close up of a hand holding a large inflated pink balloon the balloon is positioned to the right of the frame partially obscuring the view in the background a dark vertical surface possibly a blackboard or a large sheet of paper is visible a thin clear tube extends vertically from the top of this surface and a steady stream of water is flowing down from it the hand holding the balloon slowly moves it closer to the stream of water as the balloon approaches the stream visibly bends or deflects away from the balloon demonstrating the effect of the balloon is presence on the water flow the speaker in the audio explains this phenomenon noting the nice big deflection at the top and observing that as the balloon is moved down the deflection lessens the hand continues to manipulate the balloon moving it up and down and side to side causing the water stream to react dynamically the background remains static with a green object possibly a ruler or a toy visible in the lower left corner the focus remains on the interaction between the balloon and the water stream highlighting the physical principles at play",
+  "normalized_whisper": "the video opens close hand large the position partially ups a on joy large sheet of a thin clear tube extends this and a handed balloon approaches stream visibly bends or deflects away demonstrating presence speaker audio noting nice balloon election less hand moving it down and side to react background remains green object a ruler visible focus the water physical principles at",
+  "pcm_sha256": "08a05aafe4e010a05fb2bfcc3839ab81895132ecec248a978dcca0d6ac7cad51",
+  "wav_sha256": "3275563d514508a67fe61d723bf6c50e2837f6daed713488c47e694fa2f1591e",
+  "wer": 0.7213930348258707,
+  "hits": 56,
+  "substitutions": 7,
+  "deletions": 138,
+  "insertions": 0
+}

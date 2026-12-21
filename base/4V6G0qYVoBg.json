@@ -1,0 +1,15 @@
+{
+  "commit": "21e847b75a8c1ec4969920f6e0d20e495b93270d",
+  "id": "4V6G0qYVoBg",
+  "request_id": "chatcmpl-ab24ff3ddfd4e0ff",
+  "thinker": "The video displays a top-down view of a character in a fantasy video game environment. The character, a large, purple, bat-like creature, is positioned on a stone path in a forested area. In the bottom left corner of the screen, a user interface element shows a skill icon labeled 'Q' and a row of five circular indicators. At approximately the two-second mark, a second skill icon labeled 'W' appears above the 'Q' icon. The character then performs an action, causing a burst of orange and yellow flames to erupt around its body. The character remains in the same location throughout the clip. The surrounding environment features green grass, trees, a body of water, and stone structures with glowing orange torches. The audio consists of a dramatic, electronic music track with a driving beat, punctuated by sound effects like whooshes and impacts. A deep, distorted male voice speaks the word \"Die!\" near the end of the clip.",
+  "normalized_thinker": "the video displays a top down view of a character in a fantasy video game environment the character a large purple bat like creature is positioned on a stone path in a forested area in the bottom left corner of the screen a user interface element shows a skill icon labeled q and a row of 5 circular indicators at approximately the 22nd mark a 2nd skill icon labeled w appears above the q icon the character then performs an action causing a burst of orange and yellow flames to erupt around its body the character remains in the same location throughout the clip the surrounding environment features green grass trees a body of water and stone structures with glowing orange torches the audio consists of a dramatic electronic music track with a driving beat punctuated by sound effects like whooshes and impacts a deep distorted male voice speaks the word die near the end of the clip",
+  "normalized_whisper": "the video top down character fantasy video game character large purple bat path in bottom left corner a element shows a skill icon rose circular at approximately the 22nd a appears character then performs yellow flames to its character remains in location clips surrounding environment features green a body stone structures with glowing orange torch audio track punk sound effects like wash a distorted speaks the die",
+  "pcm_sha256": "088a17b2467d53cd9915a455a783bb73f341b7e0f55fc8e0c2f6ebf47f403add",
+  "wav_sha256": "48df72497a1855f6dd8f0d72076a030989162211e745d02e088785dd3252fa6a",
+  "wer": 0.6075949367088608,
+  "hits": 62,
+  "substitutions": 5,
+  "deletions": 91,
+  "insertions": 0
+}
