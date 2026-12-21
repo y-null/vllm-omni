@@ -1,0 +1,26 @@
+base_config: /path/to/repo/vllm_omni/deploy/qwen3_omni_moe.yaml
+platforms:
+  npu:
+    stages:
+    - additional_config:
+        ascend_compilation_config:
+          fuse_qknorm_rope: false
+        dflash_compact_capture_sizes: true
+        prefer_hccl_aiv: true
+      async_scheduling: false
+      enable_prefix_caching: false
+      max_num_seqs: 32
+      mm_processor_cache_gb: 0
+      speculative_config:
+        method: dflash
+        model: /path/to/draft
+        num_speculative_tokens: 4
+      stage_id: 0
+    - enable_prefix_caching: false
+      max_model_len: 32768
+      max_num_seqs: 32
+      stage_id: 1
+    - enable_prefix_caching: false
+      max_num_seqs: 32
+      stage_id: 2
+session_mode: turn
