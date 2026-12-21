@@ -1,0 +1,3 @@
+case,startup_s,dev0_baseline_mib,dev0_startup_peak_mib,dev0_ready_nearest_mib,dev0_service_peak_mib,dev1_baseline_mib,dev1_startup_peak_mib,dev1_ready_nearest_mib,dev1_service_peak_mib
+b839226cd,436.238,3454,16748,16747,25766,3447,51668,51654,58912
+bb4f2c100,498.264,3455,16772,16749,25667,3449,52090,52074,59314
