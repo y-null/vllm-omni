@@ -1,0 +1,12 @@
+{
+  "prompt": "The little blue boat crossed the lake before the sun went down.",
+  "response": "The little blue boat crossed the lake before the sun went down.",
+  "ttft_s": 0.29956081899581477,
+  "chunk_times_s": [
+    2.952159807959106,
+    2.993501089978963,
+    3.0489080069819465
+  ],
+  "e2e_s": 3.050072062003892,
+  "rtf": 0.8970800182364388
+}
