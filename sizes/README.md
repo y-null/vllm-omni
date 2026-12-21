@@ -1,2 +1,4 @@
 # Daily-Omni capture-size repeatability
 Ascend 910B1, MRv2 TP2 DFlash K=4, max_num_seqs=32. Fresh service per arm. 0 = empty list (framework), 1 = bundled list. ab ran 0 then 1, ba ran 1 then 0 on 81074c4. C16 then C32 in each service. Main requests only, after warmup. Labels are in manifest order. Run python repeat.py with NumPy to regenerate both CSVs. Mean and P95 are first audio in seconds. RPS is completed requests / wall seconds. Paired counts match by sample ID. PCM is the SHA256 of the streamed samples excluding WAV headers. Exact equality is distinct from multiple-choice correctness. No ASR rescoring in this repeat.
+
+cap ran on 8f9fe68 (0 then 1). Here 0 omitted the setting and 1 explicitly requested the same 14 sizes. Both ran DFlash. The native-only documentation revision 9a07163 was checked separately via both config builders.
