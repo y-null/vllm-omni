@@ -2,7 +2,28 @@
 
 [Original device report](https://github.com/vllm-project/vllm-omni/pull/12849#discussion_r5030779579) · [per-request table](records.csv) · [structured text and metrics](records.jsonl)
 
-These records describe the historical Ascend 910B1 measurements on e34b274afb90936cd1d8887b3d78f1c2710116c6 with measurement hooks. They predate the mixed-dispatch changes in 7dfa15574. Only generated text and metrics are shared. Neither source media nor generated recordings are included. The listening notes below cannot be independently verified from transcripts alone.
+These records describe the historical Ascend 910B1 measurements on e34b274afb90936cd1d8887b3d78f1c2710116c6 with measurement hooks. They predate the mixed-dispatch changes in 7dfa15574. Selected generated speech is available below. No input media is included.
+
+## Generated speech
+
+Open a WAV link and use Download raw to listen. The text is the exact concatenated synthesis text. The paired runs generated freely, so answers can change. Batch rows replay fixed targets with repeated inputs. The selected clips include the reported anomalies and do not estimate their frequency.
+
+| Model | Run | ID | Mode | Synthesis text |
+|---|---|---|---|---|
+| MiniCPM-o 4.5 | paired | 122 | [OFF](audio/m-paired-122-off.wav) |  No, he isn't. He's wearing sunglasses. |
+| MiniCPM-o 4.5 | paired | 15 | [OFF](audio/m-paired-15-off.wav) |  No, there are only two people playing music. |
+| MiniCPM-o 4.5 | paired | 53 | [OFF](audio/m-paired-53-off.wav) |  Yeah, she's wearing a yellow short-sleeved. It looks very comfortable and casual. |
+| MiniCPM-o 4.5 | paired | 122 | [ON](audio/m-paired-122-on.wav) |  No, he isn't. He is wearing a blue denim jacket and white T-shirt. |
+| MiniCPM-o 4.5 | paired | 15 | [ON](audio/m-paired-15-on.wav) |  No, there are only two people playing the ukulele. |
+| MiniCPM-o 4.5 | paired | 53 | [ON](audio/m-paired-53-on.wav) |  Yeah, she's wearing a yellow short-sleeved. It's bright and cheerful. Her hair is blue too. |
+| Qwen3-Omni | paired | 0 | [OFF](audio/q-paired-0-off.wav) | No, the girl playing the violin is wearing a yellow dress, not black trousers. |
+| Qwen3-Omni | paired | 0 | [ON](audio/q-paired-0-on.wav) | No, the girl playing the violin is wearing a yellow dress, not black trousers. |
+| MiniCPM-o 4.5 | batch | 122__repeat_10 | [OFF](audio/m-batch-122__repeat_10-off.wav) |  No, he isn't. He is wearing a blue denim jacket and white T-shirt. |
+| MiniCPM-o 4.5 | batch | 122__repeat_2 | [OFF](audio/m-batch-122__repeat_2-off.wav) |  No, he isn't. He is wearing a blue denim jacket and white T-shirt. |
+| MiniCPM-o 4.5 | batch | 53__repeat_1 | [OFF](audio/m-batch-53__repeat_1-off.wav) |  Yeah, she's wearing a yellow short-sleeved. It's bright and cheerful. Her hair is blue too. |
+| MiniCPM-o 4.5 | batch | 122__repeat_10 | [ON](audio/m-batch-122__repeat_10-on.wav) |  No, he isn't. He is wearing a blue denim jacket and white T-shirt. |
+| MiniCPM-o 4.5 | batch | 122__repeat_2 | [ON](audio/m-batch-122__repeat_2-on.wav) |  No, he isn't. He is wearing a blue denim jacket and white T-shirt. |
+| MiniCPM-o 4.5 | batch | 53__repeat_1 | [ON](audio/m-batch-53__repeat_1-on.wav) |  Yeah, she's wearing a yellow short-sleeved. It's bright and cheerful. Her hair is blue too. |
 
 ## Free-running paired results
 
