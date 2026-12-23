@@ -1,0 +1,128 @@
+[
+  {
+    "case": "unit-tool-0-True-0",
+    "result": 4.5534,
+    "events": [
+      [
+        4.5473,
+        "response.done"
+      ],
+      [
+        6.6745,
+        "response.created"
+      ],
+      [
+        11.7368,
+        "response.done"
+      ]
+    ],
+    "before": [
+      54,
+      95256,
+      -37.97,
+      [
+        1.09779,
+        -35.23
+      ],
+      "707501a891cccbbb88c75d0720a85ea3b6109f1172f64db93511563be4379be5"
+    ],
+    "after": [
+      64,
+      112896,
+      -39.82,
+      [
+        7.1798,
+        -42.63
+      ],
+      "91928a71408db5d483207bd67524f0bd389a6a746070f43d3d04fe61bb8bb8eb"
+    ],
+    "before_file": "unit-tool-0-True-0before.wav",
+    "before_whisper": "One moment while I generate a number.",
+    "after_file": "unit-tool-0-True-0after.wav",
+    "after_whisper": "The random number between 1 and 50 is 20."
+  },
+  {
+    "case": "unit-tool-0.16-True-0",
+    "result": 4.4892,
+    "events": [
+      [
+        4.3091,
+        "response.done"
+      ],
+      [
+        6.4539,
+        "response.created"
+      ],
+      [
+        12.3955,
+        "response.done"
+      ]
+    ],
+    "before": [
+      51,
+      89964,
+      -36.56,
+      [
+        0.77852,
+        -35.92
+      ],
+      "193dca2611992ae18ebe6061981207781860aad358c21948210a2198ff72bd77"
+    ],
+    "after": [
+      75,
+      132300,
+      -39.82,
+      [
+        6.87412,
+        -34.81
+      ],
+      "326a9cef68d7bba23d5aa49b86ca4b0c8d2b988021a8977b70304a68e04b3eab"
+    ],
+    "before_file": "unit-tool-0.16-True-0before.wav",
+    "before_whisper": "One moment while I generate a number.",
+    "after_file": "unit-tool-0.16-True-0after.wav",
+    "after_whisper": "The random number between 1 and 50 is 20."
+  },
+  {
+    "case": "unit-tool-1-True-0",
+    "result": 5.1636,
+    "events": [
+      [
+        4.1475,
+        "response.done"
+      ],
+      [
+        7.125,
+        "response.created"
+      ],
+      [
+        11.7963,
+        "response.done"
+      ]
+    ],
+    "before": [
+      49,
+      86436,
+      -39.96,
+      [
+        0.70564,
+        -47.73
+      ],
+      "805c42af18e31adc6b1b04890a3560dfe5b0471566f3ada8fdac9db8ab11d416"
+    ],
+    "after": [
+      59,
+      104076,
+      -40.03,
+      [
+        7.55047,
+        -38.18
+      ],
+      "4cbfb97ce9a555125215a3acfeffc7b9d04cd329c1737020fc73463037fb2090"
+    ],
+    "before_file": "unit-tool-1-True-0before.wav",
+    "before_whisper": "One moment while I generate a number.",
+    "after_file": "unit-tool-1-True-0after.wav",
+    "after_whisper": "The random number between 1 and 50 is 20."
+  }
+]
