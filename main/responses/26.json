@@ -1,0 +1,53 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, there is a green frog and two people on the right side of the screen.",
+      "start": 39.0,
+      "end": 42.0
+    },
+    {
+      "sentence": ". The frog has an LSD card in its mouth.",
+      "start": 42.0,
+      "end": 46.0
+    },
+    {
+      "sentence": "There are also many plants around.",
+      "start": 46.0,
+      "end": 47.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, there is a green frog and",
+      "current_time": 39.0
+    },
+    {
+      "text": " two people on",
+      "current_time": 40.0
+    },
+    {
+      "text": " the right side of the screen.",
+      "current_time": 42.0
+    },
+    {
+      "text": " The",
+      "current_time": 43.0
+    },
+    {
+      "text": " frog has an",
+      "current_time": 44.0
+    },
+    {
+      "text": " LSD card in",
+      "current_time": 45.0
+    },
+    {
+      "text": " its mouth. There are",
+      "current_time": 46.0
+    },
+    {
+      "text": " also many plants around.",
+      "current_time": 47.0
+    }
+  ]
+}

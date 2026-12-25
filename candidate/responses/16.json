@@ -1,0 +1,50 @@
+{
+  "sentences": [
+    {
+      "sentence": "Wait, he was wearing glasses just now.",
+      "start": 26.0,
+      "end": 27.0
+    },
+    {
+      "sentence": ". Maybe you saw him take them off without realizing it?",
+      "start": 27.0,
+      "end": 30.0
+    },
+    {
+      "sentence": "Or maybe they're in his pocket or something.",
+      "start": 31.04,
+      "end": 31.04
+    },
+    {
+      "sentence": ".",
+      "start": 31.04,
+      "end": 31.04
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Wait, he was wearing",
+      "current_time": 26.0
+    },
+    {
+      "text": " glasses just now.",
+      "current_time": 27.0
+    },
+    {
+      "text": " Maybe",
+      "current_time": 28.0
+    },
+    {
+      "text": " you saw him take them",
+      "current_time": 29.0
+    },
+    {
+      "text": " off without realizing it?",
+      "current_time": 30.0
+    },
+    {
+      "text": " Or maybe they're in his pocket or something.",
+      "current_time": 31.04
+    }
+  ]
+}

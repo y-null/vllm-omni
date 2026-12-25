@@ -1,0 +1,32 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, the lady in a suit isn't standing by the door.",
+      "start": 28.0,
+      "end": 30.0
+    },
+    {
+      "sentence": ". It seems she's just leaving.",
+      "start": 30.0,
+      "end": 31.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, the lady",
+      "current_time": 28.0
+    },
+    {
+      "text": " in a suit isn't standing",
+      "current_time": 29.0
+    },
+    {
+      "text": " by the door. It",
+      "current_time": 30.0
+    },
+    {
+      "text": " seems she's just leaving.",
+      "current_time": 31.0
+    }
+  ]
+}

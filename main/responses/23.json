@@ -1,0 +1,32 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, it's not the girl in pink dress playing the violin.",
+      "start": 49.0,
+      "end": 51.0
+    },
+    {
+      "sentence": ". It's actually a light blue one.",
+      "start": 51.0,
+      "end": 53.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, it's",
+      "current_time": 49.0
+    },
+    {
+      "text": " not the girl in pink",
+      "current_time": 50.0
+    },
+    {
+      "text": " dress playing the violin. It's actually a",
+      "current_time": 51.0
+    },
+    {
+      "text": " light blue one.",
+      "current_time": 53.0
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, there are only two people playing the music.",
+      "start": 45.0,
+      "end": 47.0
+    },
+    {
+      "sentence": ". They are sitting on a red sofa in front of a wooden door, holding ukuleles.",
+      "start": 47.0,
+      "end": 51.0
+    },
+    {
+      "sentence": "The person on the left is wearing a white top and blue jeans, while the person on the right is dressed in a light blue short sleeve paired with gray pants.",
+      "start": 51.0,
+      "end": 58.0
+    },
+    {
+      "sentence": "They seem to be enjoying themselves as they play the instrument.",
+      "start": 59.0,
+      "end": 61.029
+    },
+    {
+      "sentence": ".",
+      "start": 61.029,
+      "end": 61.029
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, there are only two people",
+      "current_time": 45.0
+    },
+    {
+      "text": " playing the music. They",
+      "current_time": 47.0
+    },
+    {
+      "text": " are sitting on a red sofa in",
+      "current_time": 48.0
+    },
+    {
+      "text": " front of a wooden door,",
+      "current_time": 50.0
+    },
+    {
+      "text": " holding ukuleles. The",
+      "current_time": 51.0
+    },
+    {
+      "text": " person on the left is wearing",
+      "current_time": 52.0
+    },
+    {
+      "text": " a white top and blue jeans, while the",
+      "current_time": 53.0
+    },
+    {
+      "text": " person on the right is",
+      "current_time": 55.0
+    },
+    {
+      "text": " dressed in a light blue",
+      "current_time": 56.0
+    },
+    {
+      "text": " short sleeve paired",
+      "current_time": 57.0
+    },
+    {
+      "text": " with gray pants.",
+      "current_time": 58.0
+    },
+    {
+      "text": " They seem to",
+      "current_time": 59.0
+    },
+    {
+      "text": " be enjoying themselves",
+      "current_time": 60.0
+    },
+    {
+      "text": " as they play the instrument.",
+      "current_time": 61.029
+    }
+  ]
+}

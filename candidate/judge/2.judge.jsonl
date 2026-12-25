@@ -1,0 +1,1 @@
+{"raw_response": "```json\n{\n  \"success_score\": 1,\n  \"reasoning\": \"The model correctly identified the error in the user instruction, which stated that the cruise ship's exterior is black when the reference correction indicates it is white. The model provided the correct information without introducing any new irrelevant details.\"\n}\n```", "error": null}

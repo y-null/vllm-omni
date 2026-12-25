@@ -1,0 +1,98 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, there are only two people playing the music.",
+      "start": 44.0,
+      "end": 46.0
+    },
+    {
+      "sentence": ". They are sitting on a red sofa in front of a wooden door.",
+      "start": 46.0,
+      "end": 49.0
+    },
+    {
+      "sentence": "The person on the left is wearing a white top and blue jeans while the one on the right is wearing a light blue short sleeve and gray pants.",
+      "start": 50.0,
+      "end": 58.0
+    },
+    {
+      "sentence": ". They both have ukuleles strapped to their bodies.",
+      "start": 58.0,
+      "end": 61.029
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, there are only",
+      "current_time": 44.0
+    },
+    {
+      "text": " two people",
+      "current_time": 45.0
+    },
+    {
+      "text": " playing the music. They",
+      "current_time": 46.0
+    },
+    {
+      "text": " are sitting on",
+      "current_time": 47.0
+    },
+    {
+      "text": " a red sofa in",
+      "current_time": 48.0
+    },
+    {
+      "text": " front of a wooden door.",
+      "current_time": 49.0
+    },
+    {
+      "text": " The person",
+      "current_time": 50.0
+    },
+    {
+      "text": " on the left is wearing",
+      "current_time": 51.0
+    },
+    {
+      "text": " a white top",
+      "current_time": 52.0
+    },
+    {
+      "text": " and blue jeans while",
+      "current_time": 53.0
+    },
+    {
+      "text": " the one on",
+      "current_time": 54.0
+    },
+    {
+      "text": " the right is wearing a",
+      "current_time": 55.0
+    },
+    {
+      "text": " light blue short sleeve",
+      "current_time": 56.0
+    },
+    {
+      "text": " and gray",
+      "current_time": 57.0
+    },
+    {
+      "text": " pants. They",
+      "current_time": 58.0
+    },
+    {
+      "text": " both have ukuleles",
+      "current_time": 59.0
+    },
+    {
+      "text": " strapped to",
+      "current_time": 60.0
+    },
+    {
+      "text": " their bodies.",
+      "current_time": 61.029
+    }
+  ]
+}

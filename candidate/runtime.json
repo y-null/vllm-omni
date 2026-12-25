@@ -1,0 +1,75 @@
+{
+  "tag": "candidate",
+  "python_version": "3.12.13 (main, Dec  3 2026, 12:11:56) [GCC 11.4.0]",
+  "env_checks": {
+    "native_in_ld_library_path": false,
+    "hook_in_pythonpath": false,
+    "root_native_dir_exists": false,
+    "arm_build_dir_exists": false,
+    "diag_in_pythonpath": true
+  },
+  "modules": {
+    "torch": {
+      "file": "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/__init__.py",
+      "package": "torch",
+      "version": "2.13.0+cpu"
+    },
+    "torch_npu": {
+      "file": "/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/__init__.py",
+      "package": "torch_npu",
+      "version": "2.13.0.post1"
+    },
+    "vllm": {
+      "file": "/vllm-workspace/vllm/vllm/__init__.py",
+      "package": "vllm",
+      "version": "0.35.0"
+    },
+    "vllm_omni": {
+      "file": "/dataset/home/yangnanxin/pr12000-paired-5994be825e-20261219/candidate/vllm_omni/__init__.py",
+      "package": "vllm_omni",
+      "version": "dev"
+    },
+    "transformers": {
+      "file": "/usr/local/python3.12.13/lib/python3.12/site-packages/transformers/__init__.py",
+      "package": null,
+      "version": "5.19.0"
+    },
+    "vllm_omni.model_executor.models.minicpmo_4_5.minicpmo_4_5_omni": {
+      "file": "/dataset/home/yangnanxin/pr12000-paired-5994be825e-20261219/candidate/vllm_omni/model_executor/models/minicpmo_4_5/minicpmo_4_5_omni.py",
+      "package": "vllm_omni.model_executor.models.minicpmo_4_5",
+      "version": null
+    },
+    "vllm_omni.model_executor.models.minicpmo_4_5.duplex.stage0": {
+      "file": "/dataset/home/yangnanxin/pr12000-paired-5994be825e-20261219/candidate/vllm_omni/model_executor/models/minicpmo_4_5/duplex/stage0.py",
+      "package": "vllm_omni.model_executor.models.minicpmo_4_5.duplex",
+      "version": null
+    },
+    "vllm_omni.model_executor.models.minicpmo_4_5.minicpmo_whisper_paged": {
+      "file": "/dataset/home/yangnanxin/pr12000-paired-5994be825e-20261219/candidate/vllm_omni/model_executor/models/minicpmo_4_5/minicpmo_whisper_paged.py",
+      "package": "vllm_omni.model_executor.models.minicpmo_4_5",
+      "version": null
+    },
+    "vllm_omni.platforms.npu.models.minicpmo_whisper_paged_graph": {
+      "file": "/dataset/home/yangnanxin/pr12000-paired-5994be825e-20261219/candidate/vllm_omni/platforms/npu/models/minicpmo_whisper_paged_graph.py",
+      "package": "vllm_omni.platforms.npu.models",
+      "version": null
+    },
+    "vllm_omni.benchmarks.duplex.omni_duplex_eval_eval": {
+      "file": "/dataset/home/yangnanxin/pr12000-paired-5994be825e-20261219/candidate/vllm_omni/benchmarks/duplex/omni_duplex_eval_eval.py",
+      "package": "vllm_omni.benchmarks.duplex",
+      "version": null
+    }
+  },
+  "source_hashes": {
+    "vllm_omni/deploy/minicpmo_4_5.yaml": "752443eb40b2e366e22dc5823900b0a92d655c4deaccb0aa3974cd382cd3b101",
+    "vllm_omni/model_executor/models/minicpmo_4_5/duplex/stage0.py": "689dc013dc1b71690f06bcb518c14be70ece313397ca5300c8ee674bf8f0c54a",
+    "vllm_omni/model_executor/models/minicpmo_4_5/duplex/plugin.py": "009120aede4e6ce7d4f3b78c658c2a1175d35bfec531aba942a092800b52df0f",
+    "vllm_omni/model_executor/models/minicpmo_4_5/minicpmo_4_5_omni.py": "73e97681b6a19afe5969f64b7e4ffe4a28d7fa487ce5fbeb2305333b93dffd8b",
+    "vllm_omni/model_executor/models/minicpmo_4_5/minicpmo_4_5_omni_llm.py": "12405ea817304670d71a0e32034efc8d33f1721e06ca2b12456872176dfc5db5",
+    "vllm_omni/model_executor/models/minicpmo_4_5/streaming_audio_encoder.py": "531aa0ed23e7edcb203ee49e9969a7fe604b32bbcf0422f328aa9f01f6fe24ff",
+    "vllm_omni/model_executor/models/minicpmo_4_5/minicpmo_whisper_paged.py": "a3ede3065a1b3acfa2907da2e2743400ee4b5b97c0a9e7f49e0d9a8189b8fcc3",
+    "vllm_omni/platforms/npu/models/minicpmo_whisper_paged_graph.py": "86424862814c7644640e2c082b844f8d80ca3a58e951b37b3e221aa8fef07e39",
+    "vllm_omni/benchmarks/duplex/omni_duplex_eval_eval.py": "0aec0a6ed5c9cd421badc772cd08caad465380a2c1190b44e7d3ad9089d40c08"
+  },
+  "model_config_sha256": "b0c03cf9f0cfc1178ade50e4ba62727ca7a77aa6a6a71eda6668d8f289e96c1d"
+}

@@ -1,0 +1,70 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, he is not wearing sunglasses.",
+      "start": 31.0,
+      "end": 32.0
+    },
+    {
+      "sentence": ". He wears eyeglasses, but they are definitely not sunglasses.",
+      "start": 32.0,
+      "end": 35.0
+    },
+    {
+      "sentence": "I don't think he looks intoxicated either.",
+      "start": 36.0,
+      "end": 38.0
+    },
+    {
+      "sentence": ". His movements and expressions seem pretty normal.",
+      "start": 38.0,
+      "end": 41.855
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, he is not wearing",
+      "current_time": 31.0
+    },
+    {
+      "text": " sunglasses. He",
+      "current_time": 32.0
+    },
+    {
+      "text": " wears eyeglasses, but",
+      "current_time": 33.0
+    },
+    {
+      "text": " they are",
+      "current_time": 34.0
+    },
+    {
+      "text": " definitely not sunglasses.",
+      "current_time": 35.0
+    },
+    {
+      "text": " I don't",
+      "current_time": 36.0
+    },
+    {
+      "text": " think he",
+      "current_time": 37.0
+    },
+    {
+      "text": " looks intoxicated either.",
+      "current_time": 38.0
+    },
+    {
+      "text": " His",
+      "current_time": 39.0
+    },
+    {
+      "text": " movements and expressions",
+      "current_time": 40.0
+    },
+    {
+      "text": " seem pretty normal.",
+      "current_time": 41.855
+    }
+  ]
+}

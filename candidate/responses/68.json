@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yeah, she looks really smart and elegant.",
+      "start": 16.0,
+      "end": 18.0
+    },
+    {
+      "sentence": ".",
+      "start": 18.0,
+      "end": 18.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yeah, she looks really",
+      "current_time": 16.0
+    },
+    {
+      "text": " smart and",
+      "current_time": 17.0
+    },
+    {
+      "text": " elegant.",
+      "current_time": 18.0
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, the dog is running very fast.",
+      "start": 21.0,
+      "end": 22.0
+    },
+    {
+      "sentence": ". It seems like it's in a race with other dogs.",
+      "start": 22.0,
+      "end": 24.0
+    },
+    {
+      "sentence": "The dog is ahead of others and is still accelerating.",
+      "start": 25.0,
+      "end": 26.0
+    },
+    {
+      "sentence": ". It's leading the pack right now.",
+      "start": 26.0,
+      "end": 29.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, the dog is running",
+      "current_time": 21.0
+    },
+    {
+      "text": " very fast. It",
+      "current_time": 22.0
+    },
+    {
+      "text": " seems like it's in",
+      "current_time": 23.0
+    },
+    {
+      "text": " a race with other dogs.",
+      "current_time": 24.0
+    },
+    {
+      "text": " The dog is ahead",
+      "current_time": 25.0
+    },
+    {
+      "text": " of others and is still accelerating.",
+      "current_time": 26.0
+    },
+    {
+      "text": " It's",
+      "current_time": 27.0
+    },
+    {
+      "text": " leading the pack right",
+      "current_time": 28.0
+    },
+    {
+      "text": " now.",
+      "current_time": 29.0
+    }
+  ]
+}

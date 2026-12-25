@@ -1,0 +1,66 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, there is a green frog and two people beside the frog.",
+      "start": 39.0,
+      "end": 42.0
+    },
+    {
+      "sentence": ". I guess this person wants to show us the use of psychedelic drugs in modern medicine.",
+      "start": 42.0,
+      "end": 46.0
+    },
+    {
+      "sentence": "Look, she has drawn another picture now.",
+      "start": 47.0,
+      "end": 49.0
+    },
+    {
+      "sentence": ".",
+      "start": 49.0,
+      "end": 49.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, there is a green frog and",
+      "current_time": 39.0
+    },
+    {
+      "text": " two people beside",
+      "current_time": 41.0
+    },
+    {
+      "text": " the frog. I guess this",
+      "current_time": 42.0
+    },
+    {
+      "text": " person wants",
+      "current_time": 43.0
+    },
+    {
+      "text": " to show us the use",
+      "current_time": 44.0
+    },
+    {
+      "text": " of psychedelic drugs",
+      "current_time": 45.0
+    },
+    {
+      "text": " in modern medicine.",
+      "current_time": 46.0
+    },
+    {
+      "text": " Look,",
+      "current_time": 47.0
+    },
+    {
+      "text": " she has drawn another",
+      "current_time": 48.0
+    },
+    {
+      "text": " picture now.",
+      "current_time": 49.0
+    }
+  ]
+}

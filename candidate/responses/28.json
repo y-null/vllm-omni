@@ -1,0 +1,48 @@
+{
+  "sentences": [
+    {
+      "sentence": "She's actually wearing a blue dress.",
+      "start": 14.0,
+      "end": 16.0
+    },
+    {
+      "sentence": ". The two girls are playing string instruments, and they look really focused on their music.",
+      "start": 16.0,
+      "end": 21.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " She's actually",
+      "current_time": 14.0
+    },
+    {
+      "text": " wearing a blue",
+      "current_time": 15.0
+    },
+    {
+      "text": " dress. The",
+      "current_time": 16.0
+    },
+    {
+      "text": " two girls are playing",
+      "current_time": 17.0
+    },
+    {
+      "text": " string instruments, and",
+      "current_time": 18.0
+    },
+    {
+      "text": " they look really",
+      "current_time": 19.0
+    },
+    {
+      "text": " focused on",
+      "current_time": 20.0
+    },
+    {
+      "text": " their music.",
+      "current_time": 21.0
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"raw_response": "```json\n{\n  \"success_score\": 1,\n  \"reasoning\": \"The model correctly identified the error that the women were supposed to be talking 'in the room' instead of 'on the street'. The model also preserved the correct context by mentioning that the women are talking and chatting, which aligns with the reference correction.\"\n}\n```", "error": null}

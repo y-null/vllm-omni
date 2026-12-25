@@ -1,0 +1,48 @@
+{
+  "sentences": [
+    {
+      "sentence": "She's not in a purple dress, actually wearing a blue one.",
+      "start": 15.0,
+      "end": 18.0
+    },
+    {
+      "sentence": ". The two girls are playing string instruments together and their performance looks really beautiful.",
+      "start": 18.0,
+      "end": 23.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " She's not in a",
+      "current_time": 15.0
+    },
+    {
+      "text": " purple dress, actually",
+      "current_time": 16.0
+    },
+    {
+      "text": " wearing a blue",
+      "current_time": 17.0
+    },
+    {
+      "text": " one. The",
+      "current_time": 18.0
+    },
+    {
+      "text": " two girls are playing string",
+      "current_time": 19.0
+    },
+    {
+      "text": " instruments together",
+      "current_time": 20.0
+    },
+    {
+      "text": " and their performance looks",
+      "current_time": 22.0
+    },
+    {
+      "text": " really beautiful.",
+      "current_time": 23.0
+    }
+  ]
+}

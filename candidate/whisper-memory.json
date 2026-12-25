@@ -1,0 +1,491 @@
+[
+  {
+    "blocks_per_slot": 12,
+    "elapsed_s": 0.08522319793701172,
+    "embed_dim": 1024,
+    "enc_heads": 16,
+    "event": "whisper_pool_init",
+    "head_dim": 64,
+    "max_positions": 1500,
+    "mem_after": {
+      "allocated_bytes": 36773185024,
+      "device_free_bytes": 12440334336,
+      "device_total_bytes": 65452113920,
+      "max_allocated_bytes": 36773185024,
+      "mem_get_info_api": "torch.npu.mem_get_info",
+      "memory_stats": {
+        "active_bytes.all.current": 36773185024,
+        "allocated_bytes.all.current": 36773185024,
+        "allocated_bytes.all.peak": 36773185024,
+        "reserved_bytes.all.current": 38841352192,
+        "reserved_bytes.all.peak": 38841352192
+      },
+      "reserved_bytes": 38841352192
+    },
+    "mem_before": {
+      "allocated_bytes": 34055275520,
+      "device_free_bytes": 15160340480,
+      "device_total_bytes": 65452113920,
+      "max_allocated_bytes": 34443223552,
+      "mem_get_info_api": "torch.npu.mem_get_info",
+      "memory_stats": {
+        "active_bytes.all.current": 34055275520,
+        "allocated_bytes.all.current": 34055275520,
+        "allocated_bytes.all.peak": 34443223552,
+        "reserved_bytes.all.current": 36121346048,
+        "reserved_bytes.all.peak": 36121346048
+      },
+      "reserved_bytes": 36121346048
+    },
+    "mem_delta": {
+      "delta_allocated_bytes": 2717909504,
+      "delta_device_free_bytes": -2720006144,
+      "delta_max_allocated_bytes": 2329961472,
+      "delta_reserved_bytes": 2720006144
+    },
+    "num_layers": 24,
+    "pool_live_slots": 0,
+    "slots": 18,
+    "storage": {
+      "device": "npu:0",
+      "dtype": "torch.bfloat16",
+      "element_size": 2,
+      "numel": 1358954496,
+      "shape": [
+        24,
+        2,
+        216,
+        128,
+        16,
+        64
+      ],
+      "tensor_bytes": 2717908992,
+      "untyped_storage_bytes": 2717908992
+    },
+    "ts": 1797678489.4228032
+  },
+  {
+    "columns": {
+      "1024": {
+        "device": "npu:0",
+        "dtype": "torch.int32",
+        "element_size": 4,
+        "numel": 1024,
+        "shape": [
+          1024
+        ],
+        "tensor_bytes": 4096,
+        "untyped_storage_bytes": 4096
+      },
+      "1536": {
+        "device": "npu:0",
+        "dtype": "torch.int32",
+        "element_size": 4,
+        "numel": 1536,
+        "shape": [
+          1536
+        ],
+        "tensor_bytes": 6144,
+        "untyped_storage_bytes": 6144
+      },
+      "256": {
+        "device": "npu:0",
+        "dtype": "torch.int32",
+        "element_size": 4,
+        "numel": 256,
+        "shape": [
+          256
+        ],
+        "tensor_bytes": 1024,
+        "untyped_storage_bytes": 1024
+      },
+      "512": {
+        "device": "npu:0",
+        "dtype": "torch.int32",
+        "element_size": 4,
+        "numel": 512,
+        "shape": [
+          512
+        ],
+        "tensor_bytes": 2048,
+        "untyped_storage_bytes": 2048
+      }
+    },
+    "elapsed_s": 0.006055355072021484,
+    "event": "whisper_graph_init",
+    "mem_after": {
+      "allocated_bytes": 36924367360,
+      "device_free_bytes": 12314505216,
+      "device_total_bytes": 65452113920,
+      "max_allocated_bytes": 36924367360,
+      "mem_get_info_api": "torch.npu.mem_get_info",
+      "memory_stats": {
+        "active_bytes.all.current": 36924367360,
+        "allocated_bytes.all.current": 36924367360,
+        "allocated_bytes.all.peak": 36924367360,
+        "reserved_bytes.all.current": 38988152832,
+        "reserved_bytes.all.peak": 38988152832
+      },
+      "reserved_bytes": 38988152832
+    },
+    "mem_before": {
+      "allocated_bytes": 36773185024,
+      "device_free_bytes": 12440334336,
+      "device_total_bytes": 65452113920,
+      "max_allocated_bytes": 36773185024,
+      "mem_get_info_api": "torch.npu.mem_get_info",
+      "memory_stats": {
+        "active_bytes.all.current": 36773185024,
+        "allocated_bytes.all.current": 36773185024,
+        "allocated_bytes.all.peak": 36773185024,
+        "reserved_bytes.all.current": 38841352192,
+        "reserved_bytes.all.peak": 38841352192
+      },
+      "reserved_bytes": 38841352192
+    },
+    "mem_delta": {
+      "delta_allocated_bytes": 151182336,
+      "delta_device_free_bytes": -125829120,
+      "delta_max_allocated_bytes": 151182336,
+      "delta_reserved_bytes": 146800640
+    },
+    "qkv_entries": 24,
+    "qkv_shapes": [
+      [
+        [
+          3072,
+          1024
+        ],
+        [
+          3072
+        ]
+      ],
+      [
+        [
+          3072,
+          1024
+        ],
+        [
+          3072
+        ]
+      ],
+      [
+        [
+          3072,
+          1024
+        ],
+        [
+          3072
+        ]
+      ],
+      [
+        [
+          3072,
+          1024
+        ],
+        [
+          3072
+        ]
+      ],
+      [
+        [
+          3072,
+          1024
+        ],
+        [
+          3072
+        ]
+      ],
+      [
+        [
+          3072,
+          1024
+        ],
+        [
+          3072
+        ]
+      ],
+      [
+        [
+          3072,
+          1024
+        ],
+        [
+          3072
+        ]
+      ],
+      [
+        [
+          3072,
+          1024
+        ],
+        [
+          3072
+        ]
+      ],
+      [
+        [
+          3072,
+          1024
+        ],
+        [
+          3072
+        ]
+      ],
+      [
+        [
+          3072,
+          1024
+        ],
+        [
+          3072
+        ]
+      ],
+      [
+        [
+          3072,
+          1024
+        ],
+        [
+          3072
+        ]
+      ],
+      [
+        [
+          3072,
+          1024
+        ],
+        [
+          3072
+        ]
+      ],
+      [
+        [
+          3072,
+          1024
+        ],
+        [
+          3072
+        ]
+      ],
+      [
+        [
+          3072,
+          1024
+        ],
+        [
+          3072
+        ]
+      ],
+      [
+        [
+          3072,
+          1024
+        ],
+        [
+          3072
+        ]
+      ],
+      [
+        [
+          3072,
+          1024
+        ],
+        [
+          3072
+        ]
+      ],
+      [
+        [
+          3072,
+          1024
+        ],
+        [
+          3072
+        ]
+      ],
+      [
+        [
+          3072,
+          1024
+        ],
+        [
+          3072
+        ]
+      ],
+      [
+        [
+          3072,
+          1024
+        ],
+        [
+          3072
+        ]
+      ],
+      [
+        [
+          3072,
+          1024
+        ],
+        [
+          3072
+        ]
+      ],
+      [
+        [
+          3072,
+          1024
+        ],
+        [
+          3072
+        ]
+      ],
+      [
+        [
+          3072,
+          1024
+        ],
+        [
+          3072
+        ]
+      ],
+      [
+        [
+          3072,
+          1024
+        ],
+        [
+          3072
+        ]
+      ],
+      [
+        [
+          3072,
+          1024
+        ],
+        [
+          3072
+        ]
+      ]
+    ],
+    "qkv_tensor_bytes": 151142400,
+    "ts": 1797678489.4306543
+  },
+  {
+    "elapsed_s": 0.553351640701294,
+    "event": "whisper_graph_precapture",
+    "mem_after": {
+      "allocated_bytes": 37154574848,
+      "device_free_bytes": 12016709632,
+      "device_total_bytes": 65452113920,
+      "max_allocated_bytes": 37399644672,
+      "mem_get_info_api": "torch.npu.mem_get_info",
+      "memory_stats": {
+        "active_bytes.all.current": 37154574848,
+        "allocated_bytes.all.current": 37154574848,
+        "allocated_bytes.all.peak": 37399644672,
+        "reserved_bytes.all.current": 39241908224,
+        "reserved_bytes.all.peak": 39491469312
+      },
+      "reserved_bytes": 39241908224
+    },
+    "mem_before": {
+      "allocated_bytes": 36924367360,
+      "device_free_bytes": 12314505216,
+      "device_total_bytes": 65452113920,
+      "max_allocated_bytes": 36924367360,
+      "mem_get_info_api": "torch.npu.mem_get_info",
+      "memory_stats": {
+        "active_bytes.all.current": 36924367360,
+        "allocated_bytes.all.current": 36924367360,
+        "allocated_bytes.all.peak": 36924367360,
+        "reserved_bytes.all.current": 38988152832,
+        "reserved_bytes.all.peak": 38988152832
+      },
+      "reserved_bytes": 38988152832
+    },
+    "mem_delta": {
+      "delta_allocated_bytes": 230207488,
+      "delta_device_free_bytes": -297795584,
+      "delta_max_allocated_bytes": 475277312,
+      "delta_reserved_bytes": 253755392
+    },
+    "mem_total_fastpath_delta": {
+      "delta_allocated_bytes": 3099299328,
+      "delta_device_free_bytes": -3143630848,
+      "delta_max_allocated_bytes": 2956421120,
+      "delta_reserved_bytes": 3120562176
+    },
+    "requested_shapes": [
+      [
+        1,
+        256
+      ],
+      [
+        1,
+        512
+      ],
+      [
+        1,
+        1024
+      ],
+      [
+        1,
+        1536
+      ],
+      [
+        2,
+        256
+      ],
+      [
+        2,
+        512
+      ],
+      [
+        2,
+        1024
+      ],
+      [
+        2,
+        1536
+      ]
+    ],
+    "returned": true,
+    "stats": {
+      "captures": 8,
+      "failed": 0,
+      "hits": 0
+    },
+    "total_fastpath_after": {
+      "allocated_bytes": 37154574848,
+      "device_free_bytes": 12016709632,
+      "device_total_bytes": 65452113920,
+      "max_allocated_bytes": 37399644672,
+      "mem_get_info_api": "torch.npu.mem_get_info",
+      "memory_stats": {
+        "active_bytes.all.current": 37154574848,
+        "allocated_bytes.all.current": 37154574848,
+        "allocated_bytes.all.peak": 37399644672,
+        "reserved_bytes.all.current": 39241908224,
+        "reserved_bytes.all.peak": 39491469312
+      },
+      "reserved_bytes": 39241908224
+    },
+    "total_fastpath_before": {
+      "allocated_bytes": 34055275520,
+      "device_free_bytes": 15160340480,
+      "device_total_bytes": 65452113920,
+      "max_allocated_bytes": 34443223552,
+      "mem_get_info_api": "torch.npu.mem_get_info",
+      "memory_stats": {
+        "active_bytes.all.current": 34055275520,
+        "allocated_bytes.all.current": 34055275520,
+        "allocated_bytes.all.peak": 34443223552,
+        "reserved_bytes.all.current": 36121346048,
+        "reserved_bytes.all.peak": 36121346048
+      },
+      "reserved_bytes": 36121346048
+    },
+    "ts": 1797678489.9856856
+  }
+]

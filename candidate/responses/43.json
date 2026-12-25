@@ -1,0 +1,40 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yeah, it' s yellow.",
+      "start": 15.0,
+      "end": 16.0
+    },
+    {
+      "sentence": ". His yellow hoodie makes him look so warm and energetic too.",
+      "start": 16.0,
+      "end": 20.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yeah, it'",
+      "current_time": 15.0
+    },
+    {
+      "text": " s yellow. His",
+      "current_time": 16.0
+    },
+    {
+      "text": " yellow hoodie makes",
+      "current_time": 17.0
+    },
+    {
+      "text": " him look so",
+      "current_time": 18.0
+    },
+    {
+      "text": " warm and energetic",
+      "current_time": 19.0
+    },
+    {
+      "text": " too.",
+      "current_time": 20.0
+    }
+  ]
+}

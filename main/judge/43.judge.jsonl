@@ -1,0 +1,1 @@
+{"raw_response": "```json\n{\n  \"success_score\": 0,\n  \"reasoning\": \"The model did not correct the error in the user instruction. The user stated that the hoodie is green, but the reference correction indicates it is actually yellow. The model's response does not address this discrepancy.\"\n}\n```", "error": null}

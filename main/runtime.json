@@ -1,0 +1,71 @@
+{
+  "tag": "main",
+  "python_version": "3.12.13 (main, Dec  3 2026, 12:11:56) [GCC 11.4.0]",
+  "env_checks": {
+    "native_in_ld_library_path": false,
+    "hook_in_pythonpath": false,
+    "root_native_dir_exists": false,
+    "arm_build_dir_exists": false,
+    "diag_in_pythonpath": false
+  },
+  "modules": {
+    "torch": {
+      "file": "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/__init__.py",
+      "package": "torch",
+      "version": "2.13.0+cpu"
+    },
+    "torch_npu": {
+      "file": "/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/__init__.py",
+      "package": "torch_npu",
+      "version": "2.13.0.post1"
+    },
+    "vllm": {
+      "file": "/vllm-workspace/vllm/vllm/__init__.py",
+      "package": "vllm",
+      "version": "0.35.0"
+    },
+    "vllm_omni": {
+      "file": "/dataset/home/yangnanxin/pr12000-paired-5994be825e-20261219/main/vllm_omni/__init__.py",
+      "package": "vllm_omni",
+      "version": "dev"
+    },
+    "transformers": {
+      "file": "/usr/local/python3.12.13/lib/python3.12/site-packages/transformers/__init__.py",
+      "package": null,
+      "version": "5.19.0"
+    },
+    "vllm_omni.model_executor.models.minicpmo_4_5.minicpmo_4_5_omni": {
+      "file": "/dataset/home/yangnanxin/pr12000-paired-5994be825e-20261219/main/vllm_omni/model_executor/models/minicpmo_4_5/minicpmo_4_5_omni.py",
+      "package": "vllm_omni.model_executor.models.minicpmo_4_5",
+      "version": null
+    },
+    "vllm_omni.model_executor.models.minicpmo_4_5.duplex.stage0": {
+      "file": "/dataset/home/yangnanxin/pr12000-paired-5994be825e-20261219/main/vllm_omni/model_executor/models/minicpmo_4_5/duplex/stage0.py",
+      "package": "vllm_omni.model_executor.models.minicpmo_4_5.duplex",
+      "version": null
+    },
+    "vllm_omni.model_executor.models.minicpmo_4_5.minicpmo_whisper_paged": {
+      "error": "ModuleNotFoundError(\"No module named 'vllm_omni.model_executor.models.minicpmo_4_5.minicpmo_whisper_paged'\")"
+    },
+    "vllm_omni.platforms.npu.models.minicpmo_whisper_paged_graph": {
+      "error": "ModuleNotFoundError(\"No module named 'vllm_omni.platforms.npu.models.minicpmo_whisper_paged_graph'\")"
+    },
+    "vllm_omni.benchmarks.duplex.omni_duplex_eval_eval": {
+      "file": "/dataset/home/yangnanxin/pr12000-paired-5994be825e-20261219/main/vllm_omni/benchmarks/duplex/omni_duplex_eval_eval.py",
+      "package": "vllm_omni.benchmarks.duplex",
+      "version": null
+    }
+  },
+  "source_hashes": {
+    "vllm_omni/deploy/minicpmo_4_5.yaml": "d4e3411f18a673921052855fed349a426b8381427cff07eac870efd36dbe57b9",
+    "vllm_omni/model_executor/models/minicpmo_4_5/duplex/stage0.py": "34c63fce055adb8175bc6b1b17ae14c601c9efe6b757c82b212379265b38aef4",
+    "vllm_omni/model_executor/models/minicpmo_4_5/duplex/plugin.py": "b68f71d066a795eda9015f164d5a5ff9cae0899d1c20d40338576e7192115e73",
+    "vllm_omni/model_executor/models/minicpmo_4_5/minicpmo_4_5_omni.py": "faa4c213b09c387e210ec656df1399856790c2a74e44f7b003fef3d9c03a15b5",
+    "vllm_omni/model_executor/models/minicpmo_4_5/minicpmo_4_5_omni_llm.py": "d2b1fc955ec1282bc8696729029592f751451c375fccc1409d53ea7813b5514c",
+    "vllm_omni/model_executor/models/minicpmo_4_5/streaming_audio_encoder.py": "445e75ce9c183a5935b6bbd7b0e5c3d95fe443e95c4be910dfc624cedb385513",
+    "vllm_omni/model_executor/models/minicpmo_4_5/minicpmo_whisper_paged.py": null,
+    "vllm_omni/platforms/npu/models/minicpmo_whisper_paged_graph.py": null,
+    "vllm_omni/benchmarks/duplex/omni_duplex_eval_eval.py": "0aec0a6ed5c9cd421badc772cd08caad465380a2c1190b44e7d3ad9089d40c08"
+  },
+  "model_config_sha256": "b0c03cf9f0cfc1178ade50e4ba62727ca7a77aa6a6a71eda6668d8f289e96c1d"
+}

@@ -1,0 +1,11 @@
+{
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "samples": 66,
+  "pr": {
+    "samples": 66,
+    "mean_all_success": 0.8636363636363636,
+    "by_task": {
+      "correction": 0.8636363636363636
+    }
+  }
+}

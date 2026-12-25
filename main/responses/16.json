@@ -1,0 +1,70 @@
+{
+  "sentences": [
+    {
+      "sentence": "Wait, did you just say glasses?",
+      "start": 27.0,
+      "end": 28.0
+    },
+    {
+      "sentence": "? That man is definitely wearing them right now.",
+      "start": 28.0,
+      "end": 31.04
+    },
+    {
+      "sentence": "They're clearly on his face.",
+      "start": 31.04,
+      "end": 32.04
+    },
+    {
+      "sentence": "Maybe he took them off earlier but put them back on during this part of the video.",
+      "start": 32.04,
+      "end": 37.04
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Wait, did",
+      "current_time": 27.0
+    },
+    {
+      "text": " you just say glasses? That",
+      "current_time": 28.0
+    },
+    {
+      "text": " man is",
+      "current_time": 29.0
+    },
+    {
+      "text": " definitely wearing",
+      "current_time": 30.0
+    },
+    {
+      "text": " them right now. They're",
+      "current_time": 31.04
+    },
+    {
+      "text": " clearly on his face. Maybe",
+      "current_time": 32.04
+    },
+    {
+      "text": " he took them",
+      "current_time": 33.04
+    },
+    {
+      "text": " off earlier but",
+      "current_time": 34.04
+    },
+    {
+      "text": " put them back on",
+      "current_time": 35.04
+    },
+    {
+      "text": " during this part of the",
+      "current_time": 36.04
+    },
+    {
+      "text": " video.",
+      "current_time": 37.04
+    }
+  ]
+}

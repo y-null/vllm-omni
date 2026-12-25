@@ -1,0 +1,32 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, he's actually standing while doing the movements and he's not sitting.",
+      "start": 25.0,
+      "end": 28.0
+    },
+    {
+      "sentence": ".",
+      "start": 28.0,
+      "end": 28.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, he's actually standing",
+      "current_time": 25.0
+    },
+    {
+      "text": " while",
+      "current_time": 26.0
+    },
+    {
+      "text": " doing the movements",
+      "current_time": 27.0
+    },
+    {
+      "text": " and he's not sitting.",
+      "current_time": 28.0
+    }
+  ]
+}

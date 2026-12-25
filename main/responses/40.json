@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, no, they're not on the street.",
+      "start": 33.0,
+      "end": 34.0
+    },
+    {
+      "sentence": ". They're actually in a room dancing and chatting happily.",
+      "start": 34.0,
+      "end": 37.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, no, they're not on",
+      "current_time": 33.0
+    },
+    {
+      "text": " the street. They're actually",
+      "current_time": 34.0
+    },
+    {
+      "text": " in a",
+      "current_time": 35.0
+    },
+    {
+      "text": " room dancing and",
+      "current_time": 36.0
+    },
+    {
+      "text": " chatting happily.",
+      "current_time": 37.0
+    }
+  ]
+}

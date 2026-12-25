@@ -1,0 +1,32 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, he's wearing an orange shirt and a green vest.",
+      "start": 24.0,
+      "end": 27.0
+    },
+    {
+      "sentence": ".",
+      "start": 27.0,
+      "end": 27.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, he's wearing",
+      "current_time": 24.0
+    },
+    {
+      "text": " an orange shirt",
+      "current_time": 25.0
+    },
+    {
+      "text": " and a green",
+      "current_time": 26.0
+    },
+    {
+      "text": " vest.",
+      "current_time": 27.0
+    }
+  ]
+}

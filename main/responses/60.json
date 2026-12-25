@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence": "Yes, she is.",
+      "start": 33.0,
+      "end": 33.0
+    },
+    {
+      "sentence": ". She's also wearing black shorts.",
+      "start": 33.0,
+      "end": 35.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Yes, she is. She's also",
+      "current_time": 33.0
+    },
+    {
+      "text": " wearing black",
+      "current_time": 34.0
+    },
+    {
+      "text": " shorts.",
+      "current_time": 35.0
+    }
+  ]
+}

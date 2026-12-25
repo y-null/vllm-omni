@@ -1,0 +1,48 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, those are ornaments, not stars.",
+      "start": 8.0,
+      "end": 10.0
+    },
+    {
+      "sentence": ". They come in different shapes and colors to make the tree more festive.",
+      "start": 10.0,
+      "end": 15.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, those are",
+      "current_time": 8.0
+    },
+    {
+      "text": " ornaments,",
+      "current_time": 9.0
+    },
+    {
+      "text": " not stars. They",
+      "current_time": 10.0
+    },
+    {
+      "text": " come in",
+      "current_time": 11.0
+    },
+    {
+      "text": " different shapes and",
+      "current_time": 12.0
+    },
+    {
+      "text": " colors to make",
+      "current_time": 13.0
+    },
+    {
+      "text": " the tree more",
+      "current_time": 14.0
+    },
+    {
+      "text": " festive.",
+      "current_time": 15.0
+    }
+  ]
+}

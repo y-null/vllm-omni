@@ -1,0 +1,20 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, no.",
+      "start": 48.0,
+      "end": 48.0
+    },
+    {
+      "sentence": ". It's actually white.",
+      "start": 48.0,
+      "end": 48.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, no. It's actually white.",
+      "current_time": 48.0
+    }
+  ]
+}

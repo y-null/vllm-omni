@@ -1,0 +1,66 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, it's a guy talking right now.",
+      "start": 11.0,
+      "end": 13.0
+    },
+    {
+      "sentence": ". The girl with blue hair is listening to him attentively and nodding occasionally.",
+      "start": 13.0,
+      "end": 17.0
+    },
+    {
+      "sentence": "I guess she agrees with what he says.",
+      "start": 18.0,
+      "end": 19.0
+    },
+    {
+      "sentence": ". She looks very cool too.",
+      "start": 19.0,
+      "end": 20.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, it's a",
+      "current_time": 11.0
+    },
+    {
+      "text": " guy talking right",
+      "current_time": 12.0
+    },
+    {
+      "text": " now. The girl",
+      "current_time": 13.0
+    },
+    {
+      "text": " with blue hair is",
+      "current_time": 14.0
+    },
+    {
+      "text": " listening to him attentively",
+      "current_time": 15.0
+    },
+    {
+      "text": " and nodding",
+      "current_time": 16.0
+    },
+    {
+      "text": " occasionally.",
+      "current_time": 17.0
+    },
+    {
+      "text": " I guess she agrees with",
+      "current_time": 18.0
+    },
+    {
+      "text": " what he says. She looks",
+      "current_time": 19.0
+    },
+    {
+      "text": " very cool too.",
+      "current_time": 20.0
+    }
+  ]
+}

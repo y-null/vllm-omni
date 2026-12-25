@@ -1,0 +1,24 @@
+{
+  "sentences": [
+    {
+      "sentence": "No, he is wearing a pair of white pants.",
+      "start": 28.0,
+      "end": 29.0
+    },
+    {
+      "sentence": ".",
+      "start": 29.0,
+      "end": 29.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " No, he is wearing a",
+      "current_time": 28.0
+    },
+    {
+      "text": " pair of white pants.",
+      "current_time": 29.0
+    }
+  ]
+}

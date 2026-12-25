@@ -1,0 +1,48 @@
+{
+  "sentences": [
+    {
+      "sentence": "Actually, she's wearing a yellow short-sleeved top.",
+      "start": 4.0,
+      "end": 7.0
+    },
+    {
+      "sentence": ". The color is bright and makes her look full of energy.",
+      "start": 7.0,
+      "end": 11.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " Actually, she's",
+      "current_time": 4.0
+    },
+    {
+      "text": " wearing",
+      "current_time": 5.0
+    },
+    {
+      "text": " a yellow short-sleeved",
+      "current_time": 6.0
+    },
+    {
+      "text": " top.",
+      "current_time": 7.0
+    },
+    {
+      "text": " The color is",
+      "current_time": 8.0
+    },
+    {
+      "text": " bright and makes",
+      "current_time": 9.0
+    },
+    {
+      "text": " her look full",
+      "current_time": 10.0
+    },
+    {
+      "text": " of energy.",
+      "current_time": 11.0
+    }
+  ]
+}

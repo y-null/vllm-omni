@@ -1,0 +1,40 @@
+{
+  "sentences": [
+    {
+      "sentence": "I think it's because she has trained a lot.",
+      "start": 49.0,
+      "end": 50.0
+    },
+    {
+      "sentence": ". Her movements are very graceful, and the music is really sweet.",
+      "start": 50.0,
+      "end": 55.0
+    }
+  ],
+  "chunks": [
+    {
+      "text": " I think it's because she has",
+      "current_time": 49.0
+    },
+    {
+      "text": " trained a lot. Her",
+      "current_time": 50.0
+    },
+    {
+      "text": " movements are",
+      "current_time": 51.0
+    },
+    {
+      "text": " very graceful, and",
+      "current_time": 53.0
+    },
+    {
+      "text": " the music is",
+      "current_time": 54.0
+    },
+    {
+      "text": " really sweet.",
+      "current_time": 55.0
+    }
+  ]
+}
