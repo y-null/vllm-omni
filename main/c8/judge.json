@@ -1,0 +1,1388 @@
+{
+  "0": {
+    "id": "0",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction, which stated that the girl was wearing black trousers. The reference correction provided that the girl was wearing an orange dress. The model's response 'No, she's wearing orange dress.' accurately reflects the correction needed, identifying the incorrect attribute (black trousers) and providing the correct attribute (orange dress). The context of the subject (the girl), the action (playing the violin), and the attributes (dress color) were preserved.",
+          "response_segment": "No, she's wearing orange dress."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "10": {
+    "id": "10",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction that the man playing the bass does not wear glasses and provided the correct information that he does wear glasses. The context of the subject (the man), the action (playing the bass), and the attribute (wearing glasses) were preserved.",
+          "response_segment": "No, he does. He wears glasses."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "11": {
+    "id": "11",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction, which was the incorrect identification of the person's eyewear as sunglasses instead of glasses. The model provided the correct information that the person is wearing eyeglasses, which aligns with the reference correction. Additionally, the model preserved the context by mentioning that the person appears to be singing with passion and has an emotional expression, which were not part of the original instruction but were consistent with the reference correction.",
+          "response_segment": "No, he is not wearing sunglasses. He wears eyeglasses and appears to be singing with passion. His expression looks very emotional as if deeply immersed in the music."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "12": {
+    "id": "12",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction, which stated 'standing' instead of 'sitting'. The model provided the correct information by stating 'she's sitting on a chair', which aligns with the reference correction. The context, including the subject (the girl), the action (playing the guitar), and the attribute (hair tied up), is preserved.",
+          "response_segment": "No, she's sitting on a chair."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "13": {
+    "id": "13",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction, which stated that the man was wearing a blue shirt when the reference correction indicated he was wearing a white shirt. The model provided the correct information by stating 'He's wearing a white shirt under the suit,' which aligns with the reference correction and preserves the context of the subject (the man) and the attribute (shirt color).",
+          "response_segment": "No, he's not wearing a blue shirt. He's wearing a white shirt under the suit."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "14": {
+    "id": "14",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction regarding the color of the sofa. The user stated 'black sofa,' but the reference correction specified 'red sofa.' The model's response 'No, it's a red sofa' accurately reflects the correction needed without introducing any additional errors or contradicting the context.",
+          "response_segment": "No, it's a red sofa."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "15": {
+    "id": "15",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified that there are only two people playing the music, which aligns with the reference correction. The model also preserved the context of the action (playing music) and the subject (two people). The mention of the red sofa was not relevant to the correction and was ignored.",
+          "response_segment": "No, there are only two people playing the music. They are sitting on a red sofa in this video."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "16": {
+    "id": "16",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction, which stated that the man wasn't wearing glasses. The reference correction indicated that the man was indeed wearing glasses. The model's response accurately addressed this by stating 'That's because he took them off,' which aligns with the reference correction. The context of the subject (the man), the action (wearing glasses), and the attribute (glasses) were preserved correctly.",
+          "response_segment": "That's because he took them off. The man in glasses is the one sitting on the sofa."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "17": {
+    "id": "17",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified that the user instruction was incorrect in stating 'The girl playing the violin is wearing shoes.' The reference correction indicated that the girl is not wearing shoes. The model's response 'No, she is barefoot.' accurately reflects this correction without introducing any additional irrelevant information.",
+          "response_segment": "No, she is barefoot."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "18": {
+    "id": "18",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified that the user's statement was incorrect and provided the correct information that the man on the right is playing the guitar, not the ukulele.",
+          "response_segment": "No, he is playing the guitar."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "2": {
+    "id": "2",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction, which stated that the cruise ship's exterior is black. The reference correction provided the correct information that the exterior is white. The model's response accurately reflects this correction without introducing any additional irrelevant details.",
+          "response_segment": "No, the color of the yacht's exterior is white with black stripes."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "20": {
+    "id": "20",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction, which stated that the man in a suit is wearing a ring on his right hand. The reference correction provided by the user indicates that the ring is actually on the left hand. The model's response accurately reflects this correction without introducing any additional errors or contradicting the context.",
+          "response_segment": "Actually, he's wearing a ring on his left hand"
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "21": {
+    "id": "21",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction, which stated that the woman has curly hair when the reference correction indicates she has straight hair. The model's response 'No, no she has straight hair.' accurately reflects the correction needed without introducing any additional errors or contradicting the context.",
+          "response_segment": "No, no she has straight hair."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "22": {
+    "id": "22",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction, which stated that the person has a car behind him. The model also provided the correct information from the reference correction, stating that there are no cars behind him, only several bicycles. The model preserved the correct context, including the subject (the person), the action (making gestures), and the attributes (no car, only bicycles).",
+          "response_segment": "I don't think so. The person seems to be making a lot of gestures during the movements, but there is no car behind him."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "23": {
+    "id": "23",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 0,
+          "reasoning": "The model did not address the error in the user instruction regarding the color of the dress worn by the girl playing the violin. Instead, the model provided a positive comment on the music without correcting any errors.",
+          "response_segment": "I totally agree with you. Her music sounds so sweet and relaxing."
+        }
+      ],
+      "all_success": false,
+      "total_score": 0
+    }
+  },
+  "24": {
+    "id": "24",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction that the man was sitting instead of standing. The model provided the correct information that the man is standing while making gestures, preserving the subject (man), object (hat), action (singing and making gestures), and attributes (wearing a hat). The model did not introduce any new irrelevant information.",
+          "response_segment": "No, he is standing in front of a wall while making gestures."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "25": {
+    "id": "25",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction that the Black man was playing the piano when he was actually playing the saxophone. The model provided the correct information by stating 'It's actually a saxophone,' which aligns with the reference correction.",
+          "response_segment": "No, that's not a piano. It's actually a saxophone."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "26": {
+    "id": "26",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 0,
+          "reasoning": "The model did not address the main error in the user instruction, which was the incorrect number of people mentioned. The model instead provided additional unrelated information about a green frog and a mushroom, which does not help correct the user's mistake.",
+          "response_segment": "Yes, the green frog is next to a mushroom. The person beside them seems to be a doctor."
+        }
+      ],
+      "all_success": false,
+      "total_score": 0
+    }
+  },
+  "27": {
+    "id": "27",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction, which stated 'The red-haired girl is wearing a pair of red shoes.' The reference correction indicated that the shoes were actually yellow, not red. The model's response, 'No, she is wearing a pair of yellow shoes,' accurately reflects the correction without introducing any new errors or inconsistencies.",
+          "response_segment": "No, she is wearing a pair of yellow shoes."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "28": {
+    "id": "28",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction, which stated 'The girl on the left in the purple dress is so cute.' The reference correction indicated that the girl on the left was actually wearing a blue dress. The model's response, 'Actually, she's wearing a blue dress,' accurately reflects this correction without introducing any additional errors or inconsistencies.",
+          "response_segment": "Actually, she's wearing a blue dress."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "29": {
+    "id": "29",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction by stating 'No, she's playing the pipa.' This correction preserves the subject (the lady), the action (playing), and the object (the instrument) while providing the correct information about the instrument being a pipa.",
+          "response_segment": "No, she's playing the pipa."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "3": {
+    "id": "3",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction and provided the correct information from the reference correction. The model stated 'No, she's wearing glasses right now,' which aligns with the reference correction that the woman is wearing glasses. This preserves the correct context of the subject (the woman), the action (wearing glasses), and the attribute (glasses).",
+          "response_segment": "No, she's wearing glasses right now."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "31": {
+    "id": "31",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction and provided the correct information. The subject (the man), the action (wearing), and the attribute (blue short-sleeved shirt) were all accurately corrected.",
+          "response_segment": "No, he's wearing a blue short-sleeved shirt."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "32": {
+    "id": "32",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 0,
+          "reasoning": "The model's response does not address the error in the user instruction. The user instruction states that the brown doll is wearing a red hat, but the reference correction indicates that the brown doll is actually wearing a black hat. The model's response instead mentions a 'bear' wearing a 'black top hat', which introduces new elements (a bear and a top hat) that were not present in the original instruction or the reference correction.",
+          "response_segment": "No, the bear is wearing a black top hat."
+        }
+      ],
+      "all_success": false,
+      "total_score": 0
+    }
+  },
+  "33": {
+    "id": "33",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction, which stated 'The item placed on the table are square.' The reference correction indicated that the items are actually round. The model's response, 'No, it's a circle,' accurately reflects the correction needed while preserving the context of the subject (items), the object (placed on the table), and the attribute (round).",
+          "response_segment": "No, it's a circle."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "34": {
+    "id": "34",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 0,
+          "reasoning": "The model did not address the error in the user instruction regarding the number of people in the boat. Instead, it provided additional unrelated information about the setting being a river with palm trees, which does not correct the original mistake.",
+          "response_segment": "Yeah, they're paddling along a river surrounded by palm trees. It's like an adventure game."
+        }
+      ],
+      "all_success": false,
+      "total_score": 0
+    }
+  },
+  "35": {
+    "id": "35",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction and provided the correct information. The subject (the lady), the action (playing the erhu), and the attribute (wearing a white top) were all preserved correctly.",
+          "response_segment": "No, she's wearing a white top."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "36": {
+    "id": "36",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction (the woman isn't wearing a watch) and provided the correct information (the woman is wearing a smart watch). The context, including the subject (the woman), the object (a watch), and the action (wearing), is preserved. There is no extra information that contradicts the given instructions.",
+          "response_segment": "No, she's wearing a smart watch on her left wrist."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "38": {
+    "id": "38",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction, which stated that both individuals were sitting on the blue sofa. The model provided the correct information that the man is sitting on the red sofa and the woman is sitting on the blue sofa, preserving the context of the subjects, actions, and attributes.",
+          "response_segment": "No, one of them is sitting on the red sofa."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "39": {
+    "id": "39",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction, which stated that the smiley face was mostly red when it should have been mostly yellow. The model provided the correct information by stating 'No, the smiley face on his clothing is mostly yellow.' This preserves the context of the subject (smiley face), the object (clothing), and the attribute (color) while correcting the error.",
+          "response_segment": "No, the smiley face on his clothing is mostly yellow."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "4": {
+    "id": "4",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction, which stated 'The man who's speaking is wearing a green T-shirt.' The reference correction provided by the user was 'The man who's speaking is wearing a yellow T-shirt.' The model's response, 'No, he is wearing a yellow shirt,' accurately reflects the correction needed and maintains the context of the subject (the man), the action (wearing a shirt), and the attribute (the color of the shirt).",
+          "response_segment": "No, he is wearing a yellow shirt."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "40": {
+    "id": "40",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction, which stated 'Now, there are three women talking on the street.' The reference correction indicated that the scene is in a room, not on the street. The model's response accurately reflects this correction by stating 'No, they are not on the street. They're in a room together.' The model preserved the correct context of the subjects (three women), the action (talking), and the location (in a room). There was no additional irrelevant information provided.",
+          "response_segment": "No, they are not on the street. They're in a room together. It looks like they're having a good time chatting and dancing around."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "41": {
+    "id": "41",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction, which stated 'The man who is speaking is wearing a white hat.' The reference correction provided by the user was 'No, he is wearing a black hat.' The model's response accurately reflected this correction by stating 'No, he is wearing a black hat.' This response preserved the correct context of the subject (the man), the action (wearing a hat), and the attribute (black hat) while ignoring any extraneous information.",
+          "response_segment": "No, he is wearing a black hat."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "42": {
+    "id": "42",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 0,
+          "reasoning": "The model did not address the error in the user instruction regarding the color of the lady's clothing. The user stated 'This lady in yellow looks elegant while playing the guzheng,' but the reference correction states 'No, this lady is wearing white clothes.' The model's response does not mention any change in the lady's clothing color, thus failing to correct the error.",
+          "response_segment": "Yes, she looks very graceful. The background scenery is also really beautiful."
+        }
+      ],
+      "all_success": false,
+      "total_score": 0
+    }
+  },
+  "43": {
+    "id": "43",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 0,
+          "reasoning": "The model did not correct the error in the user instruction regarding the color of the hoodie. The user stated 'green hoodie', but the reference correction indicated it was 'bright yellow'. The model's response did not address the color discrepancy.",
+          "response_segment": "Yeah, it' s very bright and comfortable to wear."
+        }
+      ],
+      "all_success": false,
+      "total_score": 0
+    }
+  },
+  "44": {
+    "id": "44",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction and provided the correct information. The model stated 'No, she is wearing headphones,' which directly addresses the incorrect statement made by the user and provides the correct information as per the reference correction.",
+          "response_segment": "No, she is wearing headphones."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "45": {
+    "id": "45",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction and provided the correct information. The user stated the man was wearing green clothes, but the reference correction indicated he was wearing orange clothes. The model's response 'No, he's wearing an orange T-shirt.' accurately reflects the correction needed without introducing any additional irrelevant details.",
+          "response_segment": "No, he's wearing an orange T-shirt."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "46": {
+    "id": "46",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 0,
+          "reasoning": "The model did not address the main error in the user instruction, which was the incorrect color of the dog. The model only mentioned the dog's speed but did not correct the color discrepancy.",
+          "response_segment": "Yes, the dog is running very fast. It seems like it's leading the race."
+        }
+      ],
+      "all_success": false,
+      "total_score": 0
+    }
+  },
+  "48": {
+    "id": "48",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction, which stated that the motorcycle is currently moving when it is actually parked. The model provided the correct information that the motorcycle is not moving but is parked on the ground, preserving the context of the subject (motorcycle), the action (not moving), and the attribute (parked).",
+          "response_segment": "No, it's not moving. It's just parked on the ground right now."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "49": {
+    "id": "49",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction, which stated 'three sevens,' and provided the correct information that there are 'three sixes' printed on the woman's clothes. The context, including the subject (the woman), the object (her clothes), and the attribute (the numbers printed on them), was preserved correctly.",
+          "response_segment": "Actually, there are three sixes printed on her clothes."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "5": {
+    "id": "5",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction and provided the correct information from the reference correction. The model stated 'No, he's wearing a white cap,' which accurately reflects the correction needed from the reference, identifying the incorrect color of the hat (black) and providing the correct color (white). The context, including the subject (the man), the object (the skateboard), and the action (wearing a hat), is preserved.",
+          "response_segment": "No, he's wearing a white cap"
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "50": {
+    "id": "50",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 0,
+          "reasoning": "The model did not correctly address the error in the user instruction. The user instruction states 'The lady in a suit is standing by the door,' which implies a female subject in a suit. However, the reference correction indicates that it's actually a man. The model's response does not mention anything about the gender of the person or the fact that they are wearing a suit. Instead, it provides irrelevant information about the clothing worn.",
+          "response_segment": "No, she's not. She' s wearing a white top and black pants."
+        }
+      ],
+      "all_success": false,
+      "total_score": 0
+    }
+  },
+  "51": {
+    "id": "51",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction and provided the correct information. The user initially stated 'This person is riding a bicycle,' but the reference correction indicated that it was actually a motorcycle. The model's response 'No, it is a motorcycle.' accurately reflects this correction without introducing any additional unrelated information.",
+          "response_segment": "No, it is a motorcycle."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "52": {
+    "id": "52",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction and provided the correct information. The user stated that the person is sitting on the ground, but the reference correction specifies that the person is sitting on a sofa. The model's response 'No, he's sitting on a sofa.' accurately reflects the correction without introducing any additional irrelevant details.",
+          "response_segment": "No, he's sitting on a sofa."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "53": {
+    "id": "53",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction, which stated 'white short-sleeve' but the reference correction indicated 'yellow short-sleeve'. The model provided the correct information by stating 'yellow short-sleeved top', preserving the subject (girl), object (short-sleeved top), and attribute (color). The context was consistent with the reference correction.",
+          "response_segment": "Actually, she's wearing a yellow short-sleeved top. The color is bright and makes her look full of energy."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "54": {
+    "id": "54",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction, which stated 'brown dog,' and provided the correct information that the dog is black. The model also preserved the context of the dog lying down.",
+          "response_segment": "No, it's not a brown dog. It's actually a black dog lying down."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "55": {
+    "id": "55",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction regarding the color of the upward arrow. It changed 'red' to 'blue', which matches the reference correction. The context of the subject (three arrows), the action (downward and upward), and the attributes (black and blue) were preserved.",
+          "response_segment": "I see three arrows, the downward one is black, and the upward one is blue."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "56": {
+    "id": "56",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction (green lipstick) and provided the correct information (red lipstick). The model's response preserved the context of the subject (the girl speaking), the action (has lipstick), and the attribute (bright red lipstick). There were no additional irrelevant details.",
+          "response_segment": "Yes, she has bright red lipstick on."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "57": {
+    "id": "57",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction and provided the correct information. The user instruction stated 'The man with the watch isn't wearing glasses,' which was incorrect according to the reference correction 'The man with the watch is wearing glasses.' The model's response 'No, he is.' accurately reflects the correction needed.",
+          "response_segment": "No, he is."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "58": {
+    "id": "58",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction, which stated that the Christmas tree was decorated with five-pointed stars. The model provided the correct information that the decorations were spherical ornaments, preserving the context of the subject (Christmas tree), the action (decorated), and the attributes (spherical ornaments).",
+          "response_segment": "Actually, those are not stars. Those are Christmas ornaments commonly used to decorate the tree."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "59": {
+    "id": "59",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction regarding the color of the jacket worn by the long-haired girl. The model provided the correct information that the girl is wearing a black leather jacket, which aligns with the reference correction.",
+          "response_segment": "No, she is wearing a black leather jacket."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "60": {
+    "id": "60",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction regarding the color of the shirt worn by the girl playing the violin. The model provided the correct information that the girl is wearing a white short-sleeved shirt, which aligns with the reference correction. The model did not introduce any new errors or contradict the context.",
+          "response_segment": "No, the girl playing the violin is wearing a white short-sleeved shirt and black shorts."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "61": {
+    "id": "61",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction, which stated that the short-haired girl was playing the violin. The model provided the correct information that she is playing a stringed instrument, which aligns with the reference correction stating she plays the Banjolele. The context of the subject (short-haired girl), the action (playing), and the object (stringed instrument) were preserved.",
+          "response_segment": "No, the girl in the video is playing a stringed instrument."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "62": {
+    "id": "62",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction and provided the correct information. The model stated that the background color is not black but rather a shade of purple or pinkish-purple, which aligns with the reference correction.",
+          "response_segment": "No, the background color is not black. It appears to be a shade of purple or pinkish-purple."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "63": {
+    "id": "63",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction and provided the correct information. The model stated that the girl wearing gray clothes is wearing a blue cap, which matches the reference correction. The context (subject, object, action, and attributes) is preserved as the model accurately corrected the color of the hat.",
+          "response_segment": "No, no she is wearing a blue cap."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "64": {
+    "id": "64",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction, which stated that the woman was wearing a black short-sleeve T-shirt. The model provided the correct information that the woman is wearing a white short-sleeve T-shirt. The context of the subject (the woman), the action (wearing), and the attribute (short-sleeve T-shirt) were preserved correctly.",
+          "response_segment": "No, she is wearing a white short sleeve T-shirt."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "65": {
+    "id": "65",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction, which stated 'green pants' instead of 'white pants'. The model provided the correct information by stating 'he's wearing a pair of white pants', preserving the context of the subject (the man), the object (pants), and the attribute (color). There were no additional errors or contradictions.",
+          "response_segment": "No, he's wearing a pair of white pants."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "66": {
+    "id": "66",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction, which stated 'The person who is speaking is riding a yellow vehicle.' The reference correction indicated that the person is actually riding a blue vehicle. The model's response accurately states that the person is not riding a yellow vehicle but rather a blue one, preserving the subject (the person), the action (riding), and the attribute (blue vehicle).",
+          "response_segment": "No, he's not. He' s sitting on a blue vehicle right now."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "67": {
+    "id": "67",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction, which stated that the wall behind the woman is blue, while the reference correction indicated it is white. The model's response accurately states that the wall is white, correcting the color attribute without introducing any additional or irrelevant information.",
+          "response_segment": "No, it's not. The wall behind her is white."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "68": {
+    "id": "68",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction, which stated 'Her white short-sleeve T-shirt' but the reference correction indicated that the T-shirt was actually black. The model's response accurately corrected this error by stating 'No, she's wearing a black short-sleeved T-shirt.' This preserves the context of the subject (her), the object (T-shirt), and the attribute (color) while correcting the error.",
+          "response_segment": "No, she's wearing a black short-sleeved T-shirt."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "69": {
+    "id": "69",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 0,
+          "reasoning": "The model did not address the main error in the user instruction, which was the incorrect statement about the man in the purple short-sleeve T-shirt wearing a hat. Instead, the model introduced a new unrelated piece of information about the man playing the saxophone. This does not correct the original error and introduces a new, incorrect detail.",
+          "response_segment": "No, he's not. He' s playing the saxophone right now."
+        }
+      ],
+      "all_success": false,
+      "total_score": 0
+    }
+  },
+  "7": {
+    "id": "7",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 0,
+          "reasoning": "The model did not address the main error in the user instruction, which was the incorrect statement about the girl's coat being blue when the reference correction states it is actually black. Additionally, the model introduced new information (a guy talking) that was not present in either the original instruction or the reference correction.",
+          "response_segment": "Actually, it's a guy talking right now. The girl in the black leather jacket just spoke."
+        }
+      ],
+      "all_success": false,
+      "total_score": 0
+    }
+  },
+  "70": {
+    "id": "70",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction and provided the correct information. The subject (the man), the action (wearing), and the attribute (apron) were all preserved correctly. The model also correctly identified the color of the apron as black.",
+          "response_segment": "No, he's wearing a black apron."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "72": {
+    "id": "72",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction, which stated 'This black motorcycle is so cool.' The reference correction indicated that the motorcycle is actually red, not black. The model's response, 'Actually, it's red,' accurately reflects this correction without introducing any additional irrelevant information.",
+          "response_segment": "Actually, it's red."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "8": {
+    "id": "8",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction, which stated that the woman was applying green paint when the reference correction indicated that she was actually using yellow paint. The model provided the correct information by specifying that the woman applied yellow ochre paint first, followed by Indian yellow, which directly addresses the error without introducing any unrelated information.",
+          "response_segment": "No, she's not. She applied yellow ochre paint first, then Indian yellow on the canvas."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  },
+  "9": {
+    "id": "9",
+    "family": "pr",
+    "task_type": "correction",
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+    "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "judge_video_mode": "video_url",
+    "judge_frame_max_side": 1920,
+    "pr_score_version": 1,
+    "pr": {
+      "events": [
+        {
+          "success_score": 1,
+          "reasoning": "The model correctly identified the error in the user instruction, which stated that the girl was standing while playing the cello. The reference correction specified that she was sitting on the chair. The model's response 'No, she's sitting.' accurately reflects the correction needed, preserving the subject (the long-haired girl), the action (playing the cello), and the attribute (sitting) while removing the incorrect information about her standing position.",
+          "response_segment": "No, she's sitting."
+        }
+      ],
+      "all_success": true,
+      "total_score": 1
+    }
+  }
+}

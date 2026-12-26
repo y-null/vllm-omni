@@ -1,0 +1,794 @@
+[
+  {
+    "id": "18",
+    "rate": 24000,
+    "frames": 53760,
+    "duration_ms": 2240.0,
+    "nonzero": true,
+    "sha256": "193b844789de7b6b21ca112647325a562a2ba7419f75c5e4a7bdb88e91b00cec",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798289119.5188396,
+    "end": 1798289145.939992,
+    "input_s": 24.137125,
+    "sentences": [
+      {
+        "sentence": "No, he is playing the guitar.",
+        "start": 6.0,
+        "end": 7.0
+      },
+      {
+        "sentence": ".",
+        "start": 7.0,
+        "end": 7.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, he is",
+        "current_time": 6.0
+      },
+      {
+        "text": " playing the guitar.",
+        "current_time": 7.0
+      }
+    ]
+  },
+  {
+    "id": "20",
+    "rate": 24000,
+    "frames": 192960,
+    "duration_ms": 8040.0,
+    "nonzero": true,
+    "sha256": "f17562ba0a391702c0c582accd636cf6a99e629e86984e41aa5644d1d11a3533",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798289118.8462934,
+    "end": 1798289152.5942883,
+    "input_s": 31.3469375,
+    "sentences": [
+      {
+        "sentence": "Actually, he's wearing a ring on his left hand and the man is sitting in front of the microphone.",
+        "start": 9.0,
+        "end": 16.0
+      },
+      {
+        "sentence": ".",
+        "start": 16.0,
+        "end": 16.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " Actually, he's",
+        "current_time": 9.0
+      },
+      {
+        "text": " wearing",
+        "current_time": 10.0
+      },
+      {
+        "text": " a ring on his",
+        "current_time": 11.0
+      },
+      {
+        "text": " left hand",
+        "current_time": 12.0
+      },
+      {
+        "text": " and the man",
+        "current_time": 13.0
+      },
+      {
+        "text": " is sitting in",
+        "current_time": 14.0
+      },
+      {
+        "text": " front of the",
+        "current_time": 15.0
+      },
+      {
+        "text": " microphone.",
+        "current_time": 16.0
+      }
+    ]
+  },
+  {
+    "id": "21",
+    "rate": 24000,
+    "frames": 104640,
+    "duration_ms": 4360.0,
+    "nonzero": true,
+    "sha256": "b7491289d3147238da51fff40c5c9e094a7a4a3fb6709fae771ed3cb7a160c24",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798289136.197138,
+    "end": 1798289198.5708318,
+    "input_s": 59.4546875,
+    "sentences": [
+      {
+        "sentence": "No, no curly hair.",
+        "start": 45.0,
+        "end": 46.0
+      },
+      {
+        "sentence": ". Her hair is straight and long.",
+        "start": 46.0,
+        "end": 48.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, no curly",
+        "current_time": 45.0
+      },
+      {
+        "text": " hair.",
+        "current_time": 46.0
+      },
+      {
+        "text": " Her hair is",
+        "current_time": 47.0
+      },
+      {
+        "text": " straight and long.",
+        "current_time": 48.0
+      }
+    ]
+  },
+  {
+    "id": "22",
+    "rate": 24000,
+    "frames": 150720,
+    "duration_ms": 6280.0,
+    "nonzero": true,
+    "sha256": "9c3d870dc34eb031b88103e59b709a94327c0eab4b2606d6d4664dd86de57d20",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798289142.6084561,
+    "end": 1798289204.5846817,
+    "input_s": 59.6898125,
+    "sentences": [
+      {
+        "sentence": "I don't think so.",
+        "start": 49.0,
+        "end": 49.0
+      },
+      {
+        "sentence": ". The items behind him are mostly bicycles, and there's no car visible at all.",
+        "start": 49.0,
+        "end": 54.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " I don't think so. The",
+        "current_time": 49.0
+      },
+      {
+        "text": " items behind",
+        "current_time": 50.0
+      },
+      {
+        "text": " him are mostly",
+        "current_time": 51.0
+      },
+      {
+        "text": " bicycles, and",
+        "current_time": 52.0
+      },
+      {
+        "text": " there's no car",
+        "current_time": 53.0
+      },
+      {
+        "text": " visible at all.",
+        "current_time": 54.0
+      }
+    ]
+  },
+  {
+    "id": "23",
+    "rate": 24000,
+    "frames": 197760,
+    "duration_ms": 8240.0,
+    "nonzero": true,
+    "sha256": "40ac52cfa92768801f31266e9de165621e16c8f4c740c3b2844074bfaf03940a",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798289146.2753015,
+    "end": 1798289208.5439992,
+    "input_s": 60.029375,
+    "sentences": [
+      {
+        "sentence": "I see you are really fond of her violin music.",
+        "start": 49.0,
+        "end": 50.0
+      },
+      {
+        "sentence": ". She is indeed very talented, and the music she plays makes people feel relaxed.",
+        "start": 50.0,
+        "end": 54.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " I see you are really fond",
+        "current_time": 49.0
+      },
+      {
+        "text": " of her violin music.",
+        "current_time": 50.0
+      },
+      {
+        "text": " She",
+        "current_time": 51.0
+      },
+      {
+        "text": " is indeed very talented,",
+        "current_time": 52.0
+      },
+      {
+        "text": " and the",
+        "current_time": 53.0
+      },
+      {
+        "text": " music she plays makes people feel relaxed.",
+        "current_time": 54.0
+      }
+    ]
+  },
+  {
+    "id": "24",
+    "rate": 24000,
+    "frames": 92160,
+    "duration_ms": 3840.0,
+    "nonzero": true,
+    "sha256": "a28c9a879e86ea9c113b62214776af898ccfe4de515f32aab1bd0715a845e8a4",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798289126.3164606,
+    "end": 1798289161.0531392,
+    "input_s": 32.5485625,
+    "sentences": [
+      {
+        "sentence": "No, he is standing and performing movements.",
+        "start": 25.0,
+        "end": 27.0
+      },
+      {
+        "sentence": ".",
+        "start": 27.0,
+        "end": 27.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, he is",
+        "current_time": 25.0
+      },
+      {
+        "text": " standing and performing",
+        "current_time": 26.0
+      },
+      {
+        "text": " movements.",
+        "current_time": 27.0
+      }
+    ]
+  },
+  {
+    "id": "25",
+    "rate": 24000,
+    "frames": 222720,
+    "duration_ms": 9280.0,
+    "nonzero": true,
+    "sha256": "f56322f8127a7f650cfcf889bffca4ddcf592dee86bb1d3cce56b51b5e73a1e4",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798289150.3763282,
+    "end": 1798289212.5527277,
+    "input_s": 60.029375,
+    "sentences": [
+      {
+        "sentence": "No, that's not a piano piece.",
+        "start": 45.0,
+        "end": 46.0
+      },
+      {
+        "sentence": ". He's playing a saxophone and the man next to him is also playing a saxophone.",
+        "start": 46.0,
+        "end": 50.0
+      },
+      {
+        "sentence": "They're both making music with their saxophones.",
+        "start": 51.0,
+        "end": 53.0
+      },
+      {
+        "sentence": ".",
+        "start": 53.0,
+        "end": 53.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, that's not",
+        "current_time": 45.0
+      },
+      {
+        "text": " a piano piece. He's",
+        "current_time": 46.0
+      },
+      {
+        "text": " playing a",
+        "current_time": 47.0
+      },
+      {
+        "text": " saxophone and the",
+        "current_time": 48.0
+      },
+      {
+        "text": " man next to him is also playing a saxophone.",
+        "current_time": 50.0
+      },
+      {
+        "text": " They're",
+        "current_time": 51.0
+      },
+      {
+        "text": " both making music with",
+        "current_time": 52.0
+      },
+      {
+        "text": " their saxophones.",
+        "current_time": 53.0
+      }
+    ]
+  },
+  {
+    "id": "26",
+    "rate": 24000,
+    "frames": 131520,
+    "duration_ms": 5480.0,
+    "nonzero": true,
+    "sha256": "f13d02210bf197423cf07c18c69bf90498c24020eba4ff94ed7153449596ef28",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798289132.1255388,
+    "end": 1798289186.771785,
+    "input_s": 52.271,
+    "sentences": [
+      {
+        "sentence": "Yeah, there are two people in the picture too.",
+        "start": 38.0,
+        "end": 40.0
+      },
+      {
+        "sentence": ". Look, she's writing some English words now.",
+        "start": 40.0,
+        "end": 43.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " Yeah, there",
+        "current_time": 38.0
+      },
+      {
+        "text": " are two people in",
+        "current_time": 39.0
+      },
+      {
+        "text": " the picture too.",
+        "current_time": 40.0
+      },
+      {
+        "text": " Look, she's writing",
+        "current_time": 41.0
+      },
+      {
+        "text": " some English words",
+        "current_time": 42.0
+      },
+      {
+        "text": " now.",
+        "current_time": 43.0
+      }
+    ]
+  },
+  {
+    "id": "27",
+    "rate": 24000,
+    "frames": 112320,
+    "duration_ms": 4680.0,
+    "nonzero": true,
+    "sha256": "b4bc813fedc2334075dafec074e1bc1786978142ecc53daf159b39e63917a331",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798289128.5602775,
+    "end": 1798289170.796085,
+    "input_s": 39.889,
+    "sentences": [
+      {
+        "sentence": "No, she is wearing a pair of yellow shoes.",
+        "start": 6.0,
+        "end": 8.0
+      },
+      {
+        "sentence": ".",
+        "start": 8.0,
+        "end": 8.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, she is",
+        "current_time": 6.0
+      },
+      {
+        "text": " wearing a pair of",
+        "current_time": 7.0
+      },
+      {
+        "text": " yellow shoes.",
+        "current_time": 8.0
+      }
+    ]
+  },
+  {
+    "id": "28",
+    "rate": 24000,
+    "frames": 255360,
+    "duration_ms": 10640.0,
+    "nonzero": true,
+    "sha256": "fb5f0825de0c2a5db285244f7c9f663f1cabeb339cd179b6ae1397a93018fe7a",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798289122.3930342,
+    "end": 1798289150.046602,
+    "input_s": 25.417125,
+    "sentences": [
+      {
+        "sentence": "Yeah, she's playing the violin with such concentration and her movements are really graceful.",
+        "start": 14.0,
+        "end": 19.0
+      },
+      {
+        "sentence": ". The girl on the right is playing the cello, too.",
+        "start": 19.0,
+        "end": 23.0
+      },
+      {
+        "sentence": "It's a beautiful duet performance.",
+        "start": 23.0,
+        "end": 24.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " Yeah, she's playing",
+        "current_time": 14.0
+      },
+      {
+        "text": " the violin",
+        "current_time": 15.0
+      },
+      {
+        "text": " with such concentration",
+        "current_time": 17.0
+      },
+      {
+        "text": " and her",
+        "current_time": 18.0
+      },
+      {
+        "text": " movements are really graceful.",
+        "current_time": 19.0
+      },
+      {
+        "text": " The girl on",
+        "current_time": 20.0
+      },
+      {
+        "text": " the right is playing the cello,",
+        "current_time": 22.0
+      },
+      {
+        "text": " too. It's a",
+        "current_time": 23.0
+      },
+      {
+        "text": " beautiful duet performance.",
+        "current_time": 24.0
+      }
+    ]
+  },
+  {
+    "id": "29",
+    "rate": 24000,
+    "frames": 54720,
+    "duration_ms": 2280.0,
+    "nonzero": true,
+    "sha256": "a139e4dbe9ab81eae34cae49fd6f4e7bdae480e660ef58d4b54e770602434fbe",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798289124.3568277,
+    "end": 1798289156.1956646,
+    "input_s": 29.570625,
+    "sentences": [
+      {
+        "sentence": "No, she's playing the pipa.",
+        "start": 14.0,
+        "end": 15.0
+      },
+      {
+        "sentence": ".",
+        "start": 15.0,
+        "end": 15.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, she's playing the",
+        "current_time": 14.0
+      },
+      {
+        "text": " pipa.",
+        "current_time": 15.0
+      }
+    ]
+  },
+  {
+    "id": "31",
+    "rate": 24000,
+    "frames": 92160,
+    "duration_ms": 3840.0,
+    "nonzero": true,
+    "sha256": "dafdbb76c6e0125349667a5c42e4b613ed7b331ed2dbed5d8009abbd01e51bd6",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798289123.4077053,
+    "end": 1798289185.7739751,
+    "input_s": 60.10775,
+    "sentences": [
+      {
+        "sentence": "No, he's wearing a blue short-sleeved shirt.",
+        "start": 15.0,
+        "end": 18.0
+      },
+      {
+        "sentence": ".",
+        "start": 18.0,
+        "end": 18.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, he's",
+        "current_time": 15.0
+      },
+      {
+        "text": " wearing a",
+        "current_time": 17.0
+      },
+      {
+        "text": " blue short-sleeved shirt.",
+        "current_time": 18.0
+      }
+    ]
+  },
+  {
+    "id": "32",
+    "rate": 24000,
+    "frames": 70080,
+    "duration_ms": 2920.0,
+    "nonzero": true,
+    "sha256": "6bd95c52dfde32410f48c196d87f4baab3a30de432bb00820e2e116cc9c423b0",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798289119.9697995,
+    "end": 1798289152.1551044,
+    "input_s": 30.0408125,
+    "sentences": [
+      {
+        "sentence": "No, the bear is wearing a black top hat.",
+        "start": 10.0,
+        "end": 12.0
+      },
+      {
+        "sentence": ".",
+        "start": 12.0,
+        "end": 12.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, the bear is wearing",
+        "current_time": 10.0
+      },
+      {
+        "text": " a black top",
+        "current_time": 11.0
+      },
+      {
+        "text": " hat.",
+        "current_time": 12.0
+      }
+    ]
+  },
+  {
+    "id": "33",
+    "rate": 24000,
+    "frames": 42240,
+    "duration_ms": 1760.0,
+    "nonzero": true,
+    "sha256": "df2645e0cc7f24e56f128f893a983c6402739792b90419927b14b9b0220210ea",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798289120.6983557,
+    "end": 1798289170.889547,
+    "input_s": 48.0130625,
+    "sentences": [
+      {
+        "sentence": "No, it's a circle.",
+        "start": 26.0,
+        "end": 26.0
+      },
+      {
+        "sentence": ".",
+        "start": 26.0,
+        "end": 26.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, it's a circle.",
+        "current_time": 26.0
+      }
+    ]
+  },
+  {
+    "id": "34",
+    "rate": 24000,
+    "frames": 253440,
+    "duration_ms": 10560.0,
+    "nonzero": true,
+    "sha256": "fbe762c48fbff0dbb3daee36abdaee6c3820889680a23ec19dbaaab0319c9b5a",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798289138.87284,
+    "end": 1798289191.9177763,
+    "input_s": 50.8081875,
+    "sentences": [
+      {
+        "sentence": "Yes, they are paddling in a small boat on the screen.",
+        "start": 13.0,
+        "end": 16.0
+      },
+      {
+        "sentence": ". The background is very beautiful with palm trees and clear water.",
+        "start": 16.0,
+        "end": 20.0
+      },
+      {
+        "sentence": "It's so relaxing to look at.",
+        "start": 20.0,
+        "end": 22.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " Yes, they are paddling",
+        "current_time": 13.0
+      },
+      {
+        "text": " in a",
+        "current_time": 14.0
+      },
+      {
+        "text": " small boat on",
+        "current_time": 15.0
+      },
+      {
+        "text": " the screen. The",
+        "current_time": 16.0
+      },
+      {
+        "text": " background is very",
+        "current_time": 17.0
+      },
+      {
+        "text": " beautiful with palm",
+        "current_time": 18.0
+      },
+      {
+        "text": " trees and",
+        "current_time": 19.0
+      },
+      {
+        "text": " clear water. It's",
+        "current_time": 20.0
+      },
+      {
+        "text": " so relaxing to",
+        "current_time": 21.0
+      },
+      {
+        "text": " look at.",
+        "current_time": 22.0
+      }
+    ]
+  },
+  {
+    "id": "35",
+    "rate": 24000,
+    "frames": 58560,
+    "duration_ms": 2440.0,
+    "nonzero": true,
+    "sha256": "0b95b402dcbb9c8cd51921e21cc75521c6f46a21bbeff5f121b321814f1a37bc",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798289121.5769236,
+    "end": 1798289146.1968212,
+    "input_s": 22.244,
+    "sentences": [
+      {
+        "sentence": "No, she's wearing a white top.",
+        "start": 7.0,
+        "end": 9.0
+      },
+      {
+        "sentence": ".",
+        "start": 9.0,
+        "end": 9.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, she's",
+        "current_time": 7.0
+      },
+      {
+        "text": " wearing a white",
+        "current_time": 8.0
+      },
+      {
+        "text": " top.",
+        "current_time": 9.0
+      }
+    ]
+  }
+]

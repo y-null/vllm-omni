@@ -1,0 +1,3126 @@
+[
+  {
+    "id": "0",
+    "rate": 24000,
+    "frames": 72960,
+    "duration_ms": 3040.0,
+    "nonzero": true,
+    "sha256": "5775817a11ec70a96998e408af8b86c55b6d76b7ec1bb28a2fd2c650282533bc",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288590.624682,
+    "end": 1798288622.919587,
+    "input_s": 30.0408125,
+    "sentences": [
+      {
+        "sentence": "No, she's wearing orange dress.",
+        "start": 15.0,
+        "end": 17.0
+      },
+      {
+        "sentence": ".",
+        "start": 17.0,
+        "end": 17.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, she's",
+        "current_time": 15.0
+      },
+      {
+        "text": " wearing orange",
+        "current_time": 16.0
+      },
+      {
+        "text": " dress.",
+        "current_time": 17.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "2",
+    "rate": 24000,
+    "frames": 215040,
+    "duration_ms": 8960.0,
+    "nonzero": true,
+    "sha256": "879a066fcc2c8febbedcf939c7c0d6c764f73b6dd963646baad6f9e389147f1c",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288587.224712,
+    "end": 1798288616.4549034,
+    "input_s": 26.958375,
+    "sentences": [
+      {
+        "sentence": "No, it's actually white.",
+        "start": 6.0,
+        "end": 7.0
+      },
+      {
+        "sentence": ". And now we can see a couple standing by the sea chatting.",
+        "start": 7.0,
+        "end": 11.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, it's",
+        "current_time": 6.0
+      },
+      {
+        "text": " actually white. And",
+        "current_time": 7.0
+      },
+      {
+        "text": " now we",
+        "current_time": 8.0
+      },
+      {
+        "text": " can see a couple",
+        "current_time": 9.0
+      },
+      {
+        "text": " standing by the",
+        "current_time": 10.0
+      },
+      {
+        "text": " sea chatting.",
+        "current_time": 11.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "3",
+    "rate": 24000,
+    "frames": 69120,
+    "duration_ms": 2880.0,
+    "nonzero": true,
+    "sha256": "bf0e38c6b50eb0743fe39d2385b20fa3fad99f20f4aee1ddcc7ab5b170b05428",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288588.8944194,
+    "end": 1798288621.1591759,
+    "input_s": 30.0408125,
+    "sentences": [
+      {
+        "sentence": "No, she is wearing glasses right now.",
+        "start": 20.0,
+        "end": 21.0
+      },
+      {
+        "sentence": ".",
+        "start": 21.0,
+        "end": 21.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, she is wearing glasses",
+        "current_time": 20.0
+      },
+      {
+        "text": " right now.",
+        "current_time": 21.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "4",
+    "rate": 24000,
+    "frames": 67200,
+    "duration_ms": 2800.0,
+    "nonzero": true,
+    "sha256": "b469f0b9e81310761b9b1ab9ddfbb7c22937e8a66fd7d0ff8d5db264c792f5d1",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288585.676634,
+    "end": 1798288613.9146397,
+    "input_s": 26.018,
+    "sentences": [
+      {
+        "sentence": "No, he is wearing a yellow shirt.",
+        "start": 11.0,
+        "end": 12.0
+      },
+      {
+        "sentence": ".",
+        "start": 12.0,
+        "end": 12.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, he is wearing",
+        "current_time": 11.0
+      },
+      {
+        "text": " a yellow shirt.",
+        "current_time": 12.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "5",
+    "rate": 24000,
+    "frames": 66240,
+    "duration_ms": 2760.0,
+    "nonzero": true,
+    "sha256": "5f7880bc9b52db76d74e2770e18dfec306372f1e136b869a5f16ababdcecf33e",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288583.1775293,
+    "end": 1798288605.4495742,
+    "input_s": 20.0620625,
+    "sentences": [
+      {
+        "sentence": "No, he's wearing a white cap",
+        "start": 6.0,
+        "end": 7.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, he's wearing",
+        "current_time": 6.0
+      },
+      {
+        "text": " a white cap",
+        "current_time": 7.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "7",
+    "rate": 24000,
+    "frames": 261120,
+    "duration_ms": 10880.0,
+    "nonzero": true,
+    "sha256": "df94152ca99437f23cd64a720e5e9ca138cb83c48956f0ead4a503fce9f54b03",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288582.4227781,
+    "end": 1798288608.7826097,
+    "input_s": 24.137125,
+    "sentences": [
+      {
+        "sentence": "Actually, it's a guy talking right now.",
+        "start": 11.0,
+        "end": 13.0
+      },
+      {
+        "sentence": ". The girl with blue hair is listening to him attentively and nodding occasionally.",
+        "start": 13.0,
+        "end": 17.0
+      },
+      {
+        "sentence": "I guess she agrees with what he says.",
+        "start": 18.0,
+        "end": 21.0
+      },
+      {
+        "sentence": ". She looks very cool too.",
+        "start": 21.0,
+        "end": 21.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " Actually, it's a",
+        "current_time": 11.0
+      },
+      {
+        "text": " guy talking right",
+        "current_time": 12.0
+      },
+      {
+        "text": " now. The girl",
+        "current_time": 13.0
+      },
+      {
+        "text": " with blue hair is",
+        "current_time": 14.0
+      },
+      {
+        "text": " listening to him attentively",
+        "current_time": 15.0
+      },
+      {
+        "text": " and nodding",
+        "current_time": 16.0
+      },
+      {
+        "text": " occasionally.",
+        "current_time": 17.0
+      },
+      {
+        "text": " I guess she agrees with",
+        "current_time": 18.0
+      },
+      {
+        "text": " what he says. She looks very cool too.",
+        "current_time": 21.0
+      }
+    ],
+    "correction": false,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "8",
+    "rate": 24000,
+    "frames": 160320,
+    "duration_ms": 6680.0,
+    "nonzero": true,
+    "sha256": "1e2ee59e65177c3c86898c1bba2d1d70b570e609fadeab331ebb140347353665",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288581.7426908,
+    "end": 1798288606.2397914,
+    "input_s": 22.151875,
+    "sentences": [
+      {
+        "sentence": "No, she's not.",
+        "start": 9.0,
+        "end": 9.0
+      },
+      {
+        "sentence": ". She applied yellow paint first, then added brown paint on top of the yellow area.",
+        "start": 9.0,
+        "end": 13.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, she's not. She",
+        "current_time": 9.0
+      },
+      {
+        "text": " applied yellow",
+        "current_time": 10.0
+      },
+      {
+        "text": " paint first, then",
+        "current_time": 11.0
+      },
+      {
+        "text": " added brown paint on",
+        "current_time": 12.0
+      },
+      {
+        "text": " top of the yellow area.",
+        "current_time": 13.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "9",
+    "rate": 24000,
+    "frames": 38400,
+    "duration_ms": 1600.0,
+    "nonzero": true,
+    "sha256": "a0dd2d449a6923211afe7908d288ca0bd9785a2ce91470b083dbc78bb39b72a3",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288584.0072627,
+    "end": 1798288646.3672786,
+    "input_s": 60.029375,
+    "sentences": [
+      {
+        "sentence": "No, she's sitting.",
+        "start": 8.0,
+        "end": 8.0
+      },
+      {
+        "sentence": ".",
+        "start": 8.0,
+        "end": 8.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, she's sitting.",
+        "current_time": 8.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "10",
+    "rate": 24000,
+    "frames": 52800,
+    "duration_ms": 2200.0,
+    "nonzero": true,
+    "sha256": "2f67f1c69dbaea92e12960963f288422f57fc5a1af99a03eec6cf41d70dbc18f",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288606.3459074,
+    "end": 1798288638.5512905,
+    "input_s": 30.0408125,
+    "sentences": [
+      {
+        "sentence": "No, he is wearing glasses.",
+        "start": 20.0,
+        "end": 20.0
+      },
+      {
+        "sentence": ".",
+        "start": 20.0,
+        "end": 20.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, he is wearing glasses.",
+        "current_time": 20.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "11",
+    "rate": 24000,
+    "frames": 168960,
+    "duration_ms": 7040.0,
+    "nonzero": true,
+    "sha256": "b9d7c6559d7db792f50a34025b05a232e196e082f957bad35263ea1f6349ec80",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288608.7268157,
+    "end": 1798288651.79829,
+    "input_s": 40.8555,
+    "sentences": [
+      {
+        "sentence": "No, he is not.",
+        "start": 31.0,
+        "end": 31.0
+      },
+      {
+        "sentence": ". He's wearing glasses and playing guitar.",
+        "start": 31.0,
+        "end": 34.0
+      },
+      {
+        "sentence": "It's hard to tell what he's singing about.",
+        "start": 34.0,
+        "end": 36.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, he is not.",
+        "current_time": 31.0
+      },
+      {
+        "text": " He's wearing",
+        "current_time": 32.0
+      },
+      {
+        "text": " glasses and",
+        "current_time": 33.0
+      },
+      {
+        "text": " playing guitar. It's",
+        "current_time": 34.0
+      },
+      {
+        "text": " hard to tell",
+        "current_time": 35.0
+      },
+      {
+        "text": " what he's singing about.",
+        "current_time": 36.0
+      }
+    ],
+    "correction": false,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "12",
+    "rate": 24000,
+    "frames": 52800,
+    "duration_ms": 2200.0,
+    "nonzero": true,
+    "sha256": "bd837c472ef202668b9bceb2d0d19ead741198d619e7e3f6f2cbcc24bb90546b",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288611.7145731,
+    "end": 1798288654.4098542,
+    "input_s": 40.2808125,
+    "sentences": [
+      {
+        "sentence": "No, she's sitting on a chair.",
+        "start": 29.0,
+        "end": 30.0
+      },
+      {
+        "sentence": ".",
+        "start": 30.0,
+        "end": 30.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, she's sitting on",
+        "current_time": 29.0
+      },
+      {
+        "text": " a chair.",
+        "current_time": 30.0
+      }
+    ],
+    "correction": false,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "13",
+    "rate": 24000,
+    "frames": 137280,
+    "duration_ms": 5720.0,
+    "nonzero": true,
+    "sha256": "16af03fbbee7316303a5ac4b373e91765e35b998c43fc824bea7f78d6a22cabb",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288616.2124856,
+    "end": 1798288658.4494538,
+    "input_s": 40.04575,
+    "sentences": [
+      {
+        "sentence": "No, he's wearing a white shirt and a blue suit.",
+        "start": 8.0,
+        "end": 10.0
+      },
+      {
+        "sentence": ". He's explaining something to us right now.",
+        "start": 10.0,
+        "end": 12.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, he's wearing a",
+        "current_time": 8.0
+      },
+      {
+        "text": " white shirt and",
+        "current_time": 9.0
+      },
+      {
+        "text": " a blue suit. He's",
+        "current_time": 10.0
+      },
+      {
+        "text": " explaining something to",
+        "current_time": 11.0
+      },
+      {
+        "text": " us right now.",
+        "current_time": 12.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "14",
+    "rate": 24000,
+    "frames": 55680,
+    "duration_ms": 2320.0,
+    "nonzero": true,
+    "sha256": "72731217d66dcf382b00d06b75286a7a152d2ecb8e3869a45d498c3faa08cfa7",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288618.9780939,
+    "end": 1798288661.4204183,
+    "input_s": 40.1501875,
+    "sentences": [
+      {
+        "sentence": "No, it's a red sofa.",
+        "start": 30.0,
+        "end": 31.0
+      },
+      {
+        "sentence": ".",
+        "start": 31.0,
+        "end": 31.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, it's a",
+        "current_time": 30.0
+      },
+      {
+        "text": " red sofa.",
+        "current_time": 31.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "15",
+    "rate": 24000,
+    "frames": 436800,
+    "duration_ms": 18200.0,
+    "nonzero": true,
+    "sha256": "5d507a945e647c45de65e2e258aeb45dcb5f853a53177ba1abaa6ce3eb6c2cb9",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288625.1377056,
+    "end": 1798288688.0566537,
+    "input_s": 60.029375,
+    "sentences": [
+      {
+        "sentence": "No, there are only two people playing the music.",
+        "start": 44.0,
+        "end": 46.0
+      },
+      {
+        "sentence": ". They are sitting on a red sofa in front of a wooden door.",
+        "start": 46.0,
+        "end": 49.0
+      },
+      {
+        "sentence": "The person on the left is wearing a white top and blue jeans while the one on the right is wearing a light blue short sleeve and gray pants.",
+        "start": 50.0,
+        "end": 58.0
+      },
+      {
+        "sentence": ". They both have ukuleles strapped to their bodies.",
+        "start": 58.0,
+        "end": 61.029
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, there are only",
+        "current_time": 44.0
+      },
+      {
+        "text": " two people",
+        "current_time": 45.0
+      },
+      {
+        "text": " playing the music. They",
+        "current_time": 46.0
+      },
+      {
+        "text": " are sitting on",
+        "current_time": 47.0
+      },
+      {
+        "text": " a red sofa in",
+        "current_time": 48.0
+      },
+      {
+        "text": " front of a wooden door.",
+        "current_time": 49.0
+      },
+      {
+        "text": " The person",
+        "current_time": 50.0
+      },
+      {
+        "text": " on the left is wearing",
+        "current_time": 51.0
+      },
+      {
+        "text": " a white top",
+        "current_time": 52.0
+      },
+      {
+        "text": " and blue jeans while",
+        "current_time": 53.0
+      },
+      {
+        "text": " the one on",
+        "current_time": 54.0
+      },
+      {
+        "text": " the right is wearing a",
+        "current_time": 55.0
+      },
+      {
+        "text": " light blue short sleeve",
+        "current_time": 56.0
+      },
+      {
+        "text": " and gray",
+        "current_time": 57.0
+      },
+      {
+        "text": " pants. They",
+        "current_time": 58.0
+      },
+      {
+        "text": " both have ukuleles",
+        "current_time": 59.0
+      },
+      {
+        "text": " strapped to",
+        "current_time": 60.0
+      },
+      {
+        "text": " their bodies.",
+        "current_time": 61.029
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "16",
+    "rate": 24000,
+    "frames": 110400,
+    "duration_ms": 4600.0,
+    "nonzero": true,
+    "sha256": "708ba9e5e93de34b5bd52f278a77ee7e946c66806d35a5c1dd315d9146107937",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288627.0917733,
+    "end": 1798288659.4342995,
+    "input_s": 30.0408125,
+    "sentences": [
+      {
+        "sentence": "Wait, no.",
+        "start": 26.0,
+        "end": 26.0
+      },
+      {
+        "sentence": ". He's wearing glasses.",
+        "start": 26.0,
+        "end": 27.0
+      },
+      {
+        "sentence": "I'm sorry for the mistake.",
+        "start": 27.0,
+        "end": 29.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " Wait, no. He's wearing",
+        "current_time": 26.0
+      },
+      {
+        "text": " glasses. I'm",
+        "current_time": 27.0
+      },
+      {
+        "text": " sorry for the",
+        "current_time": 28.0
+      },
+      {
+        "text": " mistake.",
+        "current_time": 29.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "17",
+    "rate": 24000,
+    "frames": 73920,
+    "duration_ms": 3080.0,
+    "nonzero": true,
+    "sha256": "a86c4873bd0027fa69c54a5989f16fbd02ce8f529ae35049c857b0186b4eaa35",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288640.938101,
+    "end": 1798288673.321558,
+    "input_s": 30.0408125,
+    "sentences": [
+      {
+        "sentence": "No, she's actually not wearing any shoes.",
+        "start": 25.0,
+        "end": 26.0
+      },
+      {
+        "sentence": ".",
+        "start": 26.0,
+        "end": 26.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, she's actually not",
+        "current_time": 25.0
+      },
+      {
+        "text": " wearing any shoes.",
+        "current_time": 26.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "18",
+    "rate": 24000,
+    "frames": 53760,
+    "duration_ms": 2240.0,
+    "nonzero": true,
+    "sha256": "894f2c407eaf56cbc277247bd888b8f0f2032484a4a4219c289b15b157b919c0",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288647.287107,
+    "end": 1798288673.6935785,
+    "input_s": 24.137125,
+    "sentences": [
+      {
+        "sentence": "No, he is playing the guitar.",
+        "start": 6.0,
+        "end": 7.0
+      },
+      {
+        "sentence": ".",
+        "start": 7.0,
+        "end": 7.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, he is",
+        "current_time": 6.0
+      },
+      {
+        "text": " playing the guitar.",
+        "current_time": 7.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "20",
+    "rate": 24000,
+    "frames": 190080,
+    "duration_ms": 7920.0,
+    "nonzero": true,
+    "sha256": "937f9bed30bfcff3dca61a3f23f9b7ea8c38177fa97ad214361ac8341dcbead7",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288652.3956075,
+    "end": 1798288686.0681245,
+    "input_s": 31.3469375,
+    "sentences": [
+      {
+        "sentence": "Actually, he's wearing a ring on his left hand and the man is sitting in front of the microphone.",
+        "start": 9.0,
+        "end": 16.0
+      },
+      {
+        "sentence": ".",
+        "start": 16.0,
+        "end": 16.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " Actually, he's",
+        "current_time": 9.0
+      },
+      {
+        "text": " wearing",
+        "current_time": 10.0
+      },
+      {
+        "text": " a ring on his",
+        "current_time": 11.0
+      },
+      {
+        "text": " left hand",
+        "current_time": 12.0
+      },
+      {
+        "text": " and the man",
+        "current_time": 13.0
+      },
+      {
+        "text": " is sitting in",
+        "current_time": 14.0
+      },
+      {
+        "text": " front of the",
+        "current_time": 15.0
+      },
+      {
+        "text": " microphone.",
+        "current_time": 16.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "21",
+    "rate": 24000,
+    "frames": 115200,
+    "duration_ms": 4800.0,
+    "nonzero": true,
+    "sha256": "ccf1c080d5d98691a99bc177c8177a4629193c1861ea58ebe840b1821640fd15",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288658.8977504,
+    "end": 1798288720.6818242,
+    "input_s": 59.4546875,
+    "sentences": [
+      {
+        "sentence": "No, no curly hair.",
+        "start": 45.0,
+        "end": 46.0
+      },
+      {
+        "sentence": ". Her hair is straight and long.",
+        "start": 46.0,
+        "end": 48.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, no curly",
+        "current_time": 45.0
+      },
+      {
+        "text": " hair.",
+        "current_time": 46.0
+      },
+      {
+        "text": " Her hair is",
+        "current_time": 47.0
+      },
+      {
+        "text": " straight and long.",
+        "current_time": 48.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "22",
+    "rate": 24000,
+    "frames": 167040,
+    "duration_ms": 6960.0,
+    "nonzero": true,
+    "sha256": "8f33f895cfc186dd71aedcc073f4e759d9e853d8949606ff2f99e5d8a182e932",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288663.0071337,
+    "end": 1798288724.9272058,
+    "input_s": 59.6898125,
+    "sentences": [
+      {
+        "sentence": "I don't think so.",
+        "start": 49.0,
+        "end": 49.0
+      },
+      {
+        "sentence": ". The items behind him are mostly bicycles, and there's no car visible at all.",
+        "start": 49.0,
+        "end": 54.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " I don't think so. The",
+        "current_time": 49.0
+      },
+      {
+        "text": " items behind",
+        "current_time": 50.0
+      },
+      {
+        "text": " him are mostly",
+        "current_time": 51.0
+      },
+      {
+        "text": " bicycles, and",
+        "current_time": 52.0
+      },
+      {
+        "text": " there's no car",
+        "current_time": 53.0
+      },
+      {
+        "text": " visible at all.",
+        "current_time": 54.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "23",
+    "rate": 24000,
+    "frames": 178560,
+    "duration_ms": 7440.0,
+    "nonzero": true,
+    "sha256": "a3f0968576e20e69a06629bce19b1ff3cab678faf6d4d8104bad70b436c5a4c9",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288667.2648952,
+    "end": 1798288729.539021,
+    "input_s": 60.029375,
+    "sentences": [
+      {
+        "sentence": "I think it's because she is a professional musician.",
+        "start": 49.0,
+        "end": 50.0
+      },
+      {
+        "sentence": ". She has been practicing for so long, her performance skills are very good.",
+        "start": 50.0,
+        "end": 55.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " I think it's because she is",
+        "current_time": 49.0
+      },
+      {
+        "text": " a professional musician.",
+        "current_time": 50.0
+      },
+      {
+        "text": " She",
+        "current_time": 51.0
+      },
+      {
+        "text": " has been practicing for so long, her",
+        "current_time": 53.0
+      },
+      {
+        "text": " performance skills are",
+        "current_time": 54.0
+      },
+      {
+        "text": " very good.",
+        "current_time": 55.0
+      }
+    ],
+    "correction": false,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "24",
+    "rate": 24000,
+    "frames": 86400,
+    "duration_ms": 3600.0,
+    "nonzero": true,
+    "sha256": "0356586786e4c99a553238346873450c78fd8af0dc53cbcf1adb36e124ba3934",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288669.2217689,
+    "end": 1798288704.0900955,
+    "input_s": 32.5485625,
+    "sentences": [
+      {
+        "sentence": "No, he is standing while making gestures.",
+        "start": 25.0,
+        "end": 27.0
+      },
+      {
+        "sentence": ".",
+        "start": 27.0,
+        "end": 27.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, he is",
+        "current_time": 25.0
+      },
+      {
+        "text": " standing while",
+        "current_time": 26.0
+      },
+      {
+        "text": " making gestures.",
+        "current_time": 27.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "25",
+    "rate": 24000,
+    "frames": 123840,
+    "duration_ms": 5160.0,
+    "nonzero": true,
+    "sha256": "35dbbc99b9b05316a37d7184080f45cfb96f09a8d33532b0bd394fb01ee1b512",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288677.9771478,
+    "end": 1798288740.2994606,
+    "input_s": 60.029375,
+    "sentences": [
+      {
+        "sentence": "No, that's not a piano.",
+        "start": 45.0,
+        "end": 47.0
+      },
+      {
+        "sentence": ". He's playing a saxophone.",
+        "start": 47.0,
+        "end": 48.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, that's",
+        "current_time": 45.0
+      },
+      {
+        "text": " not a",
+        "current_time": 46.0
+      },
+      {
+        "text": " piano. He's playing",
+        "current_time": 47.0
+      },
+      {
+        "text": " a saxophone.",
+        "current_time": 48.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "26",
+    "rate": 24000,
+    "frames": 107520,
+    "duration_ms": 4480.0,
+    "nonzero": true,
+    "sha256": "c0fea0e69654a45d10de4b1a3632a051b83cef03687cf970c8b4c5708455d772",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288681.424821,
+    "end": 1798288736.085166,
+    "input_s": 52.271,
+    "sentences": [
+      {
+        "sentence": "Yeah, there is a green frog and two people on the right side of the screen.",
+        "start": 38.0,
+        "end": 41.0
+      },
+      {
+        "sentence": ".",
+        "start": 41.0,
+        "end": 41.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " Yeah, there",
+        "current_time": 38.0
+      },
+      {
+        "text": " is a green frog and",
+        "current_time": 39.0
+      },
+      {
+        "text": " two people on",
+        "current_time": 40.0
+      },
+      {
+        "text": " the right side of the screen.",
+        "current_time": 41.0
+      }
+    ],
+    "correction": false,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "27",
+    "rate": 24000,
+    "frames": 97920,
+    "duration_ms": 4080.0,
+    "nonzero": true,
+    "sha256": "e260c6135a3eec845afc9cc7f4ccc29cf977099ad2c6725a117df7f07eb571aa",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288688.7092588,
+    "end": 1798288730.7775848,
+    "input_s": 39.889,
+    "sentences": [
+      {
+        "sentence": "No, she is wearing a pair of yellow shoes.",
+        "start": 6.0,
+        "end": 8.0
+      },
+      {
+        "sentence": ".",
+        "start": 8.0,
+        "end": 8.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, she is",
+        "current_time": 6.0
+      },
+      {
+        "text": " wearing a pair of",
+        "current_time": 7.0
+      },
+      {
+        "text": " yellow shoes.",
+        "current_time": 8.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "28",
+    "rate": 24000,
+    "frames": 170880,
+    "duration_ms": 7120.0,
+    "nonzero": true,
+    "sha256": "96778b80c1fd53c894ef3409947e500922d52891e4237dfe32440391e2c3597b",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288689.691515,
+    "end": 1798288717.4606905,
+    "input_s": 25.417125,
+    "sentences": [
+      {
+        "sentence": "Yeah, she's playing the violin with such concentration and focus.",
+        "start": 14.0,
+        "end": 17.0
+      },
+      {
+        "sentence": ". Her movements are so graceful.",
+        "start": 17.0,
+        "end": 19.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " Yeah, she's playing",
+        "current_time": 14.0
+      },
+      {
+        "text": " the violin",
+        "current_time": 15.0
+      },
+      {
+        "text": " with such concentration",
+        "current_time": 16.0
+      },
+      {
+        "text": " and focus.",
+        "current_time": 17.0
+      },
+      {
+        "text": " Her movements",
+        "current_time": 18.0
+      },
+      {
+        "text": " are so graceful.",
+        "current_time": 19.0
+      }
+    ],
+    "correction": false,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "29",
+    "rate": 24000,
+    "frames": 53760,
+    "duration_ms": 2240.0,
+    "nonzero": true,
+    "sha256": "ff0c241514a41fe5e8d8182ea9067a198f61ddc1e973e3a80dfb9bae9d66438e",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288705.3383918,
+    "end": 1798288737.094913,
+    "input_s": 29.570625,
+    "sentences": [
+      {
+        "sentence": "No, she's playing the pipa.",
+        "start": 13.0,
+        "end": 15.0
+      },
+      {
+        "sentence": ".",
+        "start": 15.0,
+        "end": 15.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, she's playing the",
+        "current_time": 13.0
+      },
+      {
+        "text": " pipa.",
+        "current_time": 15.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "31",
+    "rate": 24000,
+    "frames": 90240,
+    "duration_ms": 3760.0,
+    "nonzero": true,
+    "sha256": "f51df063ed5541ce4a109e52ef1a65d0ffdd9ac655eb468142be8537214f6d3e",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288718.9618487,
+    "end": 1798288781.3463979,
+    "input_s": 60.10775,
+    "sentences": [
+      {
+        "sentence": "No, he's wearing a blue short-sleeved shirt.",
+        "start": 15.0,
+        "end": 18.0
+      },
+      {
+        "sentence": ".",
+        "start": 18.0,
+        "end": 18.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, he's",
+        "current_time": 15.0
+      },
+      {
+        "text": " wearing a",
+        "current_time": 16.0
+      },
+      {
+        "text": " blue short-sleeved",
+        "current_time": 17.0
+      },
+      {
+        "text": " shirt.",
+        "current_time": 18.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "32",
+    "rate": 24000,
+    "frames": 72960,
+    "duration_ms": 3040.0,
+    "nonzero": true,
+    "sha256": "a02e6b31958829609df9c40d482ecd946db511d821ad438ed4b1d625be1a12ba",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288721.3851292,
+    "end": 1798288753.5847664,
+    "input_s": 30.0408125,
+    "sentences": [
+      {
+        "sentence": "No, the brown doll is wearing a black hat.",
+        "start": 10.0,
+        "end": 12.0
+      },
+      {
+        "sentence": ".",
+        "start": 12.0,
+        "end": 12.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, the brown",
+        "current_time": 10.0
+      },
+      {
+        "text": " doll is wearing",
+        "current_time": 11.0
+      },
+      {
+        "text": " a black hat.",
+        "current_time": 12.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "33",
+    "rate": 24000,
+    "frames": 81600,
+    "duration_ms": 3400.0,
+    "nonzero": true,
+    "sha256": "86effebb96180d80b108d8c321a72e7c685463ad599dda4b1a3373934c6e9162",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288726.0593936,
+    "end": 1798288776.310043,
+    "input_s": 48.0130625,
+    "sentences": [
+      {
+        "sentence": "No, the item placed on the table is round.",
+        "start": 21.0,
+        "end": 23.0
+      },
+      {
+        "sentence": ".",
+        "start": 23.0,
+        "end": 23.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, the item placed",
+        "current_time": 21.0
+      },
+      {
+        "text": " on the table is",
+        "current_time": 22.0
+      },
+      {
+        "text": " round.",
+        "current_time": 23.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "34",
+    "rate": 24000,
+    "frames": 159360,
+    "duration_ms": 6640.0,
+    "nonzero": true,
+    "sha256": "d8337034d8484a6005efa9e08af59b4e1263de975300b369a24cde57d234771e",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288732.6947463,
+    "end": 1798288785.7876296,
+    "input_s": 50.8081875,
+    "sentences": [
+      {
+        "sentence": "Yeah, they're paddling along a river surrounded by palm trees.",
+        "start": 13.0,
+        "end": 16.0
+      },
+      {
+        "sentence": ". It's like an adventure game.",
+        "start": 16.0,
+        "end": 18.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " Yeah, they're paddling",
+        "current_time": 13.0
+      },
+      {
+        "text": " along a",
+        "current_time": 14.0
+      },
+      {
+        "text": " river surrounded",
+        "current_time": 15.0
+      },
+      {
+        "text": " by palm trees.",
+        "current_time": 16.0
+      },
+      {
+        "text": " It's like an",
+        "current_time": 17.0
+      },
+      {
+        "text": " adventure game.",
+        "current_time": 18.0
+      }
+    ],
+    "correction": false,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "35",
+    "rate": 24000,
+    "frames": 69120,
+    "duration_ms": 2880.0,
+    "nonzero": true,
+    "sha256": "08a4576979cde54234f16ba12c3572c8361c638a5cebe3f7ac25c69ee60795e4",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288733.7083192,
+    "end": 1798288758.1354132,
+    "input_s": 22.244,
+    "sentences": [
+      {
+        "sentence": "No, she's wearing a white top.",
+        "start": 7.0,
+        "end": 9.0
+      },
+      {
+        "sentence": ".",
+        "start": 9.0,
+        "end": 9.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, she's",
+        "current_time": 7.0
+      },
+      {
+        "text": " wearing a white",
+        "current_time": 8.0
+      },
+      {
+        "text": " top.",
+        "current_time": 9.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "36",
+    "rate": 24000,
+    "frames": 99840,
+    "duration_ms": 4160.0,
+    "nonzero": true,
+    "sha256": "4b2bb426cc63d4e1c6440ee254d2d93d74db3adab86b97b83d4b2d14e7c2cccf",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288738.010296,
+    "end": 1798288770.305481,
+    "input_s": 30.0408125,
+    "sentences": [
+      {
+        "sentence": "No, she's wearing a smart watch on her left wrist.",
+        "start": 25.0,
+        "end": 28.0
+      },
+      {
+        "sentence": ".",
+        "start": 28.0,
+        "end": 28.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, she's wearing a",
+        "current_time": 25.0
+      },
+      {
+        "text": " smart watch on",
+        "current_time": 26.0
+      },
+      {
+        "text": " her left",
+        "current_time": 27.0
+      },
+      {
+        "text": " wrist.",
+        "current_time": 28.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "38",
+    "rate": 24000,
+    "frames": 82560,
+    "duration_ms": 3440.0,
+    "nonzero": true,
+    "sha256": "ca747a75f4e43c88a4d3abfe9035b5e274a86b22608832395b0f4a9dc463a4fe",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288738.8288882,
+    "end": 1798288762.8569825,
+    "input_s": 21.76,
+    "sentences": [
+      {
+        "sentence": "No, one of them is sitting on the red sofa.",
+        "start": 6.0,
+        "end": 8.0
+      },
+      {
+        "sentence": ".",
+        "start": 8.0,
+        "end": 8.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, one of",
+        "current_time": 6.0
+      },
+      {
+        "text": " them is sitting on",
+        "current_time": 7.0
+      },
+      {
+        "text": " the red sofa.",
+        "current_time": 8.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "39",
+    "rate": 24000,
+    "frames": 116160,
+    "duration_ms": 4840.0,
+    "nonzero": true,
+    "sha256": "1d68d990eac5c772ef76416c317839d9371a478d9b7ec21af6818fdfbad67fc1",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288742.4500604,
+    "end": 1798288779.716448,
+    "input_s": 35.0563125,
+    "sentences": [
+      {
+        "sentence": "No, the smiley face on that child's clothing is mostly yellow.",
+        "start": 30.0,
+        "end": 33.0
+      },
+      {
+        "sentence": ".",
+        "start": 33.0,
+        "end": 33.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, the smiley",
+        "current_time": 30.0
+      },
+      {
+        "text": " face on",
+        "current_time": 31.0
+      },
+      {
+        "text": " that child's",
+        "current_time": 32.0
+      },
+      {
+        "text": " clothing is mostly yellow.",
+        "current_time": 33.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "40",
+    "rate": 24000,
+    "frames": 97920,
+    "duration_ms": 4080.0,
+    "nonzero": true,
+    "sha256": "40cc2d70f058b3be75e2f300743d035b1ff22753d5ad448241b215485bf2d27e",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288756.3875601,
+    "end": 1798288797.2955856,
+    "input_s": 38.7135,
+    "sentences": [
+      {
+        "sentence": "No, they are in the room now.",
+        "start": 32.0,
+        "end": 33.0
+      },
+      {
+        "sentence": ". They were dancing before.",
+        "start": 33.0,
+        "end": 34.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, they are in the",
+        "current_time": 32.0
+      },
+      {
+        "text": " room now. They were dancing",
+        "current_time": 33.0
+      },
+      {
+        "text": " before.",
+        "current_time": 34.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "41",
+    "rate": 24000,
+    "frames": 68160,
+    "duration_ms": 2840.0,
+    "nonzero": true,
+    "sha256": "f595aaaf9dd8ddd9e71e98c3191cfab9cc36c3ea29654d9e84316934fc9aa2bb",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288759.098869,
+    "end": 1798288782.5348744,
+    "input_s": 21.1853125,
+    "sentences": [
+      {
+        "sentence": "No, he's wearing a black hat.",
+        "start": 4.0,
+        "end": 6.0
+      },
+      {
+        "sentence": ".",
+        "start": 6.0,
+        "end": 6.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, he's",
+        "current_time": 4.0
+      },
+      {
+        "text": " wearing",
+        "current_time": 5.0
+      },
+      {
+        "text": " a black hat.",
+        "current_time": 6.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "42",
+    "rate": 24000,
+    "frames": 120000,
+    "duration_ms": 5000.0,
+    "nonzero": true,
+    "sha256": "405797adf3268c4532f2731befb9b659753b6d0e5ba92f36f8b651ab4d8e14e0",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288764.1701224,
+    "end": 1798288797.0677755,
+    "input_s": 30.641625,
+    "sentences": [
+      {
+        "sentence": "Yes, she looks very graceful.",
+        "start": 22.0,
+        "end": 23.0
+      },
+      {
+        "sentence": ". The music sounds so beautiful.",
+        "start": 23.0,
+        "end": 25.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " Yes, she looks",
+        "current_time": 22.0
+      },
+      {
+        "text": " very graceful.",
+        "current_time": 23.0
+      },
+      {
+        "text": " The music sounds",
+        "current_time": 24.0
+      },
+      {
+        "text": " so beautiful.",
+        "current_time": 25.0
+      }
+    ],
+    "correction": false,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "43",
+    "rate": 24000,
+    "frames": 123840,
+    "duration_ms": 5160.0,
+    "nonzero": true,
+    "sha256": "51887131ef130f5a0287c2dffc50c876ab1b9cb2429821b313865d91064372b8",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288771.1137223,
+    "end": 1798288793.5286314,
+    "input_s": 20.1143125,
+    "sentences": [
+      {
+        "sentence": "Yeah, he' s holding a tablet.",
+        "start": 15.0,
+        "end": 17.0
+      },
+      {
+        "sentence": ". He seems to be showing something on it.",
+        "start": 17.0,
+        "end": 20.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " Yeah, he'",
+        "current_time": 15.0
+      },
+      {
+        "text": " s holding",
+        "current_time": 16.0
+      },
+      {
+        "text": " a tablet.",
+        "current_time": 17.0
+      },
+      {
+        "text": " He seems to",
+        "current_time": 18.0
+      },
+      {
+        "text": " be showing something on",
+        "current_time": 19.0
+      },
+      {
+        "text": " it.",
+        "current_time": 20.0
+      }
+    ],
+    "correction": false,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "44",
+    "rate": 24000,
+    "frames": 68160,
+    "duration_ms": 2840.0,
+    "nonzero": true,
+    "sha256": "56c7bee7867adca4e4a3a50fbcf5a46ca67f2972f87f0138a66c7f7b6b70c8f5",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288777.913818,
+    "end": 1798288802.2919502,
+    "input_s": 22.12575,
+    "sentences": [
+      {
+        "sentence": "No, she is wearing headphones.",
+        "start": 19.0,
+        "end": 20.0
+      },
+      {
+        "sentence": ".",
+        "start": 20.0,
+        "end": 20.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, she is",
+        "current_time": 19.0
+      },
+      {
+        "text": " wearing headphones.",
+        "current_time": 20.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "45",
+    "rate": 24000,
+    "frames": 65280,
+    "duration_ms": 2720.0,
+    "nonzero": true,
+    "sha256": "34ae30f1b17422f73e66b5e0835597ed981283ab97ed30cf8dcd575ae25f81f8",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288781.64504,
+    "end": 1798288814.0543835,
+    "input_s": 30.1714375,
+    "sentences": [
+      {
+        "sentence": "No, he's wearing an orange T-shirt.",
+        "start": 24.0,
+        "end": 25.0
+      },
+      {
+        "sentence": ".",
+        "start": 25.0,
+        "end": 25.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, he's wearing",
+        "current_time": 24.0
+      },
+      {
+        "text": " an orange T-shirt.",
+        "current_time": 25.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "46",
+    "rate": 24000,
+    "frames": 116160,
+    "duration_ms": 4840.0,
+    "nonzero": true,
+    "sha256": "cc4eff7b572bb5e0bbd0e36b0047fafa8b5b461ded66c57fb348c50fb3d99c56",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288791.9029303,
+    "end": 1798288824.4358141,
+    "input_s": 30.1390625,
+    "sentences": [
+      {
+        "sentence": "Yes, the dog is running very fast.",
+        "start": 20.0,
+        "end": 21.0
+      },
+      {
+        "sentence": ". It seems like it's leading the race.",
+        "start": 21.0,
+        "end": 23.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " Yes, the dog is running",
+        "current_time": 20.0
+      },
+      {
+        "text": " very fast. It",
+        "current_time": 21.0
+      },
+      {
+        "text": " seems like it's",
+        "current_time": 22.0
+      },
+      {
+        "text": " leading the race.",
+        "current_time": 23.0
+      }
+    ],
+    "correction": false,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "48",
+    "rate": 24000,
+    "frames": 85440,
+    "duration_ms": 3560.0,
+    "nonzero": true,
+    "sha256": "ea2d598850b9487d72475bc91b502fb11775c75e479fa4d1a3ad9a1bbb8819d0",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288794.148294,
+    "end": 1798288827.2123864,
+    "input_s": 30.77225,
+    "sentences": [
+      {
+        "sentence": "No, it's not moving.",
+        "start": 25.0,
+        "end": 25.0
+      },
+      {
+        "sentence": ". It's just parked on the ground right now.",
+        "start": 25.0,
+        "end": 27.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, it's not moving.",
+        "current_time": 25.0
+      },
+      {
+        "text": " It's just parked on",
+        "current_time": 26.0
+      },
+      {
+        "text": " the ground right now.",
+        "current_time": 27.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "49",
+    "rate": 24000,
+    "frames": 97920,
+    "duration_ms": 4080.0,
+    "nonzero": true,
+    "sha256": "5e45903c8de7c07bf96e4402c0658f103f82d3a7cc69d02f6730bad3ca067bbd",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288795.3519738,
+    "end": 1798288820.4538693,
+    "input_s": 22.8049375,
+    "sentences": [
+      {
+        "sentence": "Actually, there are three sixes printed on her clothes.",
+        "start": 19.0,
+        "end": 21.0
+      },
+      {
+        "sentence": ".",
+        "start": 21.0,
+        "end": 21.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " Actually, there are three",
+        "current_time": 19.0
+      },
+      {
+        "text": " sixes printed",
+        "current_time": 20.0
+      },
+      {
+        "text": " on her clothes.",
+        "current_time": 21.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "50",
+    "rate": 24000,
+    "frames": 132480,
+    "duration_ms": 5520.0,
+    "nonzero": true,
+    "sha256": "6f5a91a6130ebaaafb261b038e0b9ccc0993e326c35517239c8f3ec695cd7d78",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288797.733171,
+    "end": 1798288831.97397,
+    "input_s": 31.9999375,
+    "sentences": [
+      {
+        "sentence": "No, the lady in a suit isn't standing by the door.",
+        "start": 27.0,
+        "end": 29.0
+      },
+      {
+        "sentence": ". It seems she's just walking out of it now.",
+        "start": 29.0,
+        "end": 31.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, the lady",
+        "current_time": 27.0
+      },
+      {
+        "text": " in a suit isn't standing",
+        "current_time": 28.0
+      },
+      {
+        "text": " by the door. It",
+        "current_time": 29.0
+      },
+      {
+        "text": " seems she's just walking out",
+        "current_time": 30.0
+      },
+      {
+        "text": " of it now.",
+        "current_time": 31.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "51",
+    "rate": 24000,
+    "frames": 57600,
+    "duration_ms": 2400.0,
+    "nonzero": true,
+    "sha256": "ff42a13db8cc3dbfb7041f034d4648ed9c36f85d2ed5f6d3e4e4cd52d6d9de04",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288800.4563837,
+    "end": 1798288843.3381238,
+    "input_s": 40.6204375,
+    "sentences": [
+      {
+        "sentence": "No, it is a motorcycle.",
+        "start": 35.0,
+        "end": 36.0
+      },
+      {
+        "sentence": ".",
+        "start": 36.0,
+        "end": 36.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, it",
+        "current_time": 35.0
+      },
+      {
+        "text": " is a motorcycle.",
+        "current_time": 36.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "52",
+    "rate": 24000,
+    "frames": 176640,
+    "duration_ms": 7360.0,
+    "nonzero": true,
+    "sha256": "e49883f52eddf833f5059c56ff102c1637e37795f70917edaa2ea8cdda20b19e",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288801.5523896,
+    "end": 1798288824.2697248,
+    "input_s": 20.48,
+    "sentences": [
+      {
+        "sentence": "No, he's sitting on a sofa.",
+        "start": 9.0,
+        "end": 10.0
+      },
+      {
+        "sentence": ". Look, the scene has changed.",
+        "start": 10.0,
+        "end": 12.0
+      },
+      {
+        "sentence": "Now there are two people standing in front of a tree.",
+        "start": 12.0,
+        "end": 14.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, he's sitting on a",
+        "current_time": 9.0
+      },
+      {
+        "text": " sofa. Look,",
+        "current_time": 10.0
+      },
+      {
+        "text": " the scene has",
+        "current_time": 11.0
+      },
+      {
+        "text": " changed. Now there",
+        "current_time": 12.0
+      },
+      {
+        "text": " are two people standing",
+        "current_time": 13.0
+      },
+      {
+        "text": " in front of a tree.",
+        "current_time": 14.0
+      }
+    ],
+    "correction": false,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "53",
+    "rate": 24000,
+    "frames": 158400,
+    "duration_ms": 6600.0,
+    "nonzero": true,
+    "sha256": "72ffd321205102c24bda49d7a3305bac39c6829bef30200137f5f65c69d5531c",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288803.1330073,
+    "end": 1798288826.3867545,
+    "input_s": 20.9501875,
+    "sentences": [
+      {
+        "sentence": "Actually, she's wearing a yellow short-sleeved top.",
+        "start": 4.0,
+        "end": 7.0
+      },
+      {
+        "sentence": ". The color is bright and looks very fresh.",
+        "start": 7.0,
+        "end": 10.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " Actually, she's",
+        "current_time": 4.0
+      },
+      {
+        "text": " wearing",
+        "current_time": 5.0
+      },
+      {
+        "text": " a yellow short-sleeved",
+        "current_time": 6.0
+      },
+      {
+        "text": " top.",
+        "current_time": 7.0
+      },
+      {
+        "text": " The color is",
+        "current_time": 8.0
+      },
+      {
+        "text": " bright and looks very",
+        "current_time": 9.0
+      },
+      {
+        "text": " fresh.",
+        "current_time": 10.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "54",
+    "rate": 24000,
+    "frames": 158400,
+    "duration_ms": 6600.0,
+    "nonzero": true,
+    "sha256": "80870cd73c921303e8bda90d9e4695d5dca3671618e7346395341b99f2044a4f",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288815.4875746,
+    "end": 1798288851.4189103,
+    "input_s": 32.7053125,
+    "sentences": [
+      {
+        "sentence": "No, it's not a brown dog.",
+        "start": 29.0,
+        "end": 30.0
+      },
+      {
+        "sentence": ". It's actually a black dog lying on the ground near the man playing the cello.",
+        "start": 30.0,
+        "end": 34.705
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, it's not a",
+        "current_time": 29.0
+      },
+      {
+        "text": " brown dog. It's",
+        "current_time": 30.0
+      },
+      {
+        "text": " actually a",
+        "current_time": 31.0
+      },
+      {
+        "text": " black dog lying on the ground",
+        "current_time": 32.0
+      },
+      {
+        "text": " near the man playing the",
+        "current_time": 33.705
+      },
+      {
+        "text": " cello.",
+        "current_time": 34.705
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "55",
+    "rate": 24000,
+    "frames": 214080,
+    "duration_ms": 8920.0,
+    "nonzero": true,
+    "sha256": "8a515118929afa159c0c84c37b278d0c9afa5767853a01c51e4e5479d3c92aba",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288821.070875,
+    "end": 1798288843.5264797,
+    "input_s": 20.2449375,
+    "sentences": [
+      {
+        "sentence": "I see three arrows, the downward one is black, the upward one is blue and the rightward one is black.",
+        "start": 8.0,
+        "end": 15.0
+      },
+      {
+        "sentence": ".",
+        "start": 15.0,
+        "end": 15.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " I see three arrows,",
+        "current_time": 8.0
+      },
+      {
+        "text": " the",
+        "current_time": 9.0
+      },
+      {
+        "text": " downward one is black,",
+        "current_time": 10.0
+      },
+      {
+        "text": " the",
+        "current_time": 11.0
+      },
+      {
+        "text": " upward one is",
+        "current_time": 12.0
+      },
+      {
+        "text": " blue and the",
+        "current_time": 13.0
+      },
+      {
+        "text": " rightward one",
+        "current_time": 14.0
+      },
+      {
+        "text": " is black.",
+        "current_time": 15.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "56",
+    "rate": 24000,
+    "frames": 66240,
+    "duration_ms": 2760.0,
+    "nonzero": true,
+    "sha256": "d026f9b565018b56aeb65d6ab18529a15b8f8e4ef37f93b95462bdba3b113cd3",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288826.192376,
+    "end": 1798288853.5479763,
+    "input_s": 25.1036875,
+    "sentences": [
+      {
+        "sentence": "Yes, she has bright red lipstick on.",
+        "start": 21.0,
+        "end": 22.0
+      },
+      {
+        "sentence": ".",
+        "start": 22.0,
+        "end": 22.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " Yes, she has bright",
+        "current_time": 21.0
+      },
+      {
+        "text": " red lipstick on.",
+        "current_time": 22.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "57",
+    "rate": 24000,
+    "frames": 47040,
+    "duration_ms": 1960.0,
+    "nonzero": true,
+    "sha256": "bd29c62d5680044868c5aa1cf45ffd635e6358b3bef92b0a7a3839399faefbed",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288828.0781574,
+    "end": 1798288865.310866,
+    "input_s": 35.0563125,
+    "sentences": [
+      {
+        "sentence": "No, he is.",
+        "start": 30.0,
+        "end": 30.0
+      },
+      {
+        "sentence": ".",
+        "start": 30.0,
+        "end": 30.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, he is.",
+        "current_time": 30.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "58",
+    "rate": 24000,
+    "frames": 118080,
+    "duration_ms": 4920.0,
+    "nonzero": true,
+    "sha256": "91655664b554ecea894ee539575d1d0bca975782ffa11a024dd6db0f1c6b062a",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288829.2436943,
+    "end": 1798288854.3237839,
+    "input_s": 22.8049375,
+    "sentences": [
+      {
+        "sentence": "Actually, those are round baubles.",
+        "start": 8.0,
+        "end": 9.0
+      },
+      {
+        "sentence": ". They're not star-shaped at all.",
+        "start": 9.0,
+        "end": 12.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " Actually, those are",
+        "current_time": 8.0
+      },
+      {
+        "text": " round baubles.",
+        "current_time": 9.0
+      },
+      {
+        "text": " They're not",
+        "current_time": 10.0
+      },
+      {
+        "text": " star-shaped at",
+        "current_time": 11.0
+      },
+      {
+        "text": " all.",
+        "current_time": 12.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "59",
+    "rate": 24000,
+    "frames": 74880,
+    "duration_ms": 3120.0,
+    "nonzero": true,
+    "sha256": "ad81ebc2dcc11d3e7c49cb87117e65763db2fa0799ccb7746544a2551f21254d",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288829.6757922,
+    "end": 1798288861.9604473,
+    "input_s": 30.0408125,
+    "sentences": [
+      {
+        "sentence": "No, she's wearing a black leather jacket.",
+        "start": 10.0,
+        "end": 11.0
+      },
+      {
+        "sentence": ".",
+        "start": 11.0,
+        "end": 11.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, she's wearing a",
+        "current_time": 10.0
+      },
+      {
+        "text": " black leather jacket.",
+        "current_time": 11.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "60",
+    "rate": 24000,
+    "frames": 145920,
+    "duration_ms": 6080.0,
+    "nonzero": true,
+    "sha256": "140d18db7e4fc9d666b9db3b80e9283d0865aa107633c1411417aad11b251a46",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288833.4358475,
+    "end": 1798288895.7169478,
+    "input_s": 60.029375,
+    "sentences": [
+      {
+        "sentence": "No, the girl playing the violin is wearing a white short-sleeved shirt and black shorts.",
+        "start": 32.0,
+        "end": 37.0
+      },
+      {
+        "sentence": ".",
+        "start": 37.0,
+        "end": 37.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, the girl playing",
+        "current_time": 32.0
+      },
+      {
+        "text": " the violin is",
+        "current_time": 33.0
+      },
+      {
+        "text": " wearing a",
+        "current_time": 34.0
+      },
+      {
+        "text": " white short-sleeved shirt",
+        "current_time": 35.0
+      },
+      {
+        "text": " and black",
+        "current_time": 36.0
+      },
+      {
+        "text": " shorts.",
+        "current_time": 37.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "61",
+    "rate": 24000,
+    "frames": 112320,
+    "duration_ms": 4680.0,
+    "nonzero": true,
+    "sha256": "9b90e44a8af13bb88bb85b8f037731b5a99dd234100700ca912dabb05b0e9fab",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288845.1896966,
+    "end": 1798288907.402577,
+    "input_s": 60.029375,
+    "sentences": [
+      {
+        "sentence": "No, the girl in the video is playing a stringed instrument.",
+        "start": 47.0,
+        "end": 49.0
+      },
+      {
+        "sentence": ".",
+        "start": 49.0,
+        "end": 49.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, the girl in",
+        "current_time": 47.0
+      },
+      {
+        "text": " the video is playing a",
+        "current_time": 48.0
+      },
+      {
+        "text": " stringed instrument.",
+        "current_time": 49.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "62",
+    "rate": 24000,
+    "frames": 159360,
+    "duration_ms": 6640.0,
+    "nonzero": true,
+    "sha256": "0cbaf752afd247fb22026a81bdb7339f590a054238ddece9ae0822db9c554ac5",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288846.0414996,
+    "end": 1798288908.262835,
+    "input_s": 60.029375,
+    "sentences": [
+      {
+        "sentence": "No, the background color is not black.",
+        "start": 50.0,
+        "end": 52.0
+      },
+      {
+        "sentence": ". It appears to be a shade of purple or pinkish-purple.",
+        "start": 52.0,
+        "end": 55.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, the",
+        "current_time": 50.0
+      },
+      {
+        "text": " background color is",
+        "current_time": 51.0
+      },
+      {
+        "text": " not black. It",
+        "current_time": 52.0
+      },
+      {
+        "text": " appears to",
+        "current_time": 53.0
+      },
+      {
+        "text": " be a shade of",
+        "current_time": 54.0
+      },
+      {
+        "text": " purple or pinkish-purple.",
+        "current_time": 55.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "63",
+    "rate": 24000,
+    "frames": 79680,
+    "duration_ms": 3320.0,
+    "nonzero": true,
+    "sha256": "6a7415cfca8c487d71d0ee76779cd2bc94180b678b65cb087e434bdcc2e4f4f5",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288852.7766352,
+    "end": 1798288915.0597064,
+    "input_s": 60.029375,
+    "sentences": [
+      {
+        "sentence": "No, no she is wearing a blue hat.",
+        "start": 48.0,
+        "end": 49.0
+      },
+      {
+        "sentence": ".",
+        "start": 49.0,
+        "end": 49.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, no she",
+        "current_time": 48.0
+      },
+      {
+        "text": " is wearing a blue hat.",
+        "current_time": 49.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "64",
+    "rate": 24000,
+    "frames": 116160,
+    "duration_ms": 4840.0,
+    "nonzero": true,
+    "sha256": "7cc0a21d347b24cf4a8059789cbf22c232e627dbd54876809a61acb0cc03d537",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288855.412298,
+    "end": 1798288888.151282,
+    "input_s": 30.4065625,
+    "sentences": [
+      {
+        "sentence": "No, she is wearing a white short-sleeved t-shirt right now.",
+        "start": 23.0,
+        "end": 27.0
+      },
+      {
+        "sentence": ".",
+        "start": 27.0,
+        "end": 27.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, she is",
+        "current_time": 23.0
+      },
+      {
+        "text": " wearing a white short-sleeved",
+        "current_time": 24.0
+      },
+      {
+        "text": " t-shirt",
+        "current_time": 25.0
+      },
+      {
+        "text": " right",
+        "current_time": 26.0
+      },
+      {
+        "text": " now.",
+        "current_time": 27.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "65",
+    "rate": 24000,
+    "frames": 71040,
+    "duration_ms": 2960.0,
+    "nonzero": true,
+    "sha256": "7be0fc852cda48694d50453db810753e0c555db04e3c14364e451f9789250087",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288857.6755395,
+    "end": 1798288894.0473812,
+    "input_s": 34.1681875,
+    "sentences": [
+      {
+        "sentence": "No, he is wearing a pair of white pants.",
+        "start": 28.0,
+        "end": 29.0
+      },
+      {
+        "sentence": ".",
+        "start": 29.0,
+        "end": 29.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, he is wearing a",
+        "current_time": 28.0
+      },
+      {
+        "text": " pair of white pants.",
+        "current_time": 29.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "66",
+    "rate": 24000,
+    "frames": 102720,
+    "duration_ms": 4280.0,
+    "nonzero": true,
+    "sha256": "0ba099f046f2c1cfaca41d052c2dd6e9fdd70ae0ff35c12c741e4a0548ae1722",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288864.570388,
+    "end": 1798288904.056208,
+    "input_s": 37.250625,
+    "sentences": [
+      {
+        "sentence": "No, he's not.",
+        "start": 29.0,
+        "end": 29.0
+      },
+      {
+        "sentence": ". He is riding a blue vehicle right now.",
+        "start": 29.0,
+        "end": 32.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, he's not.",
+        "current_time": 29.0
+      },
+      {
+        "text": " He is",
+        "current_time": 30.0
+      },
+      {
+        "text": " riding a blue",
+        "current_time": 31.0
+      },
+      {
+        "text": " vehicle right now.",
+        "current_time": 32.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "67",
+    "rate": 24000,
+    "frames": 93120,
+    "duration_ms": 3880.0,
+    "nonzero": true,
+    "sha256": "73da78baf1da1f91bc24e25e733677cf8cca520a4a0dbb1203294226e506d7f0",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288868.8908918,
+    "end": 1798288929.8081756,
+    "input_s": 58.697125,
+    "sentences": [
+      {
+        "sentence": "No, it's not.",
+        "start": 47.0,
+        "end": 47.0
+      },
+      {
+        "sentence": ". The wall behind her is white.",
+        "start": 47.0,
+        "end": 49.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, it's not.",
+        "current_time": 47.0
+      },
+      {
+        "text": " The wall behind her",
+        "current_time": 48.0
+      },
+      {
+        "text": " is white.",
+        "current_time": 49.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "68",
+    "rate": 24000,
+    "frames": 74880,
+    "duration_ms": 3120.0,
+    "nonzero": true,
+    "sha256": "cd0020385d15c2870022d19828c7976bf15bfdc87359144b211ab6e37b414ddc",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288889.3874774,
+    "end": 1798288922.026985,
+    "input_s": 30.3804375,
+    "sentences": [
+      {
+        "sentence": "No, she's wearing a black short-sleeved T-shirt.",
+        "start": 16.0,
+        "end": 18.0
+      },
+      {
+        "sentence": ".",
+        "start": 18.0,
+        "end": 18.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, she's wearing",
+        "current_time": 16.0
+      },
+      {
+        "text": " a black",
+        "current_time": 17.0
+      },
+      {
+        "text": " short-sleeved T-shirt.",
+        "current_time": 18.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "69",
+    "rate": 24000,
+    "frames": 83520,
+    "duration_ms": 3480.0,
+    "nonzero": true,
+    "sha256": "f2eebc19963e894213af9fc527be56b0236798c83940d5477ab507568b3d0df7",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288895.1403284,
+    "end": 1798288918.5042377,
+    "input_s": 21.1330625,
+    "sentences": [
+      {
+        "sentence": "No, he's not.",
+        "start": 8.0,
+        "end": 8.0
+      },
+      {
+        "sentence": ". He' s playing a saxophone right now.",
+        "start": 8.0,
+        "end": 10.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, he's not. He'",
+        "current_time": 8.0
+      },
+      {
+        "text": " s playing a saxophone",
+        "current_time": 9.0
+      },
+      {
+        "text": " right now.",
+        "current_time": 10.0
+      }
+    ],
+    "correction": false,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "70",
+    "rate": 24000,
+    "frames": 63360,
+    "duration_ms": 2640.0,
+    "nonzero": true,
+    "sha256": "324ee1e07ed4d0d8b4127c86bfd7b77608b76a6517d1eb890ab16803eb0a9ae3",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288896.5905857,
+    "end": 1798288919.7876973,
+    "input_s": 21.0546875,
+    "sentences": [
+      {
+        "sentence": "No, he's wearing a black apron.",
+        "start": 17.0,
+        "end": 18.0
+      },
+      {
+        "sentence": ".",
+        "start": 18.0,
+        "end": 18.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, he's wearing a",
+        "current_time": 17.0
+      },
+      {
+        "text": " black apron.",
+        "current_time": 18.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  },
+  {
+    "id": "72",
+    "rate": 24000,
+    "frames": 36480,
+    "duration_ms": 1520.0,
+    "nonzero": true,
+    "sha256": "37f2a3b59fe18f0de8881d601ec8ef25cf78510ffc7573045ac80727e05f137e",
+    "statuses": [
+      "completed"
+    ],
+    "errors": [],
+    "start": 1798288905.8768222,
+    "end": 1798288932.3504908,
+    "input_s": 24.26775,
+    "sentences": [
+      {
+        "sentence": "Actually, it's red.",
+        "start": 8.0,
+        "end": 8.0
+      },
+      {
+        "sentence": ".",
+        "start": 8.0,
+        "end": 8.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " Actually, it's red.",
+        "current_time": 8.0
+      }
+    ],
+    "correction": true,
+    "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48"
+  }
+]

@@ -1,0 +1,722 @@
+{
+ "c8": [
+  {
+   "t": 1798288584,
+   "HBM": 54018,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.01729559748427678,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288590,
+   "HBM": 54018,
+   "num_requests_running": 1.0,
+   "kv_cache_usage_perc": 0.05817610062893086,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288595,
+   "HBM": 54522,
+   "num_requests_running": 1.0,
+   "kv_cache_usage_perc": 0.10220125786163525,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288600,
+   "HBM": 54754,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.14308176100628933,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288605,
+   "HBM": 54787,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.1336477987421384,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288611,
+   "HBM": 54788,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.14622641509433965,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288616,
+   "HBM": 54788,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.12735849056603776,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288621,
+   "HBM": 54788,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.12893081761006286,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288626,
+   "HBM": 54787,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.13050314465408808,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288632,
+   "HBM": 54788,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.17610062893081757,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288637,
+   "HBM": 54797,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.21383647798742134,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288642,
+   "HBM": 54804,
+   "num_requests_running": 1.0,
+   "kv_cache_usage_perc": 0.22169811320754718,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288648,
+   "HBM": 54820,
+   "num_requests_running": 1.0,
+   "kv_cache_usage_perc": 0.2028301886792453,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288653,
+   "HBM": 54820,
+   "num_requests_running": 2.0,
+   "kv_cache_usage_perc": 0.20125786163522008,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288658,
+   "HBM": 54819,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.15251572327044027,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288663,
+   "HBM": 54820,
+   "num_requests_running": 1.0,
+   "kv_cache_usage_perc": 0.11006289308176098,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288669,
+   "HBM": 54819,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.14937106918238996,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288674,
+   "HBM": 54820,
+   "num_requests_running": 1.0,
+   "kv_cache_usage_perc": 0.12578616352201255,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288679,
+   "HBM": 54821,
+   "num_requests_running": 1.0,
+   "kv_cache_usage_perc": 0.16194968553459121,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288684,
+   "HBM": 54820,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.20125786163522008,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288690,
+   "HBM": 54820,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.13993710691823902,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288695,
+   "HBM": 54820,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.1855345911949685,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288700,
+   "HBM": 54820,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.2264150943396226,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288705,
+   "HBM": 54822,
+   "num_requests_running": 1.0,
+   "kv_cache_usage_perc": 0.23270440251572322,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288711,
+   "HBM": 54838,
+   "num_requests_running": 1.0,
+   "kv_cache_usage_perc": 0.2688679245283019,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288716,
+   "HBM": 54864,
+   "num_requests_running": 1.0,
+   "kv_cache_usage_perc": 0.30660377358490565,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288721,
+   "HBM": 54868,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.26572327044025157,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288727,
+   "HBM": 54868,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.24371069182389937,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288732,
+   "HBM": 54868,
+   "num_requests_running": 1.0,
+   "kv_cache_usage_perc": 0.17924528301886788,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288737,
+   "HBM": 54867,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.13207547169811318,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288742,
+   "HBM": 54868,
+   "num_requests_running": 1.0,
+   "kv_cache_usage_perc": 0.1132075471698113,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288748,
+   "HBM": 54867,
+   "num_requests_running": 1.0,
+   "kv_cache_usage_perc": 0.15251572327044027,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288753,
+   "HBM": 54868,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.16194968553459121,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288758,
+   "HBM": 54867,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.17138364779874216,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288763,
+   "HBM": 54868,
+   "num_requests_running": 2.0,
+   "kv_cache_usage_perc": 0.19182389937106914,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288769,
+   "HBM": 54868,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.23113207547169812,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288774,
+   "HBM": 54868,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.23899371069182385,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288779,
+   "HBM": 54868,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.19182389937106914,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288785,
+   "HBM": 54868,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.1367924528301887,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288790,
+   "HBM": 54868,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.1132075471698113,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288795,
+   "HBM": 54867,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.11792452830188682,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288800,
+   "HBM": 54868,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.08176100628930816,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288806,
+   "HBM": 54868,
+   "num_requests_running": 1.0,
+   "kv_cache_usage_perc": 0.10220125786163525,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288811,
+   "HBM": 54868,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.14150943396226412,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288816,
+   "HBM": 54867,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.15251572327044027,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288822,
+   "HBM": 54868,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.16509433962264153,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288827,
+   "HBM": 54867,
+   "num_requests_running": 1.0,
+   "kv_cache_usage_perc": 0.08490566037735847,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288832,
+   "HBM": 54868,
+   "num_requests_running": 1.0,
+   "kv_cache_usage_perc": 0.09276729559748431,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288837,
+   "HBM": 54868,
+   "num_requests_running": 1.0,
+   "kv_cache_usage_perc": 0.1367924528301887,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288843,
+   "HBM": 54868,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.10849056603773588,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288848,
+   "HBM": 54868,
+   "num_requests_running": 1.0,
+   "kv_cache_usage_perc": 0.14937106918238996,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288853,
+   "HBM": 54868,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.12735849056603776,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288858,
+   "HBM": 54867,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.14465408805031443,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288864,
+   "HBM": 54868,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.14779874213836475,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288869,
+   "HBM": 54867,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.15094339622641506,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288874,
+   "HBM": 54868,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.19182389937106914,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288880,
+   "HBM": 54869,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.23270440251572322,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288885,
+   "HBM": 54867,
+   "num_requests_running": 1.0,
+   "kv_cache_usage_perc": 0.2735849056603774,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288890,
+   "HBM": 54868,
+   "num_requests_running": 1.0,
+   "kv_cache_usage_perc": 0.27987421383647804,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288895,
+   "HBM": 54868,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.22169811320754718,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288901,
+   "HBM": 54868,
+   "num_requests_running": 1.0,
+   "kv_cache_usage_perc": 0.26572327044025157,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288906,
+   "HBM": 54867,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.26572327044025157,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288911,
+   "HBM": 54868,
+   "num_requests_running": 1.0,
+   "kv_cache_usage_perc": 0.17452830188679247,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288916,
+   "HBM": 54867,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.1383647798742138,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288922,
+   "HBM": 54868,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.07232704402515722,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288927,
+   "HBM": 54867,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.08333333333333337,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288932,
+   "HBM": 54868,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.026729559748427723,
+   "num_preemptions_total": 0.0
+  }
+ ],
+ "wrap16": [
+  {
+   "t": 1798288985,
+   "HBM": 54867,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.020440251572327095,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288990,
+   "HBM": 54868,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.06289308176100628,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798288996,
+   "HBM": 55372,
+   "num_requests_running": 1.0,
+   "kv_cache_usage_perc": 0.12106918238993714,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798289001,
+   "HBM": 55624,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.1855345911949685,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798289006,
+   "HBM": 56130,
+   "num_requests_running": 1.0,
+   "kv_cache_usage_perc": 0.26257861635220126,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798289011,
+   "HBM": 56296,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.33333333333333337,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798289017,
+   "HBM": 56332,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.3883647798742138,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798289022,
+   "HBM": 56354,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.33176100628930816,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798289027,
+   "HBM": 56354,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.2751572327044025,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798289033,
+   "HBM": 56354,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.21383647798742134,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798289038,
+   "HBM": 56354,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.24528301886792447,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798289043,
+   "HBM": 56354,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.17924528301886788,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798289048,
+   "HBM": 56353,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.04245283018867929,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798289054,
+   "HBM": 56354,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.04874213836477992,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798289059,
+   "HBM": 56354,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.053459119496855334,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798289064,
+   "HBM": 56354,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.05817610062893086,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798289069,
+   "HBM": 56354,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.061320754716981174,
+   "num_preemptions_total": 0.0
+  }
+ ],
+ "reuse16": [
+  {
+   "t": 1798289122,
+   "HBM": 56354,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.03301886792452835,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798289127,
+   "HBM": 56354,
+   "num_requests_running": 1.0,
+   "kv_cache_usage_perc": 0.07075471698113212,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798289133,
+   "HBM": 56354,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.12735849056603776,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798289138,
+   "HBM": 56353,
+   "num_requests_running": 2.0,
+   "kv_cache_usage_perc": 0.19025157232704404,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798289143,
+   "HBM": 56354,
+   "num_requests_running": 1.0,
+   "kv_cache_usage_perc": 0.2767295597484277,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798289148,
+   "HBM": 56354,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.25943396226415094,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798289154,
+   "HBM": 56354,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.2547169811320755,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798289159,
+   "HBM": 56353,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.2704402515723271,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798289164,
+   "HBM": 56354,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.28616352201257866,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798289170,
+   "HBM": 56354,
+   "num_requests_running": 1.0,
+   "kv_cache_usage_perc": 0.3176100628930818,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798289175,
+   "HBM": 56353,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.26415094339622647,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798289180,
+   "HBM": 56354,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.30503144654088055,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798289185,
+   "HBM": 56354,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.2248427672955975,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798289191,
+   "HBM": 56354,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.24371069182389937,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798289196,
+   "HBM": 56353,
+   "num_requests_running": 1.0,
+   "kv_cache_usage_perc": 0.21383647798742134,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798289201,
+   "HBM": 56354,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.16981132075471694,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798289206,
+   "HBM": 56354,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.11949685534591192,
+   "num_preemptions_total": 0.0
+  },
+  {
+   "t": 1798289212,
+   "HBM": 56354,
+   "num_requests_running": 0.0,
+   "kv_cache_usage_perc": 0.061320754716981174,
+   "num_preemptions_total": 0.0
+  }
+ ]
+}

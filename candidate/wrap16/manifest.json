@@ -1,0 +1,470 @@
+[
+  {
+    "id": "0",
+    "rate": 24000,
+    "frames": 3840,
+    "duration_ms": 160.0,
+    "nonzero": true,
+    "sha256": "aa036795aa473520e613e569534af0eb008775af42b44422284ea48ab528226e",
+    "statuses": [
+      "cancelled"
+    ],
+    "errors": [],
+    "start": 1798288989.9305158,
+    "end": 1798289028.1944091,
+    "input_s": 35.9999375,
+    "sentences": [
+      {
+        "sentence": "No, no,",
+        "start": 15.0,
+        "end": 15.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, no,",
+        "current_time": 15.0
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "rate": 24000,
+    "frames": 5760,
+    "duration_ms": 240.0,
+    "nonzero": true,
+    "sha256": "392ffd2abe0ca0982dfbb310c40b0f87daa42dd4ab211935112c7b87075c7aa6",
+    "statuses": [
+      "cancelled"
+    ],
+    "errors": [],
+    "start": 1798288987.9961762,
+    "end": 1798289026.4382832,
+    "input_s": 35.9999375,
+    "sentences": [
+      {
+        "sentence": "No, the ship is",
+        "start": 6.0,
+        "end": 6.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, the ship is",
+        "current_time": 6.0
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "rate": 24000,
+    "frames": 15360,
+    "duration_ms": 640.0,
+    "nonzero": true,
+    "sha256": "c92576af7d0dd58d5e53439894059289f8fcaba1662e64959c246c932661da4c",
+    "statuses": [
+      "cancelled"
+    ],
+    "errors": [],
+    "start": 1798288991.650128,
+    "end": 1798289029.8727326,
+    "input_s": 35.9999375,
+    "sentences": [
+      {
+        "sentence": "No, she's wearing glasses",
+        "start": 31.0,
+        "end": 31.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, she's wearing glasses",
+        "current_time": 31.0
+      }
+    ]
+  },
+  {
+    "id": "4",
+    "rate": 24000,
+    "frames": 20160,
+    "duration_ms": 840.0,
+    "nonzero": true,
+    "sha256": "ba4251400bcd9d9e12f1396287d5564d163c2f0b5c3e6a3c578528575c9dd26d",
+    "statuses": [
+      "cancelled"
+    ],
+    "errors": [],
+    "start": 1798288986.4210024,
+    "end": 1798289024.7285955,
+    "input_s": 35.9999375,
+    "sentences": [
+      {
+        "sentence": "No, he is wearing",
+        "start": 11.0,
+        "end": 11.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, he is wearing",
+        "current_time": 11.0
+      }
+    ]
+  },
+  {
+    "id": "5",
+    "rate": 24000,
+    "frames": 19200,
+    "duration_ms": 800.0,
+    "nonzero": true,
+    "sha256": "3e75c0259cba40f9e90ef1b1202a2ec6752ca3024c88af57e459ad501b0a065f",
+    "statuses": [
+      "cancelled"
+    ],
+    "errors": [],
+    "start": 1798288983.4928863,
+    "end": 1798289021.6680527,
+    "input_s": 35.9999375,
+    "sentences": [
+      {
+        "sentence": "No, he's wearing",
+        "start": 6.0,
+        "end": 6.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, he's wearing",
+        "current_time": 6.0
+      }
+    ]
+  },
+  {
+    "id": "7",
+    "rate": 24000,
+    "frames": 20160,
+    "duration_ms": 840.0,
+    "nonzero": true,
+    "sha256": "554923a926d9d7f59092df655a1ac626f760a02672749aafd2ef48afb1207a7c",
+    "statuses": [
+      "cancelled"
+    ],
+    "errors": [],
+    "start": 1798288984.1920996,
+    "end": 1798289022.5018601,
+    "input_s": 35.9999375,
+    "sentences": [
+      {
+        "sentence": "Actually, it's a",
+        "start": 11.0,
+        "end": 11.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " Actually, it's a",
+        "current_time": 11.0
+      }
+    ]
+  },
+  {
+    "id": "8",
+    "rate": 24000,
+    "frames": 20160,
+    "duration_ms": 840.0,
+    "nonzero": true,
+    "sha256": "d79b57c18c0b9c6636c56a5dcfa895e5994243dc533d079221043fffb6cad226",
+    "statuses": [
+      "cancelled"
+    ],
+    "errors": [],
+    "start": 1798288982.725519,
+    "end": 1798289021.2523346,
+    "input_s": 35.9999375,
+    "sentences": [
+      {
+        "sentence": "No, she's not.",
+        "start": 9.0,
+        "end": 9.0
+      },
+      {
+        "sentence": ". She",
+        "start": 9.0,
+        "end": 9.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, she's not. She",
+        "current_time": 9.0
+      }
+    ]
+  },
+  {
+    "id": "9",
+    "rate": 24000,
+    "frames": 12480,
+    "duration_ms": 520.0,
+    "nonzero": true,
+    "sha256": "fa72da4cf761fe4c42a497cdc318f7a32629e0cbf428f056a76f386b15c44769",
+    "statuses": [
+      "cancelled"
+    ],
+    "errors": [],
+    "start": 1798288985.020443,
+    "end": 1798289047.2759738,
+    "input_s": 60.029375,
+    "sentences": [
+      {
+        "sentence": "No, she's sitting.",
+        "start": 8.0,
+        "end": 8.0
+      },
+      {
+        "sentence": ".",
+        "start": 8.0,
+        "end": 8.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, she's sitting.",
+        "current_time": 8.0
+      }
+    ]
+  },
+  {
+    "id": "10",
+    "rate": 24000,
+    "frames": 20160,
+    "duration_ms": 840.0,
+    "nonzero": true,
+    "sha256": "4a9b49e2c4ed933d03ab7685af1b832546a4a93cff6374f0f06850ab76e4ac48",
+    "statuses": [
+      "cancelled"
+    ],
+    "errors": [],
+    "start": 1798288982.1243718,
+    "end": 1798289020.4595656,
+    "input_s": 35.9999375,
+    "sentences": [
+      {
+        "sentence": "No, he is wearing glasses.",
+        "start": 20.0,
+        "end": 20.0
+      },
+      {
+        "sentence": ".",
+        "start": 20.0,
+        "end": 20.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, he is wearing glasses.",
+        "current_time": 20.0
+      }
+    ]
+  },
+  {
+    "id": "11",
+    "rate": 24000,
+    "frames": 20160,
+    "duration_ms": 840.0,
+    "nonzero": true,
+    "sha256": "4b25c9e02b96a0813435755ef82db7ecbba07caf344bc1a1d747dc42acd9c9af",
+    "statuses": [
+      "cancelled"
+    ],
+    "errors": [],
+    "start": 1798289002.0446265,
+    "end": 1798289045.1542256,
+    "input_s": 40.8555,
+    "sentences": [
+      {
+        "sentence": "No, he is not wearing",
+        "start": 31.0,
+        "end": 31.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, he is not wearing",
+        "current_time": 31.0
+      }
+    ]
+  },
+  {
+    "id": "12",
+    "rate": 24000,
+    "frames": 19200,
+    "duration_ms": 800.0,
+    "nonzero": true,
+    "sha256": "3559f2effca5004b35ba67d163e7e7ce1b98547b85089ad70a3b26b0c6aeda87",
+    "statuses": [
+      "cancelled"
+    ],
+    "errors": [],
+    "start": 1798289004.581089,
+    "end": 1798289047.0494874,
+    "input_s": 40.2808125,
+    "sentences": [
+      {
+        "sentence": "No, she's sitting on",
+        "start": 29.0,
+        "end": 29.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, she's sitting on",
+        "current_time": 29.0
+      }
+    ]
+  },
+  {
+    "id": "13",
+    "rate": 24000,
+    "frames": 19200,
+    "duration_ms": 800.0,
+    "nonzero": true,
+    "sha256": "59654a5d6b0b971b9d55a90623f877c6641eb2e8e1a6b2601d3b36a1c2d56b37",
+    "statuses": [
+      "cancelled"
+    ],
+    "errors": [],
+    "start": 1798288997.7747433,
+    "end": 1798289039.948576,
+    "input_s": 40.04575,
+    "sentences": [
+      {
+        "sentence": "No, he's wearing a",
+        "start": 23.0,
+        "end": 23.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, he's wearing a",
+        "current_time": 23.0
+      }
+    ]
+  },
+  {
+    "id": "14",
+    "rate": 24000,
+    "frames": 20160,
+    "duration_ms": 840.0,
+    "nonzero": true,
+    "sha256": "201b0918c0c90e3fa6a3d32a95d2fae8c59014d6df2622b70bd19d6f892d1ec3",
+    "statuses": [
+      "cancelled"
+    ],
+    "errors": [],
+    "start": 1798288999.9807706,
+    "end": 1798289042.4162972,
+    "input_s": 40.1501875,
+    "sentences": [
+      {
+        "sentence": "No, he's sitting",
+        "start": 30.0,
+        "end": 30.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, he's sitting",
+        "current_time": 30.0
+      }
+    ]
+  },
+  {
+    "id": "15",
+    "rate": 24000,
+    "frames": 20160,
+    "duration_ms": 840.0,
+    "nonzero": true,
+    "sha256": "55c38da925c6487cb0df0b20fd2b395f19ec5d2f57caf8ac3b6171705ea8d65f",
+    "statuses": [
+      "cancelled"
+    ],
+    "errors": [],
+    "start": 1798289008.1125126,
+    "end": 1798289070.305302,
+    "input_s": 60.029375,
+    "sentences": [
+      {
+        "sentence": "No, there are only",
+        "start": 44.0,
+        "end": 44.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, there are only",
+        "current_time": 44.0
+      }
+    ]
+  },
+  {
+    "id": "16",
+    "rate": 24000,
+    "frames": 20160,
+    "duration_ms": 840.0,
+    "nonzero": true,
+    "sha256": "ab05bb14f8bec51354354d83b03acf047e37f6c091da100c19d62dc249994420",
+    "statuses": [
+      "cancelled"
+    ],
+    "errors": [],
+    "start": 1798288993.754351,
+    "end": 1798289031.9354322,
+    "input_s": 35.9999375,
+    "sentences": [
+      {
+        "sentence": "Oh, wait.",
+        "start": 29.0,
+        "end": 29.0
+      },
+      {
+        "sentence": ". I see the",
+        "start": 29.0,
+        "end": 29.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " Oh, wait. I see the",
+        "current_time": 29.0
+      }
+    ]
+  },
+  {
+    "id": "17",
+    "rate": 24000,
+    "frames": 7680,
+    "duration_ms": 320.0,
+    "nonzero": true,
+    "sha256": "2b525e2f60a92f291e7c80bd7be1a3e4102f733ea3913806e7bea0e8cf306cb2",
+    "statuses": [
+      "cancelled"
+    ],
+    "errors": [],
+    "start": 1798288995.811999,
+    "end": 1798289034.1356733,
+    "input_s": 35.9999375,
+    "sentences": [
+      {
+        "sentence": "No, she is",
+        "start": 28.0,
+        "end": 28.0
+      }
+    ],
+    "chunks": [
+      {
+        "text": " No, she is",
+        "current_time": 28.0
+      }
+    ]
+  }
+]

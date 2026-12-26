@@ -1,0 +1,50 @@
+--- a/vllm_omni/benchmarks/duplex/omni_duplex_eval_runner.py
++++ b/vllm_omni/benchmarks/duplex/omni_duplex_eval_runner.py
+@@ -1197,6 +1197,9 @@
+     # Pad before adding VAD silence or reserving a residual unit for commit.
+     video_bytes = math.ceil(prepared.duration * PCM16_SAMPLE_RATE) * PCM16_BYTES_PER_SAMPLE
+     pcm = prepared.pcm.ljust(video_bytes, b"\0")
++    proof_wrap = "/wrap16/" in str(output)
++    if proof_wrap:
++        pcm = pcm.ljust(36 * PCM16_SAMPLE_RATE * PCM16_BYTES_PER_SAMPLE, bytes(1))
+     if server_turns:
+         # No final commit: trailing silence lets the VAD close the last turn.
+         pcm += bytes(round(SERVER_VAD_TAIL_S * PCM16_SAMPLE_RATE) * PCM16_BYTES_PER_SAMPLE)
+@@ -1268,6 +1271,12 @@
+             if frame_transport == FRAME_TRANSPORT_IMAGE_ITEMS
+             else None
+         )
++        async def proof_cancel():
++            while not client.events.response_audio:
++                await asyncio.sleep(0.05)
++            await client.send({"type":"response.cancel"})
++        proof_task = asyncio.create_task(proof_cancel()) if proof_wrap else None
++        proof_start = time.time()
+         ack_task = asyncio.create_task(_ack_playback(client))
+         if not realtime:
+             input_duration_s = len(pcm) / (PCM16_SAMPLE_RATE * PCM16_BYTES_PER_SAMPLE)
+@@ -1286,7 +1295,7 @@
+                         realtime=realtime,
+                         frame_sink=image_items.push if image_items is not None else None,
+                     ),
+-                    timeout=prepared.duration + _INPUT_SLACK_S,
++                    timeout=max(prepared.duration,36 if proof_wrap else 0) + _INPUT_SLACK_S,
+                 )
+             except TimeoutError as exc:
+                 input_timeout = str(exc) or "input streaming timed out"
+@@ -1434,6 +1443,15 @@
+             drain_timeout_event_count,
+             server_turns=server_turns,
+         )["completion_state_events"]
++    import wave as _wave, json as _json
++    if proof_task is not None:
++        proof_task.cancel()
++    proof_dir = output.parent / "received"
++    proof_dir.mkdir(exist_ok=True,parents=True)
++    with _wave.open(str(proof_dir / (str(sample.id)+".wav")), "wb") as ww:
++        ww.setparams((1,2,client.events.output_sample_rate_hz,0,"NONE","not compressed"))
++        ww.writeframes(client.events.audio_bytes())
++    (proof_dir / (str(sample.id)+".json")).write_text(_json.dumps(dict(start=proof_start,end=time.time(),input_s=len(pcm)/32000,events=[e for e in client.events.events if e.get("type") in ("response.done","error","session.closed","response.created")]),default=str))
+     timed = [sentence.as_dict() for sentence in extract_timed_sentences(events, clock=clock)]
+     chunks = [chunk.as_dict() for chunk in extract_timed_chunks(events, clock=clock)]
+     meta = {
