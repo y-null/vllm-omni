@@ -29,3 +29,4 @@ See controls/ for the three C1 runs on the same two Ascend 910C devices. The fol
 |guardplain|FULL without alignment|44.28|55.81|209.57|0.09010|2.693|
 
 For guardplain the test harness kept the 256 cap, skipped the shared-grid rewrite and returned an empty eager set from the alignment helper. This is a diagnostic control only. The paired text matched on 32/32 requests across all three arms. File suffixes 0, 1 and 5 identify the same measured requests in each JSON and WAV. Audio durations match the recorded metrics. This does not establish audio equivalence or statistical significance.
+Each controls/*.json request includes returned_text_sha256, computed over the exact returned UTF-8 text without trimming or normalization. Compare the same zero-based sample index across all three files. The digests cover all 32 measured requests per arm and exclude warmups. They compare text only.
