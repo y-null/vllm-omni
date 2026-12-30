@@ -18,3 +18,14 @@ paired/ contains 32f6da2 (base) and 76974c9 (candidate) records, same workload s
 Numeric benchmark fields retain original units. TTFT measures the first streamed text delta and is available as aggregates only. requests contains zero-based sample index, measured latency, audio duration, first packet and subsequent packet gaps in seconds. Stage timestamps for C64 are relative to client send time, from Talker codec handoff and stage 2 output events. They include queueing and transport, not kernel-only time.
 
 audio/ contains four paired generated mono 24 kHz PCM examples from C64. Match the file suffix to sample and returned_text in each C64 result. These are illustrative, not the full quality set. Source recordings, other text, machine identifiers, raw logs and absolute timestamps are excluded.
+## Capture-budget revision f59e39d1
+
+See controls/ for the three C1 runs on the same two Ascend 910C devices. The follow-up 80f0b680 changes only documentation and comments. Same settings as the d8b8b604 ablation above, two warmups excluded and 32 measured requests per arm. The client saved generated WAVs in all three runs. Run order was guarddecode, guardfull, guardplain. One run per arm.
+
+|File stem|Thinker policy|Mean TTFT ms|P99 TTFT ms|First audio ms|Mean RTF|req/s|
+|---|---|---:|---:|---:|---:|---:|
+|guarddecode|FULL_DECODE_ONLY|56.43|60.19|219.51|0.09249|2.559|
+|guardfull|FULL with alignment|43.00|52.39|209.15|0.09025|2.602|
+|guardplain|FULL without alignment|44.28|55.81|209.57|0.09010|2.693|
+
+For guardplain the test harness kept the 256 cap, skipped the shared-grid rewrite and returned an empty eager set from the alignment helper. This is a diagnostic control only. The paired text matched on 32/32 requests across all three arms. File suffixes 0, 1 and 5 identify the same measured requests in each JSON and WAV. Audio durations match the recorded metrics. This does not establish audio equivalence or statistical significance.
