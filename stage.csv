@@ -1,0 +1,4 @@
+variant,concurrency,first_requests,stage2_prefill_mean_ms,stage2_prefill_max_ms
+baseline_first,32,32,60.40298,86.6763
+before_companion_precapture,32,32,138.24823,308.09508
+candidate,32,32,65.82287,80.74736
